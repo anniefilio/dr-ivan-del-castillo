@@ -16,8 +16,8 @@ MEDICAL = {"Artículo", "Patología", "Procedimiento", "Opinión académica"}
 SCHEMA_ESPERADO = {
     "Inicio": {"WebSite", "Physician", "Person"},
     "Artículo": {"BlogPosting"},
-    "Patología": {"MedicalWebPage", "MedicalCondition", "BreadcrumbList"},
-    "Procedimiento": {"MedicalWebPage", "BreadcrumbList"},
+    "Patología": {"MedicalWebPage", "MedicalCondition"},
+    "Procedimiento": {"MedicalWebPage"},
     "Opinión académica": {"MedicalWebPage"},
     "Perfil": {"Person"},
 }
