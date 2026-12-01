@@ -1,3 +1,4 @@
+import { cancellationUrl } from './cancellation.mjs';
 // Server-side adapter. Never import this module into a public page.
 const ZONE = 'America/Mexico_City';
 const HOUR = 3600000;
@@ -43,7 +44,7 @@ export function createGoogleProvider({ env, fetcher = fetch, now = () => Date.no
       }
       const bytes = new Uint8Array(size); let offset = 0;
       for (const value of chunks) { bytes.set(value, offset); offset += value.length; }
-      return JSON.parse(new TextDecoder().decode(bytes));
+      return size ? JSON.parse(new TextDecoder().decode(bytes)) : null;
     } catch (error) {
       if (error instanceof GoogleCalendarError) throw error;
       throw new GoogleCalendarError(502, 'provider_unavailable');
@@ -92,10 +93,11 @@ export function createGoogleProvider({ env, fetcher = fetch, now = () => Date.no
     const eventId = Array.from(hash, b => b.toString(16).padStart(2, '0')).join('');
     const end = new Date(Date.parse(start) + HOUR).toISOString();
     const resource = `https://www.googleapis.com/calendar/v3/calendars/${encodeURIComponent(c.calendarId)}/events`;
+    const cancelLink = await cancellationUrl(env,eventId,start,requestKey);
     const event = {
       id: eventId, summary: 'Consulta con el Dr. Iván del Castillo',
       location: 'Hospital Ángeles Metropolitano, Torre Platino, consultorio 1202. Tlacotalpan 59, Roma Sur, Ciudad de México.',
-      description: `Consulta de ortopedia y columna. Duración: 60 minutos. Costo: $1,700 MXN (tarjeta de crédito, débito o efectivo).\nPaciente: ${patient.name} ${patient.surname}\nTeléfono: ${patient.phone}\nPara cambios o cancelaciones: 55 7533 9867.`,
+      description: `Consulta de ortopedia y columna. Duración: 60 minutos. Costo: $1,700 MXN (tarjeta de crédito, débito o efectivo).\nPaciente: ${patient.name} ${patient.surname}\nTeléfono: ${patient.phone}\nCancelar esta cita y liberar el horario: ${cancelLink}\nRechazar la invitación no cancela la reserva. Para cambios: 55 7533 9867.`,
       start: { dateTime: start, timeZone: ZONE }, end: { dateTime: end, timeZone: ZONE },
       attendees: [{ email: patient.email, displayName: `${patient.name} ${patient.surname}` }],
       transparency: 'opaque', visibility: 'private', status: 'confirmed',
@@ -126,5 +128,22 @@ export function createGoogleProvider({ env, fetcher = fetch, now = () => Date.no
     return event.status === 'confirmed' && event.extendedProperties?.private?.bookingKey === reference &&
       Number.isFinite(Date.parse(event.start?.dateTime)) && Date.parse(event.start.dateTime) !== Date.parse(originalStart);
   }
-  return { availability, book, reservationVacated };
+  async function manageCancellation(reference, originalStart, confirm=false) {
+    const c=googleConfiguration(env);
+    requireValue(/^[a-f0-9]{64}$/.test(reference),422,'invalid_cancellation');
+    const resource=`https://www.googleapis.com/calendar/v3/calendars/${encodeURIComponent(c.calendarId)}/events/${reference}`;
+    // Only inspect this exact website event. Declining an invitation is irrelevant.
+    let event=await request(resource+'?fields=id,status,start,extendedProperties',{headers:await auth()});
+    requireValue(event?.id===reference,502,'cancellation_unknown');
+    if(event.status==='cancelled')return {status:'cancelled',start:originalStart};
+    requireValue(event.status==='confirmed' && event.extendedProperties?.private?.source==='ivan-website' && event.extendedProperties?.private?.bookingKey===reference,422,'invalid_cancellation');
+    requireValue(Date.parse(event.start?.dateTime)===Date.parse(originalStart),409,'appointment_changed');
+    requireValue(Date.parse(originalStart)>now(),422,'appointment_started');
+    if(!confirm)return {status:'confirmed',start:originalStart};
+    await request(resource+'?sendUpdates=all',{method:'DELETE',headers:await auth()});
+    event=await request(resource+'?fields=id,status',{headers:await auth()});
+    requireValue(event?.id===reference && event.status==='cancelled',502,'cancellation_unknown');
+    return {status:'cancelled',start:originalStart};
+  }
+  return { availability, book, reservationVacated, manageCancellation };
 }

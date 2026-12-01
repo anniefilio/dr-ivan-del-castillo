@@ -57,3 +57,15 @@ Fuentes oficiales:
 - https://developers.google.com/workspace/calendar/api/v3/reference/events/insert
 - https://developers.google.com/identity/protocols/oauth2/web-server
 - https://developers.cloudflare.com/turnstile/get-started/server-side-validation/
+
+## Cancelación del paciente (preparada el 1 de diciembre de 2026)
+
+La reserva y su redirección se verificaron en WordPress con una cita sintética para info@drcolumnavertebral.com. La cita se canceló en Google y el horario volvió a ofrecerse. Nunca se usaron datos de pacientes para la prueba.
+
+El nuevo flujo de autocancelación usa un enlace privado firmado en la invitación de Google y un botón en Gracias. Visitar el enlace solo consulta el estado; el paciente debe confirmar y pasar Turnstile. El servidor verifica que sea el evento privado creado por el sitio, lo cancela con notificación a invitados, comprueba `status=cancelled` y ejecuta `agenda_google_cancel` para liberar únicamente ese intento. Una reserva posterior en el mismo horario no se modifica. Si falla el paso de base de datos, el cliente no afirma que terminó y permite reintentar de forma idempotente.
+
+Rechazar una invitación no ejecuta la cancelación. Las citas movidas o ya iniciadas se gestionan con el consultorio. Si hay otro evento ocupado en alguno de los cuatro calendarios, ese periodo no se ofrece aunque el bloqueo de la cita cancelada ya haya sido retirado.
+
+Aplicar `202612010001_google_cancellation.sql` y verificar `tests/cancellation-contract.sql` antes de desplegar los cuatro módulos de la función agenda. El RPC solo es ejecutable por service_role. No registrar el cuerpo de `/cancellation` ni el enlace privado. El fragmento del enlace se elimina mediante `cancel-bootstrap.js` antes de cargar analítica; solo se conserva en memoria mientras está abierta esa página. El botón de Gracias usa almacenamiento de sesión opcional, sin datos de contacto; la invitación contiene el enlace aunque el navegador bloquee ese almacenamiento.
+
+WhatsApp automático sigue pendiente de conectar la cuenta Business del teléfono mediante un proveedor oficial compatible. No se migró ni registró de nuevo el número.

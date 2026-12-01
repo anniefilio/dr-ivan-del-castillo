@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { googleConfiguration, googleSlotStarts, createGoogleProvider } from '../supabase/functions/agenda/google-calendar.mjs';
 import { createHandler } from '../supabase/functions/agenda/gateway.mjs';
 const now=Date.parse('2026-11-30T16:00:00Z');
-const env={GOOGLE_CLIENT_ID:'fake-client',GOOGLE_CLIENT_SECRET:'fake-secret',GOOGLE_REFRESH_TOKEN:'fake-refresh',GOOGLE_CALENDAR_ID:'ivan@example.invalid',GOOGLE_CALENDAR_BUSY_IDS:JSON.stringify(['ivan@example.invalid','eleonor@example.invalid','docplanner@example.invalid','familia@example.invalid'])};
+const env={BOOKING_SIGNING_SECRET:'fake-private-signing-secret-with-at-least-32-characters',GOOGLE_CLIENT_ID:'fake-client',GOOGLE_CLIENT_SECRET:'fake-secret',GOOGLE_REFRESH_TOKEN:'fake-refresh',GOOGLE_CALENDAR_ID:'ivan@example.invalid',GOOGLE_CALENDAR_BUSY_IDS:JSON.stringify(['ivan@example.invalid','eleonor@example.invalid','docplanner@example.invalid','familia@example.invalid'])};
 const start='2026-12-02T17:00:00.000Z',key='11111111-1111-4111-8111-111111111111';
 const patient={name:'Prueba',surname:'Sistema',email:'test@example.invalid',phone:'5512345678'};
 function fixture({busy={},missing,errors,insertFailure,mismatch,duplicate=false,tokenFailure=false,readEvent}={}) {

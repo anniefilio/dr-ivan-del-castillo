@@ -1,3 +1,4 @@
+import { cancellationUrl, readCancellationToken } from './cancellation.mjs';
 import { createGoogleProvider, googleConfiguration, GoogleCalendarError } from './google-calendar.mjs';
 // Shared Edge/Node module. Provider and database credentials stay server-side.
 const ZONE = 'America/Mexico_City';
@@ -161,13 +162,36 @@ export function createHandler({env, fetcher=fetch, rpcOverride, providerOverride
     assert(state.state==='claimed',503,'confirmation_unknown');
     try {
       const reference=await book(c,start,patient,id);
-      const result={status:'confirmed',reference,slotId:body.slotId,start};
+      const result={status:'confirmed',reference,slotId:body.slotId,start,...(isGoogle?{cancellationUrl:await cancellationUrl(env,reference,start,id)}:{})};
       assert(await rpc('agenda_finish',{p_key:id,p_state:'confirmed',p_response:result}),503,'confirmation_unknown');
       return result;
     } catch(e) {
       await rpc('agenda_finish',{p_key:id,p_state:(e instanceof ApiError || e instanceof GoogleCalendarError)&&e.status===409?'conflict':'unknown',p_response:null}).catch(()=>{});
       throw e;
     }
+  }
+  async function cancellation(req) {
+    assert(isGoogle,404,'not_found');
+    assert(req.headers.get('content-type')?.split(';')[0]==='application/json',415,'json_required');
+    assert(Number(req.headers.get('content-length')||0)<=4096,413,'body_too_large');
+    const reader=req.body?.getReader();assert(reader);let raw='',size=0;const decoder=new TextDecoder();
+    while(true){const {done,value}=await reader.read();if(done)break;size+=value.length;assert(size<=4096,413,'body_too_large');raw+=decoder.decode(value,{stream:true});}
+    raw+=decoder.decode();let body;try{body=JSON.parse(raw);}catch{throw new ApiError(400,'invalid_json');}
+    assert(body && typeof body.confirm==='boolean');
+    let p;try{p=await readCancellationToken(env,body.token);}catch{throw new ApiError(422,'invalid_or_expired_cancellation');}
+    if(body.confirm){
+      assert(typeof body.humanToken==='string' && body.humanToken.length>0 && body.humanToken.length<=2048,422,'human_verification_required');
+      const verified=await jsonFetch('https://challenges.cloudflare.com/turnstile/v0/siteverify',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({secret:env.TURNSTILE_SECRET_KEY,response:body.humanToken}).toString()});
+      assert(verified?.success===true && verified.hostname===env.TURNSTILE_EXPECTED_HOSTNAME && verified.action==='cancellation',422,'human_verification_failed');
+    }
+    const result=await (providerOverride||google).manageCancellation(p.reference,p.start,body.confirm);
+    assert(result?.start===p.start && ['confirmed','cancelled'].includes(result.status),502,'cancellation_unknown');
+    if(result.status==='cancelled'){
+      // Release this exact attempt, never a later booking occupying the same time.
+      assert(await rpc('agenda_google_cancel',{p_key:p.attempt,p_reference:p.reference,p_slot:p.start}),503,'cancellation_release_pending');
+      return {status:'cancelled',start:p.start,released:true};
+    }
+    return {status:'confirmed',start:p.start};
   }
   return async req=>{
     const headers={'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff',Vary:'Origin'};
@@ -178,7 +202,7 @@ export function createHandler({env, fetcher=fetch, rpcOverride, providerOverride
       else {
         const origin=req.headers.get('origin');assert(origins.has(origin),403,'origin_not_allowed');headers['Access-Control-Allow-Origin']=origin;
         if(req.method==='OPTIONS')return new Response(null,{status:204,headers:{...headers,'Access-Control-Allow-Methods':'GET, POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type, Idempotency-Key'}});
-        assert(env.BOOKING_ENABLED==='true',503,'booking_not_enabled');const c=configuration();
+        assert(path==='cancellation'||env.BOOKING_ENABLED==='true',503,'booking_not_enabled');const c=configuration();
         assert(await rpc('agenda_limit',{p_bucket:req.method==='POST'?'global_booking':'global_availability',p_max:req.method==='POST'?12:120}),429,'too_many_requests');
         if(path==='availability'&&req.method==='GET') {
           const date=validDay(new URL(req.url).searchParams.get('date'));
@@ -187,6 +211,7 @@ export function createHandler({env, fetcher=fetch, rpcOverride, providerOverride
           const blocked=new Set(await rpc('agenda_blocked')); const starts=available.filter(s=>!blocked.has(s));
           body={date,timeZone:ZONE,slots:await Promise.all(starts.map(async start=>({id:await mint(start),start})))};
         } else if(path==='appointments'&&req.method==='POST')body=await appointment(c,req);
+        else if(path==='cancellation'&&req.method==='POST')body=await cancellation(req);
         else throw new ApiError(404,'not_found');
       }
     } catch(e) {const known = e instanceof ApiError || e instanceof GoogleCalendarError;status=known?e.status:503;body={error:known?e.code:'service_unavailable'};}

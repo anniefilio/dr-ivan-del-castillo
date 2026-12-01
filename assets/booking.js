@@ -168,6 +168,12 @@
    result.hidden = false; result.focus({ preventScroll: true });
    bookingLocked = true;
    setStatus('Tu cita está confirmada.');
+   if (payload.cancellationUrl) {
+    try {
+     const manage=new URL(payload.cancellationUrl);
+     if(manage.origin===window.location.origin && manage.pathname==='/cancelar-cita/' && !manage.search && /^[A-Za-z0-9_-]{1,1400}\.[a-f0-9]{64}$/.test(manage.hash.slice(1))) window.sessionStorage.setItem('ivan_cancel_url',manage.href);
+    } catch { /* The invitation also contains the private cancellation link. */ }
+   }
    if (thanksTarget) window.location.assign(thanksTarget);
   } catch {
    bookingLocked = true;
