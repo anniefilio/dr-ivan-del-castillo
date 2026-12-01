@@ -117,5 +117,14 @@ export function createGoogleProvider({ env, fetcher = fetch, now = () => Date.no
       saved.attendees?.some(a => a.email?.toLowerCase() === patient.email.toLowerCase()), 502, 'confirmation_unknown');
     return eventId;
   }
-  return { availability, book };
+  async function reservationVacated(reference, originalStart) {
+    const c = googleConfiguration(env);
+    requireValue(typeof reference === 'string' && /^[a-f0-9]{64}$/.test(reference), 422, 'invalid_request');
+    const event = await request(`https://www.googleapis.com/calendar/v3/calendars/${encodeURIComponent(c.calendarId)}/events/${reference}?fields=id,status,start,extendedProperties`, { headers: await auth() });
+    if (event?.id !== reference) return false;
+    if (event.status === 'cancelled') return true;
+    return event.status === 'confirmed' && event.extendedProperties?.private?.bookingKey === reference &&
+      Number.isFinite(Date.parse(event.start?.dateTime)) && Date.parse(event.start.dateTime) !== Date.parse(originalStart);
+  }
+  return { availability, book, reservationVacated };
 }

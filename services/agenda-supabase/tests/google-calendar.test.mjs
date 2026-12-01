@@ -6,7 +6,7 @@ const now=Date.parse('2026-11-30T16:00:00Z');
 const env={GOOGLE_CLIENT_ID:'fake-client',GOOGLE_CLIENT_SECRET:'fake-secret',GOOGLE_REFRESH_TOKEN:'fake-refresh',GOOGLE_CALENDAR_ID:'ivan@example.invalid',GOOGLE_CALENDAR_BUSY_IDS:JSON.stringify(['ivan@example.invalid','eleonor@example.invalid','docplanner@example.invalid','familia@example.invalid'])};
 const start='2026-12-02T17:00:00.000Z',key='11111111-1111-4111-8111-111111111111';
 const patient={name:'Prueba',surname:'Sistema',email:'test@example.invalid',phone:'5512345678'};
-function fixture({busy={},missing,errors,insertFailure,mismatch,duplicate=false,tokenFailure=false}={}) {
+function fixture({busy={},missing,errors,insertFailure,mismatch,duplicate=false,tokenFailure=false,readEvent}={}) {
  const calls=[];let saved;
  const fetcher=async(url,options)=>{
   calls.push({url,options});
@@ -21,7 +21,7 @@ function fixture({busy={},missing,errors,insertFailure,mismatch,duplicate=false,
    if(duplicate)return Response.json({error:'duplicate'},{status:409});
    return Response.json(mismatch?{...saved,start:{dateTime:'2026-12-02T18:00:00Z'}}:saved);
   }
-  return Response.json(saved);
+  return Response.json(readEvent??saved);
  };
  return {calls,provider:createGoogleProvider({env,fetcher,now:()=>now}),get saved(){return saved;}};
 }
@@ -61,7 +61,14 @@ test('Google gateway requires reviewed schedule and validates anti-bot host/acti
  let handler=createHandler({env:e,providerOverride,rpcOverride:async()=>true});assert.equal((await handler(req('availability?date=2026-12-02'))).status,503);assert.equal(calls,0);
  const enabled={...e,TURNSTILE_SECRET_KEY:'fake-turnstile',TURNSTILE_EXPECTED_HOSTNAME:'drcolumnavertebral.com',GOOGLE_SCHEDULE_REVIEWED:'true'};
  for(const result of [{success:false},{success:true,hostname:'wrong.invalid',action:'appointment'},{success:true,hostname:'drcolumnavertebral.com',action:'wrong'}]) {
-  handler=createHandler({env:enabled,providerOverride,rpcOverride:async(name)=>name==='agenda_attempt'?{state:'new'}:true,fetcher:async()=>Response.json(result)});
+  handler=createHandler({env:enabled,providerOverride,rpcOverride:async(name)=>name==='agenda_google_attempt'?{state:'new'}:true,fetcher:async()=>Response.json(result)});
   const res=await handler(req('appointments',{slotId:'invalid',patient,privacyAccepted:true,humanToken:'fake-token'}));assert.equal(res.status,422);assert.equal((await res.json()).error,'human_verification_failed');
  }
+});
+
+test('only an explicitly cancelled or moved Google event releases a confirmed hold',async()=>{
+ const id='a'.repeat(64);
+ assert.equal(await fixture({readEvent:{id,status:'cancelled'}}).provider.reservationVacated(id,start),true);
+ assert.equal(await fixture({readEvent:{id,status:'confirmed',start:{dateTime:'2026-12-02T18:00:00Z'},extendedProperties:{private:{bookingKey:id}}}}).provider.reservationVacated(id,start),true);
+ for(const readEvent of [{id,status:'confirmed',start:{dateTime:start}},{id,status:'confirmed',start:{dateTime:'bad'}},{id:'other',status:'cancelled'}])assert.equal(await fixture({readEvent}).provider.reservationVacated(id,start),false);
 });

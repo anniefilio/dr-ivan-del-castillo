@@ -28,7 +28,7 @@ Proyecto previsto: `kpxchhavqhqwvsmzrbyo`. Revisar primero las migraciones y fun
 
 ## Activación controlada
 
-1. Guardar código en GitHub. Revisar la migración existente `202611110001_private_booking.sql` y el esquema privado antes de aplicar. Hacer dry-run y desplegar únicamente la función `agenda` desde esta carpeta, sin cambiar la integración de GitHub de todo el proyecto.
+1. Guardar código en GitHub. Revisar las migraciones `202611110001_private_booking.sql` y `202611300001_google_booking.sql` y el esquema privado antes de aplicar. Hacer dry-run y desplegar únicamente la función `agenda` desde esta carpeta, sin cambiar la integración de GitHub de todo el proyecto.
 2. Verificar OAuth, permisos de los cuatro calendarios, bloqueos, horario, recepción de invitación, reintentos y concurrencia **en un calendario de prueba**. Las pruebas incluidas no sustituyen una prueba real en Postgres ni Google.
 3. Revisar los avisos de privacidad para explicar el procesamiento transitorio de contactos en Supabase, la invitación de Google y la verificación de Cloudflare. Conservar el plugin de consentimiento y la carga de Analytics únicamente desde GTM.
 4. Poner URL real del endpoint en `frontend/google-booking.html`, junto con la clave pública Turnstile. Nunca secretos. El fragmento va acompañado de `assets/booking-core.js` y `assets/booking.js`, con nuevas versiones de caché. Ajustar la ruta con prefijo en la copia de GitHub Pages; el tema de WordPress normaliza los enlaces locales.
@@ -39,7 +39,7 @@ Proyecto previsto: `kpxchhavqhqwvsmzrbyo`. Revisar primero las migraciones y fun
 ## Límites pendientes antes de producción
 
 - Google Calendar no tiene una operación atómica "crear solo si sigue libre". El bloqueo Postgres evita dos reservas del servidor en un mismo horario; no serializa escrituras externas de Google, Doctoralia u otros operadores. Se revalida disponibilidad inmediatamente antes del alta, pero una escritura externa concurrente sigue requiriendo revisión operativa. No alterar la integración Doctoralia.
-- El esquema existente conserva bloqueos de reservas confirmadas y de respuestas inciertas. Para volver a ofrecer un horario cancelado se necesita reconciliar el estado de Google y liberar el bloqueo privado de forma controlada. No borrar registros para forzar reintentos. No activar sin probar el procedimiento de cancelaciones y movimientos.
+- La disponibilidad reconcilia las reservas Google confirmadas: libera un horario únicamente si los cuatro calendarios lo muestran libre y Google confirma que el evento original se canceló o cambió de horario. Un evento inaccesible, una respuesta incierta o un error conserva el bloqueo. Los intentos pendientes o inciertos requieren revisión privada; nunca se liberan automáticamente. Probar el procedimiento real de cancelaciones y movimientos antes de activar.
 - La invitación no garantiza la entrega de correo ni un recordatorio al invitado 24 horas antes: los recordatorios del evento dependen de Google y de los ajustes del destinatario. El recordatorio configurado en la API corresponde al calendario organizador.
 - No usar una visita directa a gracias como prueba de reserva ni como conversión confirmada. No se añadieron conversiones falsas ni se cambiaron etiquetas de GTM.
 

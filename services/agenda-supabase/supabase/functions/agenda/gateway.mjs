@@ -105,6 +105,18 @@ export function createHandler({env, fetcher=fetch, rpcOverride, providerOverride
     assert(p?.status==='booked' && ['string','number'].includes(typeof p.id) && String(p.id).trim() && isoStart(p.start_at)===start,502,'confirmation_unknown');
     return String(p.id);
   }
+  async function reconcileGoogle(date, starts) {
+    const held = await rpc('agenda_google_candidates', {p_date:date});
+    assert(Array.isArray(held),503,'service_unavailable');
+    const provider = providerOverride || google;
+    await Promise.all(held.filter(row => starts.includes(row.slot)).map(async row => {
+      try {
+        if (await provider.reservationVacated(row.reference,row.slot)) {
+          await rpc('agenda_google_release',{p_key:row.key,p_reference:row.reference});
+        }
+      } catch { /* Keep the hold when event state or database update is uncertain. */ }
+    }));
+  }
   async function mint(start) {
     const value=btoa(JSON.stringify({start,exp:Date.now()+600000})).replace(/=/g,'').replace(/\+/g,'-').replace(/\//g,'_');
     return value+'.'+await sign(value);
@@ -131,7 +143,7 @@ export function createHandler({env, fetcher=fetch, rpcOverride, providerOverride
     assert(typeof id==='string' && /^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/.test(id));
     const fp=await sign(JSON.stringify({patient,slot:body.slotId}));
     const args={p_key:id,p_fingerprint:fp,p_slot:'',p_claim:false};
-    let state=await rpc('agenda_attempt',args);
+    let state=await rpc(isGoogle?'agenda_google_attempt':'agenda_attempt',args);
     if(state.state==='confirmed')return state.response;
     assert(state.state!=='mismatch',422,'idempotency_key_reused');assert(state.state==='new',503,'confirmation_unknown');
     if (isGoogle) {
@@ -144,7 +156,7 @@ export function createHandler({env, fetcher=fetch, rpcOverride, providerOverride
     }
     const start=await unseal(body.slotId);
     assert((await availability(c,dayKey(new Date(start)))).includes(start),409,'slot_unavailable');
-    state=await rpc('agenda_attempt',{...args,p_slot:start,p_claim:true});
+    state=await rpc(isGoogle?'agenda_google_attempt':'agenda_attempt',{...args,p_slot:start,p_claim:true});
     if(state.state==='confirmed')return state.response;
     assert(state.state==='claimed',503,'confirmation_unknown');
     try {
@@ -170,7 +182,9 @@ export function createHandler({env, fetcher=fetch, rpcOverride, providerOverride
         assert(await rpc('agenda_limit',{p_bucket:req.method==='POST'?'global_booking':'global_availability',p_max:req.method==='POST'?12:120}),429,'too_many_requests');
         if(path==='availability'&&req.method==='GET') {
           const date=validDay(new URL(req.url).searchParams.get('date'));
-          const blocked=new Set(await rpc('agenda_blocked')); const starts=(await availability(c,date)).filter(s=>!blocked.has(s));
+          const available=await availability(c,date);
+          if(isGoogle)await reconcileGoogle(date,available);
+          const blocked=new Set(await rpc('agenda_blocked')); const starts=available.filter(s=>!blocked.has(s));
           body={date,timeZone:ZONE,slots:await Promise.all(starts.map(async start=>({id:await mint(start),start})))};
         } else if(path==='appointments'&&req.method==='POST')body=await appointment(c,req);
         else throw new ApiError(404,'not_found');
