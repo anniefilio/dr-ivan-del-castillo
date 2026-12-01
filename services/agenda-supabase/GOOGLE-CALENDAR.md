@@ -1,0 +1,59 @@
+# Google Calendar y página de gracias
+
+Estado: adaptador y redirección preparados y probados con proveedores simulados. **No está activado en producción.** La agenda pública de Google continúa funcionando. No hay credenciales en el repositorio.
+
+## Flujo nuevo
+
+1. El formulario del sitio pide al servidor los horarios libres.
+2. El servidor consulta exclusivamente disponibilidad (FreeBusy) de los cuatro calendarios configurados: Ivan, Agenda Eleonor, Docplanner y Familia. Si falta uno o no tiene permisos, no ofrece horarios.
+3. El paciente selecciona horario y escribe nombre, apellido, correo y teléfono. Acepta el aviso de privacidad y completa la verificación contra automatización.
+4. El servidor vuelve a consultar disponibilidad, toma el bloqueo persistente de Postgres y crea un evento privado en el calendario del doctor. Envía invitación con `sendUpdates=all`.
+5. Solo una respuesta de Google con estado confirmado, ID, horario y asistente correctos produce una confirmación. Solo esa respuesta permite navegar a `/agendar-cita/gracias/`. No se añaden datos personales a la URL, a Analytics ni a almacenamiento del navegador.
+6. Una respuesta incierta bloquea reintentos. La referencia se revisa de forma privada; no se afirma que la cita falló ni se crea otra automáticamente.
+
+Reglas del sitio: lunes a viernes, 11:00–20:00, última cita a las 19:00, duración 60 minutos, mínimo 24 horas y horizonte de 21 días, zona `America/Mexico_City`. Los periodos ocupados se bloquean, incluidos los eventos de día completo devueltos por Google. FreeBusy no replica las excepciones de una página de reservas: es obligatorio revisar que las vacaciones, ausencias y otros bloqueos estén como eventos ocupados en alguno de los cuatro calendarios.
+
+## Conexión privada necesaria
+
+Proyecto previsto: `kpxchhavqhqwvsmzrbyo`. Revisar primero las migraciones y funciones que ya existan. No tocar el servicio de facturación ni modificar el working directory de la integración de GitHub, porque podría desplegar otras carpetas.
+
+- Habilitar Google Calendar API en el proyecto Google Cloud autorizado del doctor.
+- Crear un cliente OAuth y obtener autorización offline de **la cuenta que administra el calendario del doctor**. El administrador debe aprobar el acceso. No usar la cuenta personal de Annie por suposición.
+- Permisos necesarios: `https://www.googleapis.com/auth/calendar.events` y `https://www.googleapis.com/auth/calendar.events.freebusy`. Permiten administrar eventos y consultar disponibilidad; no requieren Gmail ni Drive. El token debe tener acceso a los cuatro calendarios.
+- Copiar los IDs reales desde la configuración de los calendarios. No inferirlos por su nombre ni usar `primary`.
+- Guardar `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REFRESH_TOKEN`, `GOOGLE_CALENDAR_ID` y `GOOGLE_CALENDAR_BUSY_IDS` en Edge Function Secrets. El último valor es un arreglo JSON de cuatro IDs únicos, incluido el calendario de destino.
+- Crear un widget Turnstile para `drcolumnavertebral.com`. Guardar su secreto como `TURNSTILE_SECRET_KEY`, su hostname esperado y usar la clave pública solamente en el formulario, con acción `appointment`. El servidor valida éxito, hostname y acción. No registrar tokens ni claves en logs o Git.
+- `BOOKING_PROVIDER=google`, `ALLOWED_ORIGINS=https://drcolumnavertebral.com`, `BOOKING_ENABLED=false` durante configuración. Generar `BOOKING_SIGNING_SECRET` privado, de al menos 32 caracteres.
+- Solo después de revisar las reglas reales, usar `GOOGLE_SCHEDULE_REVIEWED=true`.
+
+## Activación controlada
+
+1. Guardar código en GitHub. Revisar la migración existente `202611110001_private_booking.sql` y el esquema privado antes de aplicar. Hacer dry-run y desplegar únicamente la función `agenda` desde esta carpeta, sin cambiar la integración de GitHub de todo el proyecto.
+2. Verificar OAuth, permisos de los cuatro calendarios, bloqueos, horario, recepción de invitación, reintentos y concurrencia **en un calendario de prueba**. Las pruebas incluidas no sustituyen una prueba real en Postgres ni Google.
+3. Revisar los avisos de privacidad para explicar el procesamiento transitorio de contactos en Supabase, la invitación de Google y la verificación de Cloudflare. Conservar el plugin de consentimiento y la carga de Analytics únicamente desde GTM.
+4. Poner URL real del endpoint en `frontend/google-booking.html`, junto con la clave pública Turnstile. Nunca secretos. El fragmento va acompañado de `assets/booking-core.js` y `assets/booking.js`, con nuevas versiones de caché. Ajustar la ruta con prefijo en la copia de GitHub Pages; el tema de WordPress normaliza los enlaces locales.
+5. Sustituir los embeds antiguos del sitio en una sola publicación; no dejar una segunda vía de reserva visible junto al formulario nuevo. Habilitar el servidor solamente cuando los pasos anteriores estén verificados.
+6. Actualizar el texto de gracias: ahora Google envía una invitación de evento. Para cambios/cancelaciones indicar que se contacte al consultorio; **no prometer los enlaces automáticos de la antigua página de reservas**.
+7. Armar tema desde `git archive HEAD`, publicar, sincronizar páginas y vaciar caché. Verificar móvil (375 px) y escritorio. La reserva de prueba debe redirigir en la misma pestaña; un error nunca debe hacerlo.
+
+## Límites pendientes antes de producción
+
+- Google Calendar no tiene una operación atómica "crear solo si sigue libre". El bloqueo Postgres evita dos reservas del servidor en un mismo horario; no serializa escrituras externas de Google, Doctoralia u otros operadores. Se revalida disponibilidad inmediatamente antes del alta, pero una escritura externa concurrente sigue requiriendo revisión operativa. No alterar la integración Doctoralia.
+- El esquema existente conserva bloqueos de reservas confirmadas y de respuestas inciertas. Para volver a ofrecer un horario cancelado se necesita reconciliar el estado de Google y liberar el bloqueo privado de forma controlada. No borrar registros para forzar reintentos. No activar sin probar el procedimiento de cancelaciones y movimientos.
+- La invitación no garantiza la entrega de correo ni un recordatorio al invitado 24 horas antes: los recordatorios del evento dependen de Google y de los ajustes del destinatario. El recordatorio configurado en la API corresponde al calendario organizador.
+- No usar una visita directa a gracias como prueba de reserva ni como conversión confirmada. No se añadieron conversiones falsas ni se cambiaron etiquetas de GTM.
+
+## Pruebas sin datos reales
+
+```sh
+node --test services/agenda-supabase/tests/google-calendar.test.mjs tests/booking-redirect.test.cjs
+node --input-type=module -e "import('./services/agenda-supabase/tests/gateway.test.mjs').then(async m=>console.log(await m.runTests()))"
+```
+
+Incluyen calendarios inaccesibles, solapamientos, límites temporales, OAuth, invitación, confirmación incorrecta, errores, ID determinista, duplicados, verificación contra bots, consentimiento y redirección exclusivamente después de confirmación válida. No reservan citas reales.
+
+Fuentes oficiales:
+- https://developers.google.com/workspace/calendar/api/v3/reference/freebusy/query
+- https://developers.google.com/workspace/calendar/api/v3/reference/events/insert
+- https://developers.google.com/identity/protocols/oauth2/web-server
+- https://developers.cloudflare.com/turnstile/get-started/server-side-validation/

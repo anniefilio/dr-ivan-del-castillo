@@ -1,0 +1,24 @@
+<!-- Activar solo después de verificar el servidor y los cuatro calendarios. -->
+<section class="native-booking contact-calendar" data-native-booking data-booking-endpoint="" data-booking-horizon="21" data-booking-thanks="/agendar-cita/gracias/" data-turnstile-sitekey="" hidden aria-label="Agenda de citas">
+ <p class="booking-caption">Agenda tu consulta <span class="booking-pending">Conexión pendiente</span></p>
+ <p class="booking-location">Consulta de 60 minutos · $1,700 MXN · Hospital Ángeles Metropolitano</p>
+ <div class="booking-month-nav"><button type="button" data-booking-prev>Anterior</button><h3 data-booking-month></h3><button type="button" data-booking-next>Siguiente</button></div>
+ <div class="booking-weekdays" aria-hidden="true"><span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span></div>
+ <div class="booking-days" data-booking-days aria-label="Fechas disponibles"></div>
+ <div class="booking-availability"><h3 data-booking-date></h3><p class="booking-status" data-booking-status role="status" aria-live="polite"></p><div class="booking-slots" data-booking-slots></div></div>
+ <form class="booking-form" data-booking-form hidden>
+  <h3>Confirma tu cita</h3><p data-booking-selection></p>
+  <div class="booking-fields">
+   <label>Nombre<input name="name" autocomplete="given-name" minlength="2" maxlength="80" required></label>
+   <label>Apellidos<input name="surname" autocomplete="family-name" minlength="2" maxlength="100" required></label>
+   <label>Correo electrónico<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+   <label>Teléfono<input name="phone" type="tel" autocomplete="tel" minlength="10" maxlength="24" required></label>
+  </div>
+  <label class="booking-consent"><input name="privacy" type="checkbox" required><span>He leído el <a href="/privacidad/">aviso de privacidad</a> y acepto el uso de mis datos de contacto para gestionar esta cita en Google Calendar.</span></label>
+  <div data-booking-human></div>
+  <button class="button booking-confirm" type="submit">Confirmar cita</button>
+  <p class="booking-note">No incluyas síntomas ni información médica. Para cambiar o cancelar una cita, llama al 55 7533 9867.</p>
+ </form>
+ <div class="booking-result" data-booking-result hidden tabindex="-1"><h3>Cita confirmada</h3><p data-booking-confirmed-date></p><p>Referencia: <span data-booking-reference></span></p><a href="/agendar-cita/gracias/">Continuar</a></div>
+</section>
+<!-- Cargar booking-core.js y booking.js con defer, después del CSS booking.css. -->

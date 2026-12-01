@@ -12,9 +12,31 @@
  const form = find('[data-booking-form]');
  const result = find('[data-booking-result]');
  const submit = form.querySelector('button[type="submit"]');
- const today = core.dateKey(Date.now()), lastDay = core.addDays(today, 90);
+ const today = core.dateKey(Date.now()), lastDay = core.addDays(today, app.dataset.bookingHorizon === '21' ? 21 : 90);
  let selectedDay = today, month = today.slice(0, 7), selectedSlot = null, slots = [];
  let requestNumber = 0, availabilityRequest, submitting = false, bookingLocked = false, requestKey;
+ let humanToken = '', humanWidget = null;
+ const needsHumanCheck = !!app.dataset.turnstileSitekey;
+ const thanksTarget = core.confirmationTarget(app.dataset.bookingThanks, window.location.href);
+ function resetHumanCheck() {
+  humanToken = '';
+  if (humanWidget !== null) window.turnstile?.reset(humanWidget);
+ }
+ if (needsHumanCheck) {
+  const challengeScript = document.createElement('script');
+  challengeScript.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+  challengeScript.async = true;
+  challengeScript.onload = () => {
+   humanWidget = window.turnstile.render(find('[data-booking-human]'), {
+    sitekey: app.dataset.turnstileSitekey, action: 'appointment',
+    callback: token => { humanToken = token; },
+    'expired-callback': () => { humanToken = ''; },
+    'error-callback': () => { humanToken = ''; setStatus('No pudimos verificar el formulario. Recarga la página o llama al consultorio.'); }
+   });
+  };
+  challengeScript.onerror = () => setStatus('No pudimos cargar la verificación. Recarga la página o llama al consultorio.');
+  document.head.append(challengeScript);
+ }
  let endpoint = null;
  const rawEndpoint = app.dataset.bookingEndpoint.trim();
  if (rawEndpoint) {
@@ -120,6 +142,8 @@
  form.addEventListener('submit', async event => {
   event.preventDefault();
   if (submitting || bookingLocked || !endpoint || !selectedSlot || !form.reportValidity()) return;
+  if (form.elements.namedItem('privacy')?.checked !== true) return;
+  if (needsHumanCheck && !humanToken) { setStatus('Completa la verificación del formulario antes de confirmar.'); return; }
   const surname = form.elements.namedItem('surname');
   const name = form.elements.namedItem('name'), phone = form.elements.namedItem('phone'), email = form.elements.namedItem('email');
   name.setCustomValidity(name.value.trim().length >= 2 ? '' : 'Escribe tu nombre.');
@@ -130,10 +154,11 @@
   setStatus('Enviando tu solicitud de reserva…');
   const slot = selectedSlot;
   const bookingController = new AbortController();
-  const bookingTimeout = window.setTimeout(() => bookingController.abort(), 20000);
+  const bookingTimeout = window.setTimeout(() => bookingController.abort(), needsHumanCheck ? 75000 : 20000);
   try {
-   const response = await fetch(`${endpoint}/appointments`, { method: 'POST', signal: bookingController.signal, credentials: 'omit', cache: 'no-store', headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'Idempotency-Key': requestKey }, body: JSON.stringify({ slotId: slot.id, patient: { name: name.value.trim(), surname: surname.value.trim(), phone: phone.value.trim(), email: email.value.trim() }, privacyAccepted: true }) });
-   if (response.status === 409) { submitting = false; await loadAvailability(); setStatus('Ese horario acaba de ocuparse. Selecciona otro horario disponible.'); return; }
+   const response = await fetch(`${endpoint}/appointments`, { method: 'POST', signal: bookingController.signal, credentials: 'omit', cache: 'no-store', headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'Idempotency-Key': requestKey }, body: JSON.stringify({ slotId: slot.id, patient: { name: name.value.trim(), surname: surname.value.trim(), phone: phone.value.trim(), email: email.value.trim() }, privacyAccepted: true, ...(needsHumanCheck ? { humanToken } : {}) }) });
+   if (response.status === 422) { resetHumanCheck(); submit.disabled = false; setStatus('Revisa tus datos y completa de nuevo la verificación antes de confirmar.'); return; }
+   if (response.status === 409) { resetHumanCheck(); submitting = false; await loadAvailability(); setStatus('Ese horario acaba de ocuparse. Selecciona otro horario disponible.'); return; }
    if (!response.ok) throw new Error('Reservation not confirmed');
    const payload = await response.json();
    if (!core.confirmedBooking(payload, slot)) throw new Error('Invalid confirmation');
@@ -143,6 +168,7 @@
    result.hidden = false; result.focus({ preventScroll: true });
    bookingLocked = true;
    setStatus('Tu cita está confirmada.');
+   if (thanksTarget) window.location.assign(thanksTarget);
   } catch {
    bookingLocked = true;
    setStatus('No pudimos verificar la confirmación. Contacta al consultorio antes de volver a enviar la solicitud.');

@@ -1,3 +1,4 @@
+import { createGoogleProvider, googleConfiguration, GoogleCalendarError } from './google-calendar.mjs';
 // Shared Edge/Node module. Provider and database credentials stay server-side.
 const ZONE = 'America/Mexico_City';
 const enc = new TextEncoder();
@@ -39,6 +40,8 @@ function contact(body) {
 export function createHandler({env, fetcher=fetch, rpcOverride, providerOverride}={}) {
   const origins = new Set((env.ALLOWED_ORIGINS||'').split(',').filter(Boolean));
   let token, tokenUntil=0;
+  const isGoogle = env.BOOKING_PROVIDER === 'google';
+  const google = isGoogle ? createGoogleProvider({env, fetcher}) : null;
   async function jsonFetch(url, options={}) {
     try {
       const res=await fetcher(url,{...options,redirect:'error',signal:AbortSignal.timeout(8000)});
@@ -52,6 +55,12 @@ export function createHandler({env, fetcher=fetch, rpcOverride, providerOverride
     } catch(e) { if(e instanceof ApiError)throw e; throw new ApiError(502,'provider_unavailable'); }
   }
   function configuration() {
+    if (isGoogle) {
+      assert(env.SUPABASE_URL && env.SUPABASE_SERVICE_ROLE_KEY && env.BOOKING_SIGNING_SECRET?.length>=32,503,'not_configured');
+      assert(env.TURNSTILE_SECRET_KEY && env.TURNSTILE_EXPECTED_HOSTNAME === 'drcolumnavertebral.com' && env.GOOGLE_SCHEDULE_REVIEWED === 'true',503,'not_configured');
+      return googleConfiguration(env);
+    }
+    assert(!env.BOOKING_PROVIDER || env.BOOKING_PROVIDER === 'docplanner',503,'not_configured');
     const base=new URL(env.DOCPLANNER_BASE_URL);
     assert(base.protocol==='https:' && base.pathname==='/' && !base.username && !base.password && !base.search && !base.hash,503,'not_configured');
     assert(env.SUPABASE_URL && env.SUPABASE_SERVICE_ROLE_KEY && env.DOCPLANNER_CLIENT_ID && env.DOCPLANNER_CLIENT_SECRET && env.BOOKING_SIGNING_SECRET?.length>=32,503,'not_configured');
@@ -81,6 +90,7 @@ export function createHandler({env, fetcher=fetch, rpcOverride, providerOverride
   const resource=c=>c.base+'/api/v3/integration/facilities/'+c.ids[0]+'/doctors/'+c.ids[1]+'/addresses/'+c.ids[2];
   async function availability(c,day) {
     if(providerOverride)return providerOverride.availability(day);
+    if(isGoogle)return google.availability(day);
     // Contemporary Mexico City uses UTC-06; constrain to the 90-day horizon.
     const begin=new Date(day+'T00:00:00-06:00'); const end=new Date(+begin+86400000);
     const q=new URLSearchParams({start:begin.toISOString(),end:end.toISOString()});
@@ -88,8 +98,9 @@ export function createHandler({env, fetcher=fetch, rpcOverride, providerOverride
     assert(Array.isArray(p?._items) && (p.pages??1)===1 && !p._links?.next,502,'provider_unavailable');
     return [...new Set(p._items.map(item=>isoStart(item.start)))].filter(s=>dayKey(new Date(s))===day && +new Date(s)>Date.now()).sort();
   }
-  async function book(c,start,patient) {
+  async function book(c,start,patient,key) {
     if(providerOverride)return providerOverride.book(start,patient);
+    if(isGoogle)return google.book(start,patient,key);
     const p=await jsonFetch(resource(c)+'/slots/'+encodeURIComponent(start)+'/book',{method:'POST',headers:{...await auth(c),'Content-Type':'application/json'},body:JSON.stringify({address_service_id:c.ids[3],duration:c.duration,is_returning:false,acted_by:'patient',patient})});
     assert(p?.status==='booked' && ['string','number'].includes(typeof p.id) && String(p.id).trim() && isoStart(p.start_at)===start,502,'confirmation_unknown');
     return String(p.id);
@@ -123,18 +134,26 @@ export function createHandler({env, fetcher=fetch, rpcOverride, providerOverride
     let state=await rpc('agenda_attempt',args);
     if(state.state==='confirmed')return state.response;
     assert(state.state!=='mismatch',422,'idempotency_key_reused');assert(state.state==='new',503,'confirmation_unknown');
+    if (isGoogle) {
+      assert(typeof body.humanToken === 'string' && body.humanToken.length > 0 && body.humanToken.length <= 2048,422,'human_verification_required');
+      const verified = await jsonFetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
+        method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},
+        body:new URLSearchParams({secret:env.TURNSTILE_SECRET_KEY,response:body.humanToken}).toString()
+      });
+      assert(verified?.success === true && verified.hostname === env.TURNSTILE_EXPECTED_HOSTNAME && verified.action === 'appointment',422,'human_verification_failed');
+    }
     const start=await unseal(body.slotId);
     assert((await availability(c,dayKey(new Date(start)))).includes(start),409,'slot_unavailable');
     state=await rpc('agenda_attempt',{...args,p_slot:start,p_claim:true});
     if(state.state==='confirmed')return state.response;
     assert(state.state==='claimed',503,'confirmation_unknown');
     try {
-      const reference=await book(c,start,patient);
+      const reference=await book(c,start,patient,id);
       const result={status:'confirmed',reference,slotId:body.slotId,start};
       assert(await rpc('agenda_finish',{p_key:id,p_state:'confirmed',p_response:result}),503,'confirmation_unknown');
       return result;
     } catch(e) {
-      await rpc('agenda_finish',{p_key:id,p_state:e instanceof ApiError&&e.status===409?'conflict':'unknown',p_response:null}).catch(()=>{});
+      await rpc('agenda_finish',{p_key:id,p_state:(e instanceof ApiError || e instanceof GoogleCalendarError)&&e.status===409?'conflict':'unknown',p_response:null}).catch(()=>{});
       throw e;
     }
   }
@@ -156,7 +175,7 @@ export function createHandler({env, fetcher=fetch, rpcOverride, providerOverride
         } else if(path==='appointments'&&req.method==='POST')body=await appointment(c,req);
         else throw new ApiError(404,'not_found');
       }
-    } catch(e) {status=e instanceof ApiError?e.status:503;body={error:e instanceof ApiError?e.code:'service_unavailable'};}
+    } catch(e) {const known = e instanceof ApiError || e instanceof GoogleCalendarError;status=known?e.status:503;body={error:known?e.code:'service_unavailable'};}
     return new Response(JSON.stringify(body),{status,headers});
   };
 }

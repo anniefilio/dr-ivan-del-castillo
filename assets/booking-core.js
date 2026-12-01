@@ -39,5 +39,13 @@
   }).sort((a, b) => Date.parse(a.start) - Date.parse(b.start));
  };
  const confirmedBooking = (payload, slot) => payload?.status === 'confirmed' && typeof payload.reference === 'string' && !!payload.reference.trim() && payload.slotId === slot.id && Date.parse(payload.start) === Date.parse(slot.start);
- root.ClinicBookingCore = Object.freeze({ ZONE, dateKey, parseDay, addDays, monthCells, shiftMonth, validateSlots, confirmedBooking });
+ const confirmationTarget = (raw, base) => {
+  try {
+   const current = new URL(base), target = new URL(raw, current);
+   if (!raw || target.origin !== current.origin || target.username || target.password || target.search || target.hash) return null;
+   if (!['/agendar-cita/gracias/', '/dr-ivan-del-castillo/agendar-cita/gracias/'].includes(target.pathname)) return null;
+   return target.href;
+  } catch { return null; }
+ };
+ root.ClinicBookingCore = Object.freeze({ ZONE, dateKey, parseDay, addDays, monthCells, shiftMonth, validateSlots, confirmedBooking, confirmationTarget });
 })(typeof window === 'undefined' ? globalThis : window);

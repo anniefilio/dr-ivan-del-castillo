@@ -1,5 +1,7 @@
 # Agenda en Supabase
 
+> **Actualización 30 nov 2026:** está preparado el adaptador de Google Calendar y la redirección tras reserva confirmada. Ver [GOOGLE-CALENDAR.md](GOOGLE-CALENDAR.md) para conexión, pruebas y límites pendientes. No está activado en producción. La documentación de Doctoralia que sigue se conserva como antecedente; no implica permiso para modificar esa integración.
+
 > **Ubicación (18 nov 2026).** Esta carpeta vive en `services/agenda-supabase/` del repo `anniefilio/dr-ivan-del-castillo` a propósito. La integración de Supabase del proyecto `kpxchhavqhqwvsmzrbyo` usa working directory `.` y despliega desde `main`: si `supabase/` estuviera en la raíz, cada push aplicaría la migración al proyecto real. Para desplegar, primero Annie lo aprueba y se ajusta el working directory de la integración (o se mueve la carpeta) a propósito.
 
 Implementación elegida para el servidor de agenda: **Supabase Edge Functions + Postgres**. Sustituye el borrador portable de Python. No necesita un VPS, Docker en producción ni un servidor adicional al proyecto de Supabase.

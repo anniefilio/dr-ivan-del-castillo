@@ -24,3 +24,8 @@ __pycache__/
 *.temp
 *.swp
 *.swo
+
+# Credenciales locales: conservar únicamente ejemplos sin valores reales
+.env
+.env.*
+!.env.example
