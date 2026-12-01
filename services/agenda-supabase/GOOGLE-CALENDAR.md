@@ -73,3 +73,10 @@ WhatsApp automático sigue pendiente de conectar la cuenta Business del teléfon
 ## Enlace corto de cancelación (1 de diciembre de 2026)
 
 La invitación muestra «Cancelar mi cita» como enlace HTML, no la dirección completa. El enlace nuevo mide unos 140 caracteres: lleva solo la clave del intento y la hora, firmadas; la referencia del evento se recalcula en el servidor. Los enlaces largos emitidos antes siguen funcionando. Requiere volver a desplegar la función `agenda`; no requiere publicar WordPress.
+
+## Cuenta y avisos (decisión del 1 de diciembre de 2026)
+
+- La API usa la cuenta de Google personal del doctor, la misma que sincroniza Doctoralia. `GOOGLE_REFRESH_TOKEN` se autoriza con esa cuenta y `GOOGLE_CALENDAR_ID` es su calendario. No anotar ese correo en el repositorio.
+- Cada cita invita al paciente y a info@drcolumnavertebral.com; ninguno ve al otro invitado. La cancelación avisa a ambos.
+- Al cancelar se borra el evento de Google. Doctoralia libera el horario solo si su sincronización con ese calendario de Google está activa: revisarlo en Doctoralia.
+- `GOOGLE_CALENDAR_BUSY_IDS` acepta de 1 a 10 calendarios distintos e incluye siempre `GOOGLE_CALENDAR_ID`.

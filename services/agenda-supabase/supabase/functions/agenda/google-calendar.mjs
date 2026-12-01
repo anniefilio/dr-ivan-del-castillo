@@ -2,6 +2,7 @@ import { cancellationUrl } from './cancellation.mjs';
 // Server-side adapter. Never import this module into a public page.
 const ZONE = 'America/Mexico_City';
 const HOUR = 3600000;
+const OFFICE_EMAIL = 'info@drcolumnavertebral.com';
 export class GoogleCalendarError extends Error {
   constructor(status, code) { super(code); this.status = status; this.code = code; }
 }
@@ -14,8 +15,8 @@ export function googleConfiguration(env) {
   try { busyIds = JSON.parse(env.GOOGLE_CALENDAR_BUSY_IDS); } catch { busyIds = null; }
   // Explicit IDs, never a guessed account or the ambiguous "primary" alias.
   const validId = id => typeof id === 'string' && id.length > 3 && id.length <= 1024 && id !== 'primary' && !/[\s\u0000-\u001f]/.test(id);
-  requireValue(validId(env.GOOGLE_CALENDAR_ID) && Array.isArray(busyIds) && busyIds.length === 4 && busyIds.every(validId));
-  requireValue(new Set(busyIds).size === 4 && busyIds.includes(env.GOOGLE_CALENDAR_ID));
+  requireValue(validId(env.GOOGLE_CALENDAR_ID) && Array.isArray(busyIds) && busyIds.length >= 1 && busyIds.length <= 10 && busyIds.every(validId));
+  requireValue(new Set(busyIds).size === busyIds.length && busyIds.includes(env.GOOGLE_CALENDAR_ID));
   requireValue(['GOOGLE_CLIENT_ID', 'GOOGLE_CLIENT_SECRET', 'GOOGLE_REFRESH_TOKEN'].every(k => typeof env[k] === 'string' && !!env[k].trim()));
   return { calendarId: env.GOOGLE_CALENDAR_ID, busyIds, duration: 60 };
 }
@@ -110,7 +111,9 @@ export function createGoogleProvider({ env, fetcher = fetch, now = () => Date.no
         'Rechazar la invitación no cancela la cita. Para cambios: 55 7533 9867.',
       ].join('<br>'),
       start: { dateTime: start, timeZone: ZONE }, end: { dateTime: end, timeZone: ZONE },
-      attendees: [{ email: patient.email, displayName: `${patient.name} ${patient.surname}` }],
+      // The office mailbox gets the same invitation, update and cancellation as the patient.
+      attendees: [{ email: patient.email, displayName: `${patient.name} ${patient.surname}` },
+        ...(patient.email.toLowerCase() === OFFICE_EMAIL ? [] : [{ email: OFFICE_EMAIL, displayName: 'Consultorio Dr. Iván del Castillo' }])],
       transparency: 'opaque', visibility: 'private', status: 'confirmed',
       guestsCanInviteOthers: false, guestsCanModify: false, guestsCanSeeOtherGuests: false,
       reminders: { useDefault: false, overrides: [{ method: 'email', minutes: 1440 }] },
