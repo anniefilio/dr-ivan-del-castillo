@@ -69,3 +69,7 @@ Rechazar una invitación no ejecuta la cancelación. Las citas movidas o ya inic
 Aplicar `202612010001_google_cancellation.sql` y verificar `tests/cancellation-contract.sql` antes de desplegar los cuatro módulos de la función agenda. El RPC solo es ejecutable por service_role. No registrar el cuerpo de `/cancellation` ni el enlace privado. El fragmento del enlace se elimina mediante `cancel-bootstrap.js` antes de cargar analítica; solo se conserva en memoria mientras está abierta esa página. El botón de Gracias usa almacenamiento de sesión opcional, sin datos de contacto; la invitación contiene el enlace aunque el navegador bloquee ese almacenamiento.
 
 WhatsApp automático sigue pendiente de conectar la cuenta Business del teléfono mediante un proveedor oficial compatible. No se migró ni registró de nuevo el número.
+
+## Enlace corto de cancelación (1 de diciembre de 2026)
+
+La invitación muestra «Cancelar mi cita» como enlace HTML, no la dirección completa. El enlace nuevo mide unos 140 caracteres: lleva solo la clave del intento y la hora, firmadas; la referencia del evento se recalcula en el servidor. Los enlaces largos emitidos antes siguen funcionando. Requiere volver a desplegar la función `agenda`; no requiere publicar WordPress.

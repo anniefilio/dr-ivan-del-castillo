@@ -52,3 +52,13 @@ test('database release failure never reports a completed cancellation',async()=>
  const handler=createHandler({env,fetcher:async()=>Response.json({success:true,hostname:env.TURNSTILE_EXPECTED_HOSTNAME,action:'cancellation'}),providerOverride:{manageCancellation:async()=>({status:'cancelled',start})},rpcOverride:async name=>name!=='agenda_google_cancel'});
  const res=await handler(req({token,confirm:true,humanToken:'fake'}));assert.equal(res.status,503);assert.equal((await res.json()).error,'cancellation_release_pending');
 });
+test('real bookings get a short link that maps back to the exact Google event',async()=>{
+ const key='3f2a1b4c-5d6e-4f70-8a9b-0c1d2e3f4a5b',slot='2026-12-22T17:00:00.000Z';
+ const ref=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(key))),b=>b.toString(16).padStart(2,'0')).join('');
+ const token=await cancellationToken(env,ref,slot,key);
+ assert(token.length<=93,`token too long: ${token.length}`);
+ assert.match(token,/^[A-Za-z0-9_-]{1,1400}\.[a-f0-9]{64}$/);
+ const p=await readCancellationToken(env,token,Date.parse('2026-12-01T00:00:00Z'));
+ assert.deepEqual([p.reference,p.start,p.attempt],[ref,slot,key]);
+ await assert.rejects(readCancellationToken(env,token.replace(/^./,c=>c==='A'?'B':'A'),Date.parse('2026-12-01T00:00:00Z')));
+});

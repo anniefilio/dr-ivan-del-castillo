@@ -5,7 +5,8 @@ const HOUR = 3600000;
 export class GoogleCalendarError extends Error {
   constructor(status, code) { super(code); this.status = status; this.code = code; }
 }
-const requireValue = (ok, status = 503, code = 'not_configured') => {
+const escapeHtml = text => String(text).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const requireValue =(ok, status = 503, code = 'not_configured') => {
   if (!ok) throw new GoogleCalendarError(status, code);
 };
 export function googleConfiguration(env) {
@@ -97,7 +98,17 @@ export function createGoogleProvider({ env, fetcher = fetch, now = () => Date.no
     const event = {
       id: eventId, summary: 'Consulta con el Dr. Iván del Castillo',
       location: 'Hospital Ángeles Metropolitano, Torre Platino, consultorio 1202. Tlacotalpan 59, Roma Sur, Ciudad de México.',
-      description: `Consulta de ortopedia y columna. Duración: 60 minutos. Costo: $1,700 MXN (tarjeta de crédito, débito o efectivo).\nPaciente: ${patient.name} ${patient.surname}\nTeléfono: ${patient.phone}\nCancelar esta cita y liberar el horario: ${cancelLink}\nRechazar la invitación no cancela la reserva. Para cambios: 55 7533 9867.`,
+      // Google Calendar renders this HTML in the event and in the invitation email.
+      description: [
+        'Consulta de ortopedia y columna. Duración: 60 minutos.',
+        'Costo: $1,700 MXN (tarjeta de crédito, débito o efectivo).',
+        '',
+        `Paciente: ${escapeHtml(`${patient.name} ${patient.surname}`)}`,
+        `Teléfono: ${escapeHtml(patient.phone)}`,
+        '',
+        `<a href="${escapeHtml(cancelLink)}">Cancelar mi cita</a>`,
+        'Rechazar la invitación no cancela la cita. Para cambios: 55 7533 9867.',
+      ].join('<br>'),
       start: { dateTime: start, timeZone: ZONE }, end: { dateTime: end, timeZone: ZONE },
       attendees: [{ email: patient.email, displayName: `${patient.name} ${patient.surname}` }],
       transparency: 'opaque', visibility: 'private', status: 'confirmed',
