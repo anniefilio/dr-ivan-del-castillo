@@ -12,13 +12,13 @@
    const body=await response.json();if(!response.ok)throw new Error(body.error||'unavailable');return body;
   }finally{clearTimeout(timeout);}
  }
- function cancelled(){form.hidden=true;message('Tu cita fue cancelada en el calendario del doctor y su bloqueo se liberó en la aplicación. El horario podrá reservarse de nuevo si los calendarios no tienen otro evento que lo ocupe.');}
+ function cancelled(){form.hidden=true;app.dataset.state='cancelled';app.querySelector('h1').textContent='Tu cita ha sido cancelada';app.querySelector('.cancellation-return').textContent='Agendar otra cita';message('Gracias por avisarnos. Puedes elegir una nueva fecha cuando lo necesites.');}
  if(!token){message('Abre el enlace privado de cancelación incluido en la invitación de tu cita. Si no lo tienes, llama al 55 7533 9867.');return;}
  request(false).then(body=>{
   if(body.status==='cancelled'&&body.released===true){cancelled();return;}
   if(body.status!=='confirmed'||!Number.isFinite(Date.parse(body.start)))throw new Error();
-  app.querySelector('[data-cancel-date]').textContent=new Intl.DateTimeFormat('es-MX',{dateStyle:'full',timeStyle:'short',timeZone:'America/Mexico_City'}).format(new Date(body.start));
-  message('Tu cita sigue confirmada. Solo se cancelará cuando pulses el botón de abajo.');form.hidden=false;
+  app.querySelector('[data-cancel-date]').hidden=false;app.querySelector('[data-cancel-date]').textContent=new Intl.DateTimeFormat('es-MX',{dateStyle:'full',timeStyle:'short',timeZone:'America/Mexico_City'}).format(new Date(body.start));
+  message('¿Deseas cancelar esta cita? Seguirá confirmada hasta que lo indiques.');form.hidden=false;
   const script=document.createElement('script');script.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';script.async=true;
   script.onload=()=>{widget=window.turnstile.render(app.querySelector('[data-cancel-human]'),{sitekey:'0x4AAAAAAGbiKEQ4cfsSH4Dr',action:'cancellation',callback:t=>{humanToken=t;},'expired-callback':()=>{humanToken='';},'error-callback':()=>{humanToken='';message('No pudimos verificar la solicitud. Recarga el enlace o llama al consultorio.');}});};
   script.onerror=()=>message('No pudimos cargar la verificación. Recarga el enlace o llama al consultorio.');document.head.append(script);

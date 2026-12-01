@@ -2850,3 +2850,22 @@ html.story-modal-open { overflow: hidden; }
   .design-medunit .site-foot .foot-bottom .foot-powered { width: 80px; height: 24px; min-height: 0; padding: 0; margin: 0; }
   .design-medunit .site-foot .foot-bottom .foot-powered img { width: 118px; margin: -6px 0 0 -19px; }
 }
+
+/* Gestión de citas: confirmación legible, también en pantallas pequeñas. */
+[data-manage-cancellation][hidden],.cancellation-card [hidden]{display:none!important}
+.design-medunit .cancellation-page{padding:64px 20px 80px;background:#E8F0F4;min-height:65vh;display:grid;place-items:center}
+.design-medunit .cancellation-card{width:100%;max-width:580px;padding:40px;border:1px solid #d3dfe5;border-radius:24px;background:#fff;text-align:center;box-shadow:0 12px 36px #1234510a}
+.cancellation-symbol{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;margin:0 auto 24px;background:#E8F0F4;color:#245779}
+.cancellation-symbol svg{width:32px;height:32px}
+.design-medunit .cancellation-eyebrow{font-size:11px;font-weight:700;letter-spacing:.12em;color:#245779;margin:0 0 12px}
+.design-medunit .cancellation-card h1{font-family:inherit;font-size:32px;line-height:1.2;letter-spacing:-.02em;margin:0 0 20px;color:#123451}
+.design-medunit .cancellation-date{font-size:15px;line-height:1.5;font-weight:600;padding:14px;background:#F8F8F5;border-radius:12px;margin:0 0 20px}
+.design-medunit .cancellation-status{font-size:16px;line-height:1.65;margin:0 0 24px;color:#245779;overflow-wrap:anywhere}
+.design-medunit .cancellation-note{font-size:14px;line-height:1.6;margin:0 0 16px}
+.cancellation-card form{margin-bottom:16px}
+.cancellation-card [data-cancel-human]{display:flex;justify-content:center;margin-bottom:16px}
+.design-medunit .cancellation-card .button{display:inline-flex;justify-content:center;align-items:center;max-width:100%;font-size:15px;min-height:48px}
+.design-medunit .cancellation-help{font-size:13px;margin:24px 0 0;padding-top:24px;border-top:1px solid #E8F0F4;line-height:1.6}
+.cancellation-help a{color:#245779;font-weight:600}
+.cancellation-card[data-state="cancelled"] .cancellation-symbol{background:#e9efeb;color:#789387}
+@media(max-width:600px){.design-medunit .cancellation-page{padding:32px 16px 48px;min-height:60vh}.design-medunit .cancellation-card{padding:28px 20px;border-radius:20px}.design-medunit .cancellation-card h1{font-size:27px}.design-medunit .cancellation-card .button{width:100%}.cancellation-symbol{margin-bottom:20px}}
