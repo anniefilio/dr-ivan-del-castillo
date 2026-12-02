@@ -80,3 +80,14 @@ La invitación muestra «Cancelar mi cita» como enlace HTML, no la dirección c
 - Cada cita invita al paciente y a info@drcolumnavertebral.com; ninguno ve al otro invitado. La cancelación avisa a ambos.
 - Al cancelar se borra el evento de Google. Doctoralia libera el horario solo si su sincronización con ese calendario de Google está activa: revisarlo en Doctoralia.
 - `GOOGLE_CALENDAR_BUSY_IDS` acepta de 1 a 10 calendarios distintos e incluye siempre `GOOGLE_CALENDAR_ID`.
+
+
+## Reparación y prueba real de conexión (1 de diciembre de 2026)
+
+Supabase tenía un cliente OAuth correcto, pero su secreto y token de renovación no coincidían con la autorización vigente. Los registros devolvían `invalid_client` e `invalid_grant`. Se guardaron el secreto habilitado y el token correspondiente exclusivamente en Supabase; se verificaron sus huellas sin publicar sus valores. No se cambió el calendario organizador ni la conexión de Doctoralia.
+
+Prueba autorizada: reserva sintética «PRUEBA WEB CONEXION», 3 de diciembre de 2026 de 17:00 a 18:00 (Ciudad de México), para el correo del consultorio. La web confirmó y abrió Gracias; el evento apareció en el calendario personal del doctor. Se borró desde Google Calendar usando «Borrar evento» y «Enviar». El evento desapareció y las 17:00 volvieron a ofrecerse en una consulta nueva de disponibilidad de la web, liberando también el bloqueo de la aplicación. Se verificó recepción tanto de la invitación como del correo de cancelación en el buzón del consultorio. La cita de prueba quedó cancelada.
+
+La lectura correcta de `/health` solo prueba que la función está activa; no comprueba OAuth ni disponibilidad. Ante un fallo operativo, verificar disponibilidad real y los registros seguros de la etapa `token` antes de afirmar que Google está conectado. No sustituir una prueba real por la sola existencia de las variables de entorno.
+
+WhatsApp automático quedó descartado por la usuaria. No se contrató proveedor ni se alteró el número o la app Business del teléfono.
