@@ -33,10 +33,19 @@ export function googleSlotStarts(day, now = Date.now()) {
 }
 export function createGoogleProvider({ env, fetcher = fetch, now = () => Date.now() }) {
   let accessToken, validUntil = 0;
+  // Diagnostics name the step and Google's error code only: never tokens, IDs or patient data.
+  const step = url => url.includes('oauth2') ? 'token' : url.includes('freeBusy') ? 'freebusy' : 'events';
   async function request(url, options = {}) {
     try {
       const response = await fetcher(url, { ...options, redirect: 'error', signal: AbortSignal.timeout(8000) });
-      if (!response.ok) throw new GoogleCalendarError(response.status === 409 ? 409 : 502, response.status === 409 ? 'event_exists' : 'provider_unavailable');
+      if (!response.ok) {
+        if (response.status !== 409) {
+          let reason = '';
+          try { const e = JSON.parse((await response.text()).slice(0, 4096)); reason = typeof e.error === 'string' ? e.error : e.error?.errors?.[0]?.reason || e.error?.status || ''; } catch {}
+          console.error(JSON.stringify({ google: step(url), status: response.status, reason: String(reason).replace(/[^\w.-]/g, '').slice(0, 64) }));
+        }
+        throw new GoogleCalendarError(response.status === 409 ? 409 : 502, response.status === 409 ? 'event_exists' : 'provider_unavailable');
+      }
       const reader = response.body?.getReader(); let size = 0; const chunks = [];
       if (reader) while (true) {
         const { done, value } = await reader.read(); if (done) break;
@@ -49,6 +58,7 @@ export function createGoogleProvider({ env, fetcher = fetch, now = () => Date.no
       return size ? JSON.parse(new TextDecoder().decode(bytes)) : null;
     } catch (error) {
       if (error instanceof GoogleCalendarError) throw error;
+      console.error(JSON.stringify({ google: step(url), failure: String(error?.name || 'error').slice(0, 64) }));
       throw new GoogleCalendarError(502, 'provider_unavailable');
     }
   }
@@ -74,8 +84,9 @@ export function createGoogleProvider({ env, fetcher = fetch, now = () => Date.no
       }),
     });
     const periods = [];
-    for (const id of c.busyIds) {
+    for (const [n, id] of c.busyIds.entries()) {
       const calendar = payload.calendars?.[id];
+      if (!calendar || calendar.errors?.length) console.error(JSON.stringify({ google: 'freebusy-calendar', position: n + 1, reason: String(calendar?.errors?.[0]?.reason || 'missing').replace(/[^\w.-]/g, '').slice(0, 64) }));
       // A missing or inaccessible calendar is NOT an empty calendar.
       requireValue(calendar && !calendar.errors?.length && Array.isArray(calendar.busy), 502, 'provider_unavailable');
       for (const period of calendar.busy) {
