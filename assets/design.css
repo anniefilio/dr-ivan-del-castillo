@@ -1977,7 +1977,7 @@ html{scroll-padding-top:112px}
 }
 .design-medunit .cred-tile {
  position: relative; margin: 0; overflow: hidden; border-radius: 22px; cursor: pointer;
- background-color: #1d3557; background-image: var(--mosaic-img); background-repeat: no-repeat;
+ background-color: #1d3557; background-image: url("./quirofano-microscopio.webp"); background-repeat: no-repeat;
  background-size: cover; background-position: center 40%;
  box-shadow: 0 10px 24px #12345126; outline: none;
 }
