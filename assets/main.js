@@ -137,9 +137,9 @@ narrowMenu.addEventListener('change',()=>{
 const slider=document.querySelector('.hero-slider');
 if(slider){
  const slides=[
-  {name:'Valoración',eyebrow:'ORTOPEDIA Y CIRUGÍA DE COLUMNA · CDMX',title:'Volver a moverte. <br><em>Empezar por <br>entender.</em>',description:'Una valoración para conocer el origen de tus molestias, resolver tus dudas y explorar las opciones de atención.',captionLabel:'ESCUCHAR. VALORAR. EXPLICAR.',caption:'Tu siguiente paso, <br>con mayor claridad.'},
-  {name:'Columna',eyebrow:'SALUD DE LA COLUMNA',title:'Entender el dolor. <br><em>Explorar tus <br>opciones.</em>',description:'Dolor cervical, lumbar o molestias que recorren una extremidad: conoce los padecimientos y prepara tus preguntas.',captionLabel:'COLUMNA VERTEBRAL',caption:'Información para <br>tu próxima consulta.'},
-  {name:'Segunda opinión',eyebrow:'UNA DECISIÓN INFORMADA',title:'Más claridad. <br><em>Antes de <br>decidir.</em>',description:'Una segunda valoración permite revisar tu diagnóstico, los tratamientos previos y las alternativas para tu caso.',captionLabel:'SEGUNDA OPINIÓN',caption:'Tus dudas merecen <br>una conversación.'}
+  {name:'Valoración',eyebrow:'ORTOPEDIA Y CIRUGÍA DE COLUMNA · CDMX',description:'Una valoración para conocer el origen de tus molestias, resolver tus dudas y explorar las opciones de atención.',captionLabel:'ESCUCHAR. VALORAR. EXPLICAR.',caption:'Tu siguiente paso, <br>con mayor claridad.'},
+  {name:'Columna',eyebrow:'SALUD DE LA COLUMNA',description:'Dolor cervical, lumbar o molestias que recorren una extremidad: conoce los padecimientos y prepara tus preguntas.',captionLabel:'COLUMNA VERTEBRAL',caption:'Información para <br>tu próxima consulta.'},
+  {name:'Segunda opinión',eyebrow:'UNA DECISIÓN INFORMADA',description:'Una segunda valoración permite revisar tu diagnóstico, los tratamientos previos y las alternativas para tu caso.',captionLabel:'SEGUNDA OPINIÓN',caption:'Tus dudas merecen <br>una conversación.'}
  ];
  const content=slider.querySelector('#hero-content');
  const images=[...slider.querySelectorAll('[data-slide-image]')];
@@ -151,7 +151,7 @@ if(slider){
  const paintCopy=index=>{
   if(copyIndex===index)return;copyIndex=index;
   const slide=slides[index];
-  get('eyebrow').textContent=slide.eyebrow;get('title').innerHTML=slide.title;
+  get('eyebrow').textContent=slide.eyebrow;
   get('description').textContent=slide.description;get('caption-label').textContent=slide.captionLabel;
   get('caption').innerHTML=slide.caption;
   content.setAttribute('aria-label',`${index+1} de ${slides.length}: ${slide.name}`);
@@ -165,11 +165,11 @@ if(slider){
   const probe=content.cloneNode(true);probe.id='hero-measure';probe.setAttribute('aria-hidden','true');probe.inert=true;
   probe.style.cssText=`position:absolute;visibility:hidden;pointer-events:none;width:${width}px;left:0;top:0;height:auto;min-height:0;opacity:1;z-index:-1`;
   content.parentElement.append(probe);
-  const nodes={eyebrow:probe.querySelector('#hero-eyebrow'),title:probe.querySelector('#hero-title'),description:probe.querySelector('#hero-description')};
-  const maximum={eyebrow:0,title:0,description:0};
+  const nodes={eyebrow:probe.querySelector('#hero-eyebrow'),description:probe.querySelector('#hero-description')};
+  const maximum={eyebrow:0,description:0};
   for(const node of Object.values(nodes)){node.style.minHeight='0';node.style.height='auto';}
   for(const slide of slides){
-   nodes.eyebrow.textContent=slide.eyebrow;nodes.title.innerHTML=slide.title;nodes.description.textContent=slide.description;
+   nodes.eyebrow.textContent=slide.eyebrow;nodes.description.textContent=slide.description;
    for(const key of Object.keys(nodes))maximum[key]=Math.max(maximum[key],nodes[key].getBoundingClientRect().height);
   }
   for(const key of Object.keys(nodes)){const size=Math.ceil(maximum[key])+'px';nodes[key].style.minHeight=size;get(key).style.minHeight=size;}
