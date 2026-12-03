@@ -89,10 +89,12 @@ Hecho:
 - Los cuatro calendarios están compartidos con info@: Ivan, Agenda Eleonor y Docplanner con «Realizar cambios y administrar el uso compartido»; Familia solo lectura. Los cuatro aparecen en el Calendar de info@.
 - Doctoralia (Ajustes → Sincronice otros calendarios, vía Cronofy) se reconectó con info@ en modo «Ambos». Bloquea horas solo con «Ivan», igual que antes, y sigue escribiendo sus citas en el mismo calendario Docplanner, que ya está en `GOOGLE_CALENDAR_BUSY_IDS`.
 - El cliente OAuth «Agenda web Dr Ivan — Supabase» está en el Google Cloud de info@ (proyecto «My First Project»), externo y en producción.
+- Agenda del sitio: el cliente OAuth se autorizó con info@ (mismos dos permisos, vía OAuth Playground; se agregó `https://developers.google.com/oauthplayground` como URI de redirección). En Supabase se reemplazaron `GOOGLE_CLIENT_SECRET` (secreto nuevo) y `GOOGLE_REFRESH_TOKEN` (de info@). `GOOGLE_CALENDAR_ID` y `GOOGLE_CALENDAR_BUSY_IDS` no cambiaron. Verificado: la página Agendar cita sigue mostrando horarios. Desde ahora las citas del sitio las crea info@ en el calendario «Ivan».
 
 Pendiente:
-- Autorizar el cliente OAuth con info@ (mismos dos permisos) y reemplazar solo `GOOGLE_REFRESH_TOKEN` en Supabase (y `GOOGLE_CLIENT_SECRET` si se crea un secreto nuevo). `GOOGLE_CALENDAR_ID` y `GOOGLE_CALENDAR_BUSY_IDS` no cambian. Luego hacer una reserva de prueba y cancelarla, como la del 1 de diciembre.
-- Hasta entonces la agenda del sitio sigue autorizada con la cuenta personal del doctor y funciona. **No cerrar esa cuenta** antes de terminar este paso: los calendarios viven en ella.
+- Hacer una reserva de prueba y cancelarla, como la del 1 de diciembre (requiere Turnstile, la hace Annie).
+- Quitar en la cuenta personal los permisos que ya no se usan (Cronofy y «Agenda del Dr. Iván del Castillo») y, en Google Cloud, borrar el secreto viejo que quedó habilitado.
+- **No cerrar la cuenta personal del doctor**: los cuatro calendarios siguen viviendo en ella.
 - Antes de cerrar la cuenta personal habrá que mover los calendarios (o sus eventos) a info@ y volver a apuntar Doctoralia y los IDs de Supabase.
 
 
