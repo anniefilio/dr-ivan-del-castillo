@@ -1,6 +1,6 @@
 # Dr. Iván del Castillo Vergara
 
-> Ortopedista y traumatólogo con alta especialidad en cirugía de columna vertebral. Consulta en el Hospital Ángeles Metropolitano, Tlacotalpan 59, Roma Sur, Cuauhtémoc, 06760, Ciudad de México. Teléfono y WhatsApp para citas: +52 55 7533 9867.
+> Ortopedista y traumatólogo con alta especialidad en cirugía de columna vertebral. Consulta en el Hospital Ángeles Metropolitano, Tlacotalpan 59, Torre Platino, consultorio 1202, Roma Sur, 06760, Ciudad de México. Teléfono y WhatsApp para citas: +52 55 7533 9867.
 
 ## Doctor y consulta
 
@@ -8,7 +8,8 @@
 - [Equipo médico](https://drcolumnavertebral.com/doctor/)
 - [Primera consulta](https://drcolumnavertebral.com/primera-consulta/)
 - [Segunda opinión](https://drcolumnavertebral.com/segunda-opinion/)
-- [Contacto y citas](https://drcolumnavertebral.com/contacto/)
+- [Agendar cita](https://drcolumnavertebral.com/agendar-cita/): consulta de 60 minutos por $1,700 MXN. Horario del consultorio: lunes a viernes de 11:00 a 20:00 h.
+- [Contacto y ubicación](https://drcolumnavertebral.com/contacto/)
 - [Centro de rehabilitación en Del Valle](https://drcolumnavertebral.com/rehabilitacion/): Calzada Obrero Mundial 237. Teléfonos: +52 55 6823 0080 y +52 55 6823 0081.
 
 ## Padecimientos de columna
@@ -21,9 +22,28 @@
 
 ## Procedimientos de columna
 
+- [Todos los procedimientos de columna](https://drcolumnavertebral.com/procedimientos/)
+
 - [Discectomía](https://drcolumnavertebral.com/procedimientos/discectomia/)
 - [Fusión vertebral](https://drcolumnavertebral.com/procedimientos/fusion-vertebral/)
 - [Cirugía de mínima invasión](https://drcolumnavertebral.com/procedimientos/minima-invasion/)
+
+- [Fusión lumbar por abordajes ALIF y XLIF](https://drcolumnavertebral.com/procedimientos/alif-xlif/)
+- [Cirugía de revisión](https://drcolumnavertebral.com/procedimientos/cirugia-de-revision/)
+- [Cuándo considerar cirugía de columna](https://drcolumnavertebral.com/procedimientos/cuando-considerar-cirugia/)
+- [Cirugía para curvaturas y fracturas](https://drcolumnavertebral.com/procedimientos/curvaturas-y-fracturas/)
+- [Descompresión de columna](https://drcolumnavertebral.com/procedimientos/descompresion/)
+- [Recuperación después de cirugía de columna](https://drcolumnavertebral.com/procedimientos/recuperacion/)
+
+## Guías para pacientes
+
+- [Blog de columna y ortopedia](https://drcolumnavertebral.com/blog/)
+- [¿Una hernia de disco siempre necesita cirugía?](https://drcolumnavertebral.com/blog/hernia-de-disco/)
+- [Estenosis lumbar y dificultad para caminar](https://drcolumnavertebral.com/blog/estenosis-lumbar/)
+- [Mielopatía cervical](https://drcolumnavertebral.com/blog/mielopatia-cervical/)
+- [Escoliosis](https://drcolumnavertebral.com/blog/escoliosis/)
+- [Espondilolistesis](https://drcolumnavertebral.com/blog/espondilolistesis/)
+- [Fractura vertebral por caída u osteoporosis](https://drcolumnavertebral.com/blog/fractura-vertebral-caida-osteoporosis/)
 
 ## Publicaciones y revisión editorial
 
