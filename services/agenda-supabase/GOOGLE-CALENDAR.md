@@ -81,6 +81,20 @@ La invitación muestra «Cancelar mi cita» como enlace HTML, no la dirección c
 - Al cancelar se borra el evento de Google. Doctoralia libera el horario solo si su sincronización con ese calendario de Google está activa: revisarlo en Doctoralia.
 - `GOOGLE_CALENDAR_BUSY_IDS` acepta de 1 a 10 calendarios distintos e incluye siempre `GOOGLE_CALENDAR_ID`.
 
+## Paso a info@ (3 de diciembre de 2026)
+
+Objetivo: que todo funcione con info@drcolumnavertebral.com para poder cerrar después la cuenta personal del doctor. Los calendarios **no cambian de lugar**: siguen siendo los mismos cuatro (Ivan, Agenda Eleonor, Docplanner, Familia) y sus IDs no cambian, así que no hubo citas que mover.
+
+Hecho:
+- Los cuatro calendarios están compartidos con info@: Ivan, Agenda Eleonor y Docplanner con «Realizar cambios y administrar el uso compartido»; Familia solo lectura. Los cuatro aparecen en el Calendar de info@.
+- Doctoralia (Ajustes → Sincronice otros calendarios, vía Cronofy) se reconectó con info@ en modo «Ambos». Bloquea horas solo con «Ivan», igual que antes, y sigue escribiendo sus citas en el mismo calendario Docplanner, que ya está en `GOOGLE_CALENDAR_BUSY_IDS`.
+- El cliente OAuth «Agenda web Dr Ivan — Supabase» está en el Google Cloud de info@ (proyecto «My First Project»), externo y en producción.
+
+Pendiente:
+- Autorizar el cliente OAuth con info@ (mismos dos permisos) y reemplazar solo `GOOGLE_REFRESH_TOKEN` en Supabase (y `GOOGLE_CLIENT_SECRET` si se crea un secreto nuevo). `GOOGLE_CALENDAR_ID` y `GOOGLE_CALENDAR_BUSY_IDS` no cambian. Luego hacer una reserva de prueba y cancelarla, como la del 1 de diciembre.
+- Hasta entonces la agenda del sitio sigue autorizada con la cuenta personal del doctor y funciona. **No cerrar esa cuenta** antes de terminar este paso: los calendarios viven en ella.
+- Antes de cerrar la cuenta personal habrá que mover los calendarios (o sus eventos) a info@ y volver a apuntar Doctoralia y los IDs de Supabase.
+
 
 ## Reparación y prueba real de conexión (1 de diciembre de 2026)
 

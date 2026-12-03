@@ -17,7 +17,7 @@ La agenda de Google Calendar del doctor («Ivan del Castillo», cuenta del docto
 | Confirmación y recordatorio | Invitación de calendario y recordatorio por correo 1 día antes |
 | Disponibilidad | Revisa los calendarios Ivan, Agenda Eleonor, Docplanner y Familia para no encimar citas |
 
-**Doctoralia es tema del doctor: no se toca.** Doctoralia lee el Google Calendar del doctor y bloquea esas horas, así que una cita reservada en el sitio no se puede volver a reservar en Doctoralia.
+**Doctoralia es tema del doctor: no se toca.** Doctoralia lee el Google Calendar del doctor y bloquea esas horas, así que una cita reservada en el sitio no se puede volver a reservar en Doctoralia. Desde el 3 de diciembre de 2026 Doctoralia se conecta a ese calendario a través de info@ (detalles en `services/agenda-supabase/GOOGLE-CALENDAR.md`, «Paso a info@»).
 
 ## Cómo funciona en el sitio
 
