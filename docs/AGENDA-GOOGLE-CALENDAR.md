@@ -10,7 +10,7 @@ La agenda de Google Calendar del doctor («Ivan del Castillo», cuenta del docto
 | --- | --- |
 | Días y horario | Lunes a viernes, de 11:00 a 20:00 (la última cita empieza a las 19:00) |
 | Duración | 60 minutos |
-| Anticipación | Mínimo 24 horas; hasta 21 días |
+| Anticipación | Mínimo 24 horas; hasta 60 días (desde el 3 de diciembre de 2026; antes 21) |
 | Lugar | Hospital Ángeles Metropolitano, Torre Platino, consultorio 1202. Tlacotalpan 59, Roma Sur, 06760 Ciudad de México |
 | Descripción | Consulta de ortopedia y columna, 60 minutos, $1,700 MXN (tarjeta de crédito, débito o efectivo), WhatsApp 55 7533 9867 |
 | Formulario | Nombre, apellido, correo y teléfono (todos obligatorios) |

@@ -11,7 +11,7 @@ Estado: adaptador y redirección preparados y probados con proveedores simulados
 5. Solo una respuesta de Google con estado confirmado, ID, horario y asistente correctos produce una confirmación. Solo esa respuesta permite navegar a `/agendar-cita/gracias/`. No se añaden datos personales a la URL, a Analytics ni a almacenamiento del navegador.
 6. Una respuesta incierta bloquea reintentos. La referencia se revisa de forma privada; no se afirma que la cita falló ni se crea otra automáticamente.
 
-Reglas del sitio: lunes a viernes, 11:00–20:00, última cita a las 19:00, duración 60 minutos, mínimo 24 horas y horizonte de 21 días, zona `America/Mexico_City`. Los periodos ocupados se bloquean, incluidos los eventos de día completo devueltos por Google. FreeBusy no replica las excepciones de una página de reservas: es obligatorio revisar que las vacaciones, ausencias y otros bloqueos estén como eventos ocupados en alguno de los cuatro calendarios.
+Reglas del sitio: lunes a viernes, 11:00–20:00, última cita a las 19:00, duración 60 minutos, mínimo 24 horas y horizonte de 60 días (`HORIZON_DAYS` en google-calendar.mjs y `data-booking-horizon` en la página; eran 21 hasta el 3 de diciembre de 2026), zona `America/Mexico_City`. Los periodos ocupados se bloquean, incluidos los eventos de día completo devueltos por Google. FreeBusy no replica las excepciones de una página de reservas: es obligatorio revisar que las vacaciones, ausencias y otros bloqueos estén como eventos ocupados en alguno de los cuatro calendarios.
 
 ## Conexión privada necesaria
 

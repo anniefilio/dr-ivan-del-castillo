@@ -29,9 +29,10 @@ test('requires four explicit calendars, no primary alias and OAuth credentials',
  assert.equal(googleConfiguration(env).duration,60);
  for(const change of [{GOOGLE_CALENDAR_ID:'primary'},{GOOGLE_CALENDAR_BUSY_IDS:'[]'},{GOOGLE_REFRESH_TOKEN:''},{GOOGLE_CALENDAR_BUSY_IDS:JSON.stringify(Array(4).fill(env.GOOGLE_CALENDAR_ID))}])assert.throws(()=>googleConfiguration({...env,...change}));
 });
-test('60 minutes, weekdays, 24h lead time and 21-day horizon',()=>{
+test('60 minutes, weekdays, 24h lead time and 60-day horizon',()=>{
  const slots=googleSlotStarts('2026-12-02',now);assert.equal(slots.length,9);assert.equal(slots[0],start);assert.equal(slots.at(-1),'2026-12-03T01:00:00.000Z');
- for(const day of ['2026-12-05','2026-12-22','2026-02-30','2026-11-30'])assert.deepEqual(googleSlotStarts(day,now),[]);
+ assert.equal(googleSlotStarts('2026-12-22',now).length,9);assert.equal(googleSlotStarts('2027-01-29',now).length,9);
+ for(const day of ['2026-12-05','2027-02-01','2026-02-30','2026-11-30'])assert.deepEqual(googleSlotStarts(day,now),[]);
  assert.equal(googleSlotStarts('2026-12-01',Date.parse('2026-11-30T18:30Z'))[0],'2026-12-01T19:00:00.000Z');
 });
 test('busy times on any calendar block overlaps, not exact boundaries',async()=>{

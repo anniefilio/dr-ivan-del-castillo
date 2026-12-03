@@ -12,7 +12,7 @@
  const form = find('[data-booking-form]');
  const result = find('[data-booking-result]');
  const submit = form.querySelector('button[type="submit"]');
- const today = core.dateKey(Date.now()), lastDay = core.addDays(today, app.dataset.bookingHorizon === '21' ? 21 : 90);
+ const today = core.dateKey(Date.now()), lastDay = core.addDays(today, Math.min(120, Math.max(1, parseInt(app.dataset.bookingHorizon, 10) || 21)));
  let selectedDay = today, month = today.slice(0, 7), selectedSlot = null, slots = [];
  let requestNumber = 0, availabilityRequest, submitting = false, bookingLocked = false, requestKey;
  let humanToken = '', humanWidget = null;

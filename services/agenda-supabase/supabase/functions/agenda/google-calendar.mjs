@@ -20,13 +20,15 @@ export function googleConfiguration(env) {
   requireValue(['GOOGLE_CLIENT_ID', 'GOOGLE_CLIENT_SECRET', 'GOOGLE_REFRESH_TOKEN'].every(k => typeof env[k] === 'string' && !!env[k].trim()));
   return { calendarId: env.GOOGLE_CALENDAR_ID, busyIds, duration: 60 };
 }
+// How far ahead patients can book (days after today, Mexico City date).
+export const HORIZON_DAYS = 60;
 export function googleSlotStarts(day, now = Date.now()) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) return [];
   const first = new Date(`${day}T11:00:00-06:00`);
   if (!Number.isFinite(+first) || first.toISOString().slice(0, 10) !== day || [0, 6].includes(first.getUTCDay())) return [];
   // In the current Mexico City rules the offset is UTC-06 throughout the year.
   const lastDate = new Intl.DateTimeFormat('en-CA', { timeZone: ZONE, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(now));
-  const horizon = new Date(`${lastDate}T12:00:00Z`); horizon.setUTCDate(horizon.getUTCDate() + 21);
+  const horizon = new Date(`${lastDate}T12:00:00Z`); horizon.setUTCDate(horizon.getUTCDate() + HORIZON_DAYS);
   if (day > horizon.toISOString().slice(0, 10)) return [];
   return Array.from({ length: 9 }, (_, n) => +first + n * HOUR)
     .filter(start => start >= now + 24 * HOUR).map(start => new Date(start).toISOString());
