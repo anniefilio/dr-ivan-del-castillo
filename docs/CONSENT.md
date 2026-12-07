@@ -31,3 +31,12 @@ Google Ads (cuenta 377-756-7239) quedó vinculado con GA4 sin publicidad persona
 GTM versión pública 4 (22 de noviembre de 2026): se quitaron `page_referrer` y `page_location` fijos de las dos etiquetas GA4. El sitio no pone datos personales en sus direcciones (los mensajes van solo en el enlace a WhatsApp), así que GA4 ya recibe la URL y el referente reales para conocer la fuente de las visitas y atribuir Google Ads.
 
 Conversiones de Google Ads (23 de noviembre de 2026): las principales son solo `appointment_click`, `phone_click` y `whatsapp_click` (GA4 G-F9YPDKJ64X) y «Llamadas Google» (llamadas desde el anuncio). Se pasaron a secundarias, sin borrarlas, las de la propiedad GA4 vieja («Dr Ivan - GA4»: formulario, whatsapp, desplazamiento y Conversion) y «55 7533 9867» (llamadas desde el sitio web de 2022, con el número anterior). Las de la ficha de Google (Cómo llegar, Clicks to call, etc.) no cuentan en los objetivos de la cuenta. También se quitaron las negativas «tratamiento», «estenosis», «cerca» y «de mi», que bloqueaban palabras clave propias.
+
+## Medición de anuncios al aceptar — plugin 1.0.4 (7 de diciembre de 2026)
+
+Google Ads registraba 0 conversiones porque `ad_storage` y `ad_user_data` iban siempre denegados: la etiqueta «Cita agendada - Gracias» y las conversiones importadas de GA4 no podían atribuir las citas a los anuncios. Desde el plugin 1.0.4, **aceptar concede `analytics_storage`, `ad_storage` y `ad_user_data`**; `ad_personalization` sigue **siempre denegado** (sin publicidad personalizada). Rechazar deja todo denegado, no carga GTM y ahora también borra las cookies de Google Ads (`_gcl_*`).
+
+- El registro de la decisión pasó a `version: 2`: quien aceptó con el texto anterior vuelve a ver el aviso y decide con el texto nuevo.
+- Aviso de cookies: «Con tu permiso usamos Google Analytics, Google Ads y Microsoft Clarity para medir visitas, saber si llegaste por un anuncio y mejorar el sitio. No mostramos publicidad personalizada.»
+- Privacidad, sección 7 (actualizada el 7 de diciembre de 2026): Google Ads guarda una cookie para saber si llegaste desde un anuncio y si después agendaste, llamaste o escribiste por WhatsApp; no se usa para publicidad personalizada. El mismo texto está en `legal.json`.
+- Script y estilos con `?v=4`; copia idéntica en `assets/`.

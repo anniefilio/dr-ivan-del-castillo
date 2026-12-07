@@ -1,4 +1,4 @@
-/* Consent Mode v2, basic mode: Google is loaded only after analytics consent. */
+/* Consent Mode v2, basic mode: Google is loaded only after consent. Accepting grants analytics and ad measurement (not personalization). */
 (function () {
   'use strict';
   if (window.IvanCookies) return;
@@ -25,15 +25,17 @@
     try {
       var cookie = document.cookie.split(';').map(function (item) { return item.trim(); }).find(function (item) { return item.indexOf(COOKIE + '=') === 0; });
       var value = cookie ? JSON.parse(decodeURIComponent(cookie.slice(COOKIE.length + 1))) : null;
-      return value && value.version === 1 &&
+      return value && value.version === 2 &&
         (value.analytics === 'granted' || value.analytics === 'denied') &&
         Number.isFinite(value.expires) && value.expires > Date.now() ? value.analytics : null;
     } catch (_) { return null; }
   }
   function update(value) {
+    // Ad measurement only: lets Google Ads know a visit came from an ad and later booked or called.
+    // Personalized advertising stays denied.
     window.gtag('consent', 'update', {
-      analytics_storage: value, ad_storage: 'denied',
-      ad_user_data: 'denied', ad_personalization: 'denied'
+      analytics_storage: value, ad_storage: value,
+      ad_user_data: value, ad_personalization: 'denied'
     });
   }
   function load() {
@@ -52,7 +54,7 @@
     if (allowedHost) domains.push('drcolumnavertebral.com', '.drcolumnavertebral.com');
     document.cookie.split(';').forEach(function (item) {
       var name = item.split('=')[0].trim();
-      if (!/^(_ga($|_)|_gid$|_gat($|_)|_cl(ck|sk|tk)$)/.test(name)) return;
+      if (!/^(_ga($|_)|_gid$|_gat($|_)|_gcl_[a-z]+$|_cl(ck|sk|tk)$)/.test(name)) return;
       domains.forEach(function (domain) {
         document.cookie = name + '=; Max-Age=0; path=/; SameSite=Lax' + (domain ? '; domain=' + domain : '') + (window.location.protocol === 'https:' ? '; Secure' : '');
       });
@@ -62,7 +64,7 @@
     var wasLoaded = loaded;
     current = value;
     if (persist) {
-      var record = JSON.stringify({ version: 1, analytics: value, expires: Date.now() + TTL });
+      var record = JSON.stringify({ version: 2, analytics: value, expires: Date.now() + TTL });
       document.cookie = COOKIE + '=' + encodeURIComponent(record) + '; Max-Age=' + (TTL / 1000) + '; path=/; SameSite=Lax' + (window.location.protocol === 'https:' ? '; Secure' : '');
       try { window.localStorage.setItem(KEY, record); } catch (_) { /* Cookie still remembers the choice. */ }
     }
@@ -94,7 +96,7 @@
     var privacyLink = document.querySelector('a[href*="/privacidad/"]');
     var privacy = privacyLink ? privacyLink.getAttribute('href') : '/privacidad/';
     banner.innerHTML = '<div class="ivan-cookie-copy"><h2 id="ivan-cookie-title">Cookies y analítica</h2>' +
-      '<p>Con tu permiso usamos Google Analytics y Microsoft Clarity para medir visitas y mejorar el sitio. Puedes cambiarlo en “Preferencias de cookies”. ' +
+      '<p>Con tu permiso usamos Google Analytics, Google Ads y Microsoft Clarity para medir visitas, saber si llegaste por un anuncio y mejorar el sitio. No mostramos publicidad personalizada. Puedes cambiarlo en “Preferencias de cookies”. ' +
       '<a class="ivan-cookie-privacy">Aviso de privacidad</a></p></div>' +
       '<div class="ivan-cookie-actions"><button type="button" data-cookie-action="accept">Aceptar</button>' +
       '<button type="button" data-cookie-action="reject">Rechazar</button></div>';
