@@ -55,7 +55,7 @@ Usa las versiones vigentes de estas páginas y no apliques prácticas obsoletas 
 9. **Enlaces** internos contextuales y referencias científicas dentro del texto.
 10. **Metadatos y JSON-LD.**
 11. **Evaluación** con el GEO Score.
-12. **Entrega**, lista para la revisión médica.
+12. **Publicación** y revisión médica después (decisión de Annie, 8 de diciembre de 2026).
 
 ## Regla del título
 
@@ -110,7 +110,7 @@ No cambies URLs publicadas sin seguir `docs/PROTOCOLO-404-301.md`.
 1. **H1** igual a la búsqueda. Uno solo.
 2. **Respuesta directa** de 40 a 80 palabras, que se entienda sola y nombre la entidad médica.
 3. **Introducción contextual** que no repita la respuesta.
-4. **Índice:** solo si Annie lo aprueba, porque usa anclas `#`. Ver las reglas del proyecto.
+4. **Sin índice con anclas `#`.** El sitio no usa `#` en sus enlaces por indexación en Google y buscadores; los H2 con preguntas ordenan el artículo.
 5. **H2 y H3 con preguntas reales.** Cada sección empieza respondiendo (answer first) y se entiende sola (content chunking).
 6. **Tabla comparativa**, como mínimo una:
    - En HTML semántico: `table`, `caption`, `thead`, `tbody`, `th` con `scope` y `td`.
@@ -155,7 +155,7 @@ Usa las entidades médicas de forma natural; por ejemplo: disco, núcleo pulposo
 - Credenciales reales del Dr.: están en la página del doctor.
 - Fuentes verificables, fecha de revisión y nada de promesas.
 
-**Todo artículo nuevo queda pendiente hasta que lo apruebe el Dr.** No se atribuyen revisiones que no ocurrieron.
+**Flujo de este sitio:** el artículo se publica y el Dr. lo revisa después en la página de revisión; si pide cambios, se corrigen y se vuelve a publicar. No se atribuyen opiniones ni experiencias del Dr. que no haya aprobado.
 
 ## Schema JSON-LD
 
@@ -194,9 +194,9 @@ Usa las entidades médicas de forma natural; por ejemplo: disco, núcleo pulposo
 - **No uses la Indexing API.**
 - Da seguimiento a los 7, 28, 60 y 90 días: impresiones, clics, CTR, posición, nuevas búsquedas, conversiones en GA4 e indexación.
 
-## Extensión orientativa
+## Extensión
 
-No es un factor de posicionamiento; primero va la calidad.
+**No hay un número de palabras fijo.** Se decide con las guías de Google Search Central (contenido útil que resuelva por completo la intención, sin relleno) y con los datos de Search Console de esa búsqueda: qué preguntas aparecen, qué páginas ya posicionan y qué falta. Esta tabla es solo una referencia:
 
 | Tipo de artículo | Palabras |
 |---|---|
@@ -230,7 +230,7 @@ No es un factor de posicionamiento; primero va la calidad.
 | 70 a 79 | Requiere optimización |
 | Menos de 70 | Revisión importante |
 
-**No es una métrica de Google.** La aprobación médica es obligatoria siempre.
+**No es una métrica de Google.** La revisión del Dr. es obligatoria siempre (se hace después de publicar).
 
 ## Formato de entrega: 8 bloques
 
@@ -253,14 +253,13 @@ No es un factor de posicionamiento; primero va la calidad.
 - Hacer keyword stuffing o manipular enlaces.
 - Usar schema engañoso.
 - Alterar la identidad visual, el logo o los rasgos del Dr.
-- Publicar contenido médico sin aprobación.
 - Garantizar posiciones o menciones en IA.
 
 ## Reglas del proyecto que mandan sobre esta guía
 
 1. **Sin `BreadcrumbList`.** En Google cada página debe salir con su URL completa. Es una regla que no se rompe.
 2. **Sin medicamentos ni costos.** La infiltración solo como opción de analgesia que no trata la enfermedad y se decide con el médico. El método Schroth y otros ejercicios de escoliosis, con médico rehabilitador.
-3. **Sin `/#` ni flechas.** Los enlaces internos se abren en la misma pestaña. Un índice con anclas `#` solo si Annie lo aprueba.
+3. **Sin `#` en los enlaces (ni `/#`, ni índice con anclas) y sin flechas.** El `#` se evita por indexación en Google y buscadores. Los enlaces internos se abren en la misma pestaña.
 4. **Formato del sitio:**
    - «hernia discal», no «hernia de disco», en el texto.
    - Solo los colores de marca.
@@ -270,9 +269,7 @@ No es un factor de posicionamiento; primero va la calidad.
 5. **Las opiniones del Dr. sobre artículos académicos no llevan tablas.**
 6. **En Google Analytics y Tag Manager, Annie hace los cambios ella misma.** El asistente solo revisa y da sugerencias.
 
-**Decisiones abiertas** (8 de diciembre de 2026):
-- ¿Publicar solo tras la aprobación del Dr. o publicar y revisar después?
-- ¿Qué extensión usar?
-- ¿Índice con `#`?
-
-Cuando Annie decida, anótalo aquí.
+**Decisiones de Annie (8 de diciembre de 2026):**
+- Se publica y el Dr. revisa después.
+- La extensión se decide con Google Search Central y Search Console, no con un número de palabras.
+- Sin índice con `#`.
