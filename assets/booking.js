@@ -13,7 +13,11 @@
  const result = find('[data-booking-result]');
  const submit = form.querySelector('button[type="submit"]');
  const today = core.dateKey(Date.now()), lastDay = core.addDays(today, Math.min(120, Math.max(1, parseInt(app.dataset.bookingHorizon, 10) || 21)));
- let selectedDay = today, month = today.slice(0, 7), selectedSlot = null, slots = [];
+ // Slots need 24 hours of notice, so today never has one: start on the next clinic day.
+ const bookable = day => day > today && day <= lastDay && core.isClinicDay(day);
+ const nextBookable = day => { let next = core.addDays(day, 1); while (next <= lastDay && !bookable(next)) next = core.addDays(next, 1); return next <= lastDay ? next : null; };
+ const SEARCH_DAYS = 15;
+ let selectedDay = nextBookable(today) || today, month = selectedDay.slice(0, 7), selectedSlot = null, slots = [];
  let requestNumber = 0, availabilityRequest, submitting = false, bookingLocked = false, requestKey;
  let humanToken = '', humanWidget = null;
  const needsHumanCheck = !!app.dataset.turnstileSitekey;
@@ -57,7 +61,7 @@
   find('[data-booking-prev]').disabled = month <= today.slice(0, 7);
   find('[data-booking-next]').disabled = month >= lastDay.slice(0, 7);
   calendar.replaceChildren();
-  const inRange = core.monthCells(month).filter(day => day.startsWith(month) && day >= today && day <= lastDay);
+  const inRange = core.monthCells(month).filter(day => day.startsWith(month) && bookable(day));
   const active = focusDay || (selectedDay.startsWith(month) ? selectedDay : inRange[0]);
   for (const day of core.monthCells(month)) {
    if (!day.startsWith(month)) {
@@ -69,13 +73,14 @@
    button.setAttribute('aria-label', longDate(day));
    button.setAttribute('aria-pressed', String(day === selectedDay));
    if (day === today) button.setAttribute('aria-current', 'date');
-   button.disabled = day < today || day > lastDay;
+   button.disabled = !bookable(day);
    button.tabIndex = day === active && !button.disabled ? 0 : -1;
    calendar.append(button);
   }
   if (focusDay) calendar.querySelector(`[data-booking-day="${focusDay}"]`)?.focus({ preventScroll: true });
  }
- async function loadAvailability() {
+ // searchAhead: how many more clinic days to try when a day has no times (0 = only this day).
+ async function loadAvailability(searchAhead = 0, advanced = false) {
   const ownRequest = ++requestNumber, requestedDay = selectedDay;
   availabilityRequest?.abort(); availabilityRequest = new AbortController();
   const controller = availabilityRequest;
@@ -84,7 +89,7 @@
   if (!endpoint) {
    setStatus('Elige el día que prefieras y envía tu solicitud. El consultorio te confirmará el horario.'); return;
   }
-  setStatus('Consultando horarios disponibles…'); slotList.setAttribute('aria-busy', 'true');
+  setStatus(advanced ? 'Buscando el próximo día con horarios…' : 'Consultando horarios disponibles…'); slotList.setAttribute('aria-busy', 'true');
   const timeout = window.setTimeout(() => controller.abort(), 12000);
   try {
    const response = await fetch(`${endpoint}/availability?date=${encodeURIComponent(requestedDay)}`, { signal: controller.signal, credentials: 'omit', cache: 'no-store', headers: { Accept: 'application/json' } });
@@ -92,8 +97,22 @@
    const payload = await response.json();
    if (ownRequest !== requestNumber) return;
    slots = core.validateSlots(payload, requestedDay);
-   if (!slots.length) { setStatus('No hay horarios disponibles para esta fecha. Elige otro día o contacta al consultorio.'); return; }
-   setStatus('Selecciona un horario. Hora de Ciudad de México.');
+   if (!slots.length) {
+    const next = nextBookable(requestedDay);
+    if (searchAhead > 0 && next) {
+     // Move on to the next clinic day so patients land on real times, not an empty day.
+     window.clearTimeout(timeout); slotList.removeAttribute('aria-busy');
+     selectedDay = next; month = next.slice(0, 7); renderMonth(); return loadAvailability(searchAhead - 1, true);
+    }
+    setStatus(next ? 'No quedan horarios este día.' : 'No hay horarios disponibles en las próximas semanas. Llama al consultorio para agendar.');
+    if (next) {
+     const more = document.createElement('button'); more.type = 'button'; more.className = 'booking-next-day'; more.dataset.bookingFindNext = '';
+     more.textContent = 'Ver el siguiente día con horarios';
+     slotList.append(more);
+    }
+    return;
+   }
+   setStatus(advanced ? 'Este es el próximo día con horarios. Elige una hora (Ciudad de México) o cambia la fecha en el calendario.' : 'Selecciona un horario. Hora de Ciudad de México.');
    for (const slot of slots) {
     const button = document.createElement('button'); button.type = 'button'; button.dataset.bookingSlot = slot.id;
     button.textContent = timeLabel(slot.start); button.setAttribute('aria-pressed', 'false');
@@ -117,8 +136,10 @@
   if (!button || submitting || bookingLocked) return;
   const movement = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -7, ArrowDown: 7 };
   if (!(event.key in movement)) return;
-  event.preventDefault(); const day = core.addDays(button.dataset.bookingDay, movement[event.key]);
-  if (day < today || day > lastDay) return;
+  event.preventDefault(); let day = core.addDays(button.dataset.bookingDay, movement[event.key]);
+  // Skip weekends so the arrows keep moving between days that can be booked.
+  while (day > today && day <= lastDay && !bookable(day)) day = core.addDays(day, Math.sign(movement[event.key]));
+  if (!bookable(day)) return;
   month = day.slice(0, 7); renderMonth(day);
  });
  for (const [selector, step] of [['[data-booking-prev]', -1], ['[data-booking-next]', 1]]) {
@@ -130,6 +151,11 @@
   });
  }
  slotList.addEventListener('click', event => {
+  if (event.target.closest('[data-booking-find-next]')) {
+   const next = nextBookable(selectedDay);
+   if (!next || submitting || bookingLocked) return;
+   selectedDay = next; month = next.slice(0, 7); renderMonth(); loadAvailability(SEARCH_DAYS - 1, true); return;
+  }
   const button = event.target.closest('[data-booking-slot]');
   if (!button || submitting || bookingLocked) return;
   selectedSlot = slots.find(slot => slot.id === button.dataset.bookingSlot);
@@ -183,5 +209,5 @@
  });
  form.addEventListener('input', event => event.target.setCustomValidity?.(''));
  if (endpoint) find('.booking-pending').hidden = true;
- app.hidden = false; renderMonth(); loadAvailability();
+ app.hidden = false; renderMonth(); loadAvailability(SEARCH_DAYS);
 })();

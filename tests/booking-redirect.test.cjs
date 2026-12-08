@@ -16,10 +16,11 @@ async function setup({status=200,payload,thanks='/agendar-cita/gracias/',privacy
  const fields={name:{value:'Prueba'},surname:{value:'Sistema'},phone:{value:'5512345678'},email:{value:'test@example.invalid'},privacy:{checked:privacy}};
  for(const value of Object.values(fields))value.setCustomValidity=()=>{};
  const form=get('[data-booking-form]');form.elements={namedItem:name=>fields[name]};form.querySelector=()=>get('submit');
- const slot={id:'signed-test-slot',start:'2026-11-30T18:00:00.000Z'};const redirects=[],requests=[];
+ // Today (30 Nov) is never bookable: the agenda opens on the next clinic day, 1 Dec.
+ const slot={id:'signed-test-slot',start:'2026-12-01T18:00:00.000Z'};const redirects=[],requests=[];
  const window={location:{href:'https://drcolumnavertebral.com/agendar-cita/',assign:url=>redirects.push(url)},setTimeout,clearTimeout};
  const context=vm.createContext({window,document:{querySelector:()=>app,createElement:element,head:element()},Date:FakeDate,Intl,URL,AbortController,crypto,console,
- fetch:async(url,options={})=>{requests.push({url,options});return url.includes('/availability')?Response.json({date:'2026-11-30',timeZone:'America/Mexico_City',slots:[slot]}):Response.json(payload??{status:'confirmed',reference:'real-reference',slotId:slot.id,start:slot.start},{status});}});
+ fetch:async(url,options={})=>{requests.push({url,options});return url.includes('/availability')?Response.json({date:'2026-12-01',timeZone:'America/Mexico_City',slots:[slot]}):Response.json(payload??{status:'confirmed',reference:'real-reference',slotId:slot.id,start:slot.start},{status});}});
  vm.runInContext(coreCode,context);vm.runInContext(bookingCode,context);await new Promise(setImmediate);
  const slots=get('[data-booking-slots]');assert.equal(slots.children.length,1);
  slots.events.click({target:{closest:()=>slots.children[0]}});

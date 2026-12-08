@@ -23,6 +23,8 @@
   const start = addDays(`${month}-01`, -offset);
   return Array.from({ length: 42 }, (_, i) => addDays(start, i));
  };
+ // The clinic sees patients Monday to Friday; the agenda never offers weekends.
+ const isClinicDay = day => ![0, 6].includes(parseDay(day).getUTCDay());
  const shiftMonth = (month, delta) => {
   const date = parseDay(`${month}-01`); date.setUTCMonth(date.getUTCMonth() + delta);
   return date.toISOString().slice(0, 7);
@@ -47,5 +49,5 @@
    return target.href;
   } catch { return null; }
  };
- root.ClinicBookingCore = Object.freeze({ ZONE, dateKey, parseDay, addDays, monthCells, shiftMonth, validateSlots, confirmedBooking, confirmationTarget });
+ root.ClinicBookingCore = Object.freeze({ ZONE, dateKey, parseDay, addDays, monthCells, isClinicDay, shiftMonth, validateSlots, confirmedBooking, confirmationTarget });
 })(typeof window === 'undefined' ? globalThis : window);
