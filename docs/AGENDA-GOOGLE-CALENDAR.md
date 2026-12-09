@@ -1,27 +1,36 @@
-# Agenda de citas en Google Calendar
+# Agenda de citas: estado actual
 
-Publicada el 23 de noviembre de 2026 en Contacto (botón «Ver horarios disponibles»). Annie dio el visto bueno.
+Actualizado el 9 de diciembre de 2026. El detalle técnico y las pruebas históricas están en [GOOGLE-CALENDAR.md](../services/agenda-supabase/GOOGLE-CALENDAR.md). El seguimiento general está en [ESTADO-DEL-PROYECTO.md](ESTADO-DEL-PROYECTO.md).
 
-## La agenda
+## Cómo reserva el paciente
 
-La agenda de Google Calendar del doctor («Ivan del Castillo», cuenta del doctor) es **la única agenda del sitio**. Se configuró con las indicaciones de Annie:
+La agenda pública usa el formulario propio del sitio conectado a la función `agenda` de Supabase y a Google Calendar. Sustituyó el calendario incrustado de Google; no reinstalar el embed antiguo ni crear una segunda vía de reserva.
 
 | Dato | Valor |
 | --- | --- |
-| Días y horario | Lunes a viernes, de 11:00 a 20:00 (la última cita empieza a las 19:00) |
+| Horario | Lunes a viernes, 11:00–20:00; última cita a las 19:00 |
 | Duración | 60 minutos |
-| Anticipación | Mínimo 24 horas; hasta 60 días (desde el 3 de diciembre de 2026; antes 21) |
-| Lugar | Hospital Ángeles Metropolitano, Torre Platino, consultorio 1202. Tlacotalpan 59, Roma Sur, 06760 Ciudad de México |
-| Descripción | Consulta de ortopedia y columna, 60 minutos, $1,700 MXN (tarjeta de crédito, débito o efectivo), WhatsApp 55 7533 9867 |
-| Formulario | Nombre, apellido, correo y teléfono (todos obligatorios) |
-| Confirmación y recordatorio | Invitación de calendario y recordatorio por correo 1 día antes |
-| Disponibilidad | Revisa los calendarios Ivan, Agenda Eleonor, Docplanner y Familia para no encimar citas |
+| Anticipación | Mínimo 24 horas; horizonte de 60 días |
+| Zona | America/Mexico_City |
+| Formulario | Nombre, apellido, correo, teléfono, aviso de privacidad y Turnstile |
+| Disponibilidad | Consulta Ivan, Agenda Eleonor, Docplanner y Familia |
+| Confirmación | Google envía una invitación de calendario; solo la confirmación validada del servidor abre `/agendar-cita/gracias/` |
+| Recordatorio al paciente | No hay un envío propio garantizado 24 horas antes. El recordatorio configurado por API es del organizador; las notificaciones del invitado dependen de Google y de su configuración |
 
-**Doctoralia es tema del doctor: no se toca.** Doctoralia lee el Google Calendar del doctor y bloquea esas horas, así que una cita reservada en el sitio no se puede volver a reservar en Doctoralia. Desde el 3 de diciembre de 2026 Doctoralia se conecta a ese calendario a través de info@ (detalles en `services/agenda-supabase/GOOGLE-CALENDAR.md`, «Paso a info@»).
+El formulario abre el próximo día hábil con horarios. Su implementación está en `assets/booking.js` y `assets/booking-core.js`; el endpoint y las opciones públicas se declaran en `agendar-cita/index.html`. El tema normaliza las rutas al publicar en WordPress.
 
-## Cómo funciona en el sitio
+## Cancelaciones y sincronización
 
-- La agenda se muestra abierta (como el calendario de Doctoralia) en Inicio («Prepara tu visita»), Primera consulta y Contacto. Desde el 23 de noviembre de 2026 ya no hay formulario de solicitud por WhatsApp en esas páginas. En Inicio y Primera consulta usa `.gcal-embed` (assets/design.css).
-- El enlace está en `data-gcal-src` de `contacto/index.html`. El código está en `assets/main.js` y el estilo en `assets/booking.css`.
-- Privacidad (sección 6) y `integrations/ivan-consent/legal.json` mencionan Google Calendar.
-- Lo que pasa dentro de la agenda de Google no se mide en Analytics; las reservas se ven en el calendario del doctor.
+- El doctor puede borrar el evento desde Google Calendar y enviar la cancelación a los invitados. Al consultar disponibilidad, el servidor confirma la eliminación en Google y libera el bloqueo correspondiente de la aplicación.
+- El paciente puede usar «Cancelar mi cita» en la invitación. Abrir el enlace no cancela: requiere confirmación y Turnstile.
+- Rechazar una invitación no equivale a cancelar. Si otro evento ocupa ese horario en cualquiera de los cuatro calendarios, permanece bloqueado.
+- Doctoralia se conecta mediante info@ desde el 3 de diciembre; consulta Ivan y escribe en Docplanner. No cambiar esa integración como parte de una actualización del sitio.
+- Las credenciales de la agenda usan info@, pero los calendarios siguen perteneciendo a la cuenta personal del doctor. No cerrar esa cuenta mientras no se complete la migración.
+
+## Avisos, privacidad y medición
+
+La invitación no garantiza recepción de correo: la prueba real documentada del 1 de diciembre confirmó invitación y cancelación en el buzón del consultorio. La prueba del 3 de diciembre comprobó bloqueos y liberación en web y Doctoralia. Las verificaciones del 9 de diciembre no crearon citas ni enviaron mensajes.
+
+WhatsApp automático fue descartado por Annie. No se contrató proveedor ni se cambió el número o la aplicación Business del teléfono.
+
+Analytics y Clarity se cargan exclusivamente mediante GTM después de aceptar cookies. Un clic en Agendar o una visita directa a Gracias no demuestra una reserva confirmada. La configuración y atribución final de conversiones deben verificarse en GTM/GA4/Ads con Annie; no se modifican por una revisión del sitio.

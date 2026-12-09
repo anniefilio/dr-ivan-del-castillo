@@ -1,18 +1,21 @@
-# Cookies y analítica — publicación 17 de noviembre de 2026
+# Cookies y analítica — estado actual
 
-Producción: https://drcolumnavertebral.com/
+Actualizado el 9 de diciembre de 2026. Producción: https://drcolumnavertebral.com/
 
-Plugin activo: `ivan-consent/ivan-consent.php`, versión **1.0.1**. El código fuente está en `integrations/ivan-consent/`; los ZIPs de instalación son artefactos locales excluidos de Git. Publica los dos textos legales mediante una migración única con fecha local de México y añade banner, estilos y preferencias en todas las páginas. Su filtro retira el fragmento anterior de GTM antes de entregar el HTML. Debe permanecer activo para mantener el consentimiento.
+## Configuración vigente y verificación
 
-GTM `GTM-MQMHWNXK`, versión pública 2; Analytics `G-F9YPDKJ64X` se configura exclusivamente en GTM. Etiqueta principal en evento `ivan_analytics_consent_granted`; eventos de contacto `whatsapp_click`, `phone_click`, `appointment_click`. La etiqueta adicional creada automáticamente por Google está en pausa. Detección automática de datos proporcionados por usuarios y de eventos desactivada. URL de página sin consulta ni fragmento y referente fijo para evitar enviar mensajes o parámetros personales.
+- Fuente del plugin: `integrations/ivan-consent/`, versión **1.0.4**. JS y CSS públicos con `?v=4`, comprobados el 9 de diciembre. Los ZIPs son artefactos locales excluidos de Git. Los archivos de `assets/` son la copia de la vista previa.
+- GTM `GTM-MQMHWNXK`; Analytics `G-F9YPDKJ64X` y Clarity `zg7219747v` se cargan desde GTM. Antes de elegir y al rechazar no se carga GTM.
+- Consent Mode básico: al aceptar se conceden `analytics_storage`, `ad_storage` y `ad_user_data`; `ad_personalization` permanece denegado. Rechazar deniega las cuatro categorías. No volver a la configuración anterior de «solo analítica».
+- La decisión vigente es `version: 2`, con duración de 180 días. Una aceptación de versión 1 debe volver a pedir elección. La retirada se sincroniza entre pestañas, borra cookies de Analytics, Ads y Clarity y recarga si ya se habían cargado las bibliotecas.
+- El CSS conserva `position:fixed!important` para prevalecer sobre la regla de WordPress `[role="region"]{position:relative}`. Comprobado en producción a 375 px: banner fijo dentro del ancho de pantalla.
+- Comprobación pública del 9 de diciembre en Agendar cita: sin etiquetas de medición antes de aceptar; después de aceptar aparecen GTM, GA4 y Clarity; después de rechazar y recargar no aparecen. No se reservó ni se envió información del formulario.
+- Las pruebas automáticas cubren aceptación actual y antigua, rechazo, retirada entre pestañas, almacenamiento y ausencia de instalación directa de GA. Comando: `node --test tests/cookie-consent.test.cjs`.
+- Cargar las bibliotecas no prueba recepción ni atribución en GA4/Ads. La etiqueta «Cita agendada - Gracias» debe validarse en el contenedor actual: una visita directa a Gracias no demuestra una reserva. Annie hace los cambios en GTM/Analytics; no modificar etiquetas por una auditoría del código.
 
-Consent Mode básico: las cuatro categorías de Google parten denegadas. Solo aceptar concede `analytics_storage`; publicidad permanece denegada. Rechazar no carga GTM; retirar el consentimiento deshabilita GA, elimina cookies analíticas y recarga para retirar bibliotecas cargadas. Preferencia necesaria guardada 180 días, sincronizada entre pestañas. La vista previa está bloqueada por hostname para evitar estadísticas de producción.
+## Historial de publicaciones
 
-Analytics: medición mejorada desactivada; conservación de eventos y usuarios 14 meses, restablecimiento por nueva actividad desactivado. No se configuraron funciones publicitarias ni datos de usuarios.
-
-Validación: 10 pruebas Node aprobadas; coincidencia SHA-256 entre el script probado y publicado; HTML público de ambos textos con fecha visible y JSON-LD 2026-11-17; ausencia de carga incondicional anterior de GTM. Interfaz comprobada en Chrome: banner visible, rechazo, reapertura, aceptación y retiro. Se verificó además el recurso público de GTM y sus reglas. No se realizó una captura de tráfico completa ni se afirmó recepción en los informes de GA, que puede demorar.
-
-Comando: `/Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node --test tests/cookie-consent.test.cjs`.
+Los apartados siguientes registran lo que cambió en cada fecha. Las reglas anteriores sustituidas no describen la configuración vigente.
 
 ## Corrección 1.0.1 publicada por Claude
 

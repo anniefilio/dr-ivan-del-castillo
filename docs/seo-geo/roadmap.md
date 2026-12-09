@@ -1,5 +1,7 @@
 # Plan SEO/GEO priorizado
 
+> Referencia histórica de noviembre. Sus estados no se han reconciliado con todos los cambios de diciembre y no deben interpretarse como pendientes actuales. El seguimiento vigente está en [ESTADO-DEL-PROYECTO.md](../ESTADO-DEL-PROYECTO.md).
+
 Impacto y esfuerzo son estimaciones relativas: no son pronósticos de tráfico ni de posiciones.
 
 | # | Acción | Impacto esperado | Esfuerzo | Dependencias | Estado | Riesgos | Validación |

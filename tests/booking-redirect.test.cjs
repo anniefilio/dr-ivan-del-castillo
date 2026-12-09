@@ -10,9 +10,9 @@ class FakeDate extends Date { constructor(...args){super(...(args.length?args:[N
 function element(){return {events:{},children:[],hidden:false,disabled:false,dataset:{},textContent:'',value:'',checked:false,
  addEventListener(name,fn){this.events[name]=fn;},setAttribute(){},removeAttribute(){},setCustomValidity(){},
  append(child){this.children.push(child);},replaceChildren(){this.children=[];},querySelectorAll(){return this.children;},focus(){},reset(){},reportValidity(){return true;}};}
-async function setup({status=200,payload,thanks='/agendar-cita/gracias/',privacy=true}={}){
+async function setup({status=200,payload,thanks='/agendar-cita/gracias/',privacy=true,networkError=false}={}){
  const nodes=new Map();const get=s=>{if(!nodes.has(s))nodes.set(s,element());return nodes.get(s);};
- const app=element();app.querySelector=get;app.dataset={bookingEndpoint:'https://example.supabase.co/functions/v1/agenda',bookingThanks:thanks,bookingHorizon:'21'};
+ const app=element();app.querySelector=get;app.dataset={bookingEndpoint:'https://example.supabase.co/functions/v1/agenda',bookingThanks:thanks,bookingHorizon:'60'};
  const fields={name:{value:'Prueba'},surname:{value:'Sistema'},phone:{value:'5512345678'},email:{value:'test@example.invalid'},privacy:{checked:privacy}};
  for(const value of Object.values(fields))value.setCustomValidity=()=>{};
  const form=get('[data-booking-form]');form.elements={namedItem:name=>fields[name]};form.querySelector=()=>get('submit');
@@ -20,10 +20,10 @@ async function setup({status=200,payload,thanks='/agendar-cita/gracias/',privacy
  const slot={id:'signed-test-slot',start:'2026-12-01T18:00:00.000Z'};const redirects=[],requests=[];
  const window={location:{href:'https://drcolumnavertebral.com/agendar-cita/',assign:url=>redirects.push(url)},setTimeout,clearTimeout};
  const context=vm.createContext({window,document:{querySelector:()=>app,createElement:element,head:element()},Date:FakeDate,Intl,URL,AbortController,crypto,console,
- fetch:async(url,options={})=>{requests.push({url,options});return url.includes('/availability')?Response.json({date:'2026-12-01',timeZone:'America/Mexico_City',slots:[slot]}):Response.json(payload??{status:'confirmed',reference:'real-reference',slotId:slot.id,start:slot.start},{status});}});
+ fetch:async(url,options={})=>{requests.push({url,options});if(networkError && options.method==='POST')throw new TypeError('Network failure');return url.includes('/availability')?Response.json({date:'2026-12-01',timeZone:'America/Mexico_City',slots:[slot]}):Response.json(payload??{status:'confirmed',reference:'real-reference',slotId:slot.id,start:slot.start},{status});}});
  vm.runInContext(coreCode,context);vm.runInContext(bookingCode,context);await new Promise(setImmediate);
  const slots=get('[data-booking-slots]');assert.equal(slots.children.length,1);
- slots.events.click({target:{closest:()=>slots.children[0]}});
+ slots.events.click({target:{closest:selector=>selector==='[data-booking-slot]'?slots.children[0]:null}});
  await form.events.submit({preventDefault(){}});
  return {redirects,requests,form,nodes,core:window.ClinicBookingCore};
 }
@@ -34,7 +34,7 @@ test('only a verified response matching the selected slot redirects once',async(
  assert(!app.redirects[0].includes('test@'));
 });
 test('conflict, network errors, malformed success or wrong slot never redirect',async()=>{
- for(const options of [{status:409},{status:503},{status:422},{payload:{status:'pending'}},{payload:{status:'confirmed',reference:'x',slotId:'other',start:'2026-11-30T18:00:00Z'}}])assert.equal((await setup(options)).redirects.length,0);
+ for(const options of [{networkError:true},{status:409},{status:503},{status:422},{payload:{status:'pending'}},{payload:{status:'confirmed',reference:'x',slotId:'other',start:'2026-11-30T18:00:00Z'}}]){const app=await setup(options);assert.equal(app.requests.filter(r=>r.options.method==='POST').length,1);assert.equal(app.redirects.length,0);}
 });
 test('consent required and redirect restricted to same-origin thank-you path',async()=>{
  assert.equal((await setup({privacy:false})).requests.filter(r=>r.options.method==='POST').length,0);

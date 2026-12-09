@@ -1,6 +1,8 @@
 # Google Calendar y página de gracias
 
-Estado: adaptador y redirección preparados y probados con proveedores simulados. **No está activado en producción.** La agenda pública de Google continúa funcionando. No hay credenciales en el repositorio.
+Estado actualizado el 9 de diciembre de 2026: **el formulario propio está activo en producción**, con Google Calendar, cancelación y redirección a Gracias. La disponibilidad pública se comprobó el 9 de diciembre; las últimas pruebas reales documentadas de reserva/cancelación son del 1 y 3 de diciembre (al final de este documento). Las pruebas automáticas usan proveedores simulados y no sustituyen esas pruebas reales. No hay credenciales en el repositorio.
+
+La cuenta autorizada vigente es info@ desde el 3 de diciembre. Los calendarios conservan su propietario personal y sus IDs. Los apartados de instalación y activación siguientes son una referencia de despliegue, no tareas todavía pendientes. Consulta [el estado general](../../docs/ESTADO-DEL-PROYECTO.md) antes de repetir una configuración.
 
 ## Flujo nuevo
 
@@ -33,13 +35,13 @@ Proyecto previsto: `kpxchhavqhqwvsmzrbyo`. Revisar primero las migraciones y fun
 3. Revisar los avisos de privacidad para explicar el procesamiento transitorio de contactos en Supabase, la invitación de Google y la verificación de Cloudflare. Conservar el plugin de consentimiento y la carga de Analytics únicamente desde GTM.
 4. Poner URL real del endpoint en `frontend/google-booking.html`, junto con la clave pública Turnstile. Nunca secretos. El fragmento va acompañado de `assets/booking-core.js` y `assets/booking.js`, con nuevas versiones de caché. Ajustar la ruta con prefijo en la copia de GitHub Pages; el tema de WordPress normaliza los enlaces locales.
 5. Sustituir los embeds antiguos del sitio en una sola publicación; no dejar una segunda vía de reserva visible junto al formulario nuevo. Habilitar el servidor solamente cuando los pasos anteriores estén verificados.
-6. Actualizar el texto de gracias: ahora Google envía una invitación de evento. Para cambios/cancelaciones indicar que se contacte al consultorio; **no prometer los enlaces automáticos de la antigua página de reservas**.
+6. Conservar el texto de Gracias y el enlace privado de cancelación implementado en esta integración (ver «Cancelación del paciente»). Google envía una invitación de evento; no reintroducir el flujo del embed antiguo.
 7. Armar tema desde `git archive HEAD`, publicar, sincronizar páginas y vaciar caché. Verificar móvil (375 px) y escritorio. La reserva de prueba debe redirigir en la misma pestaña; un error nunca debe hacerlo.
 
-## Límites pendientes antes de producción
+## Límites operativos que siguen vigentes
 
 - Google Calendar no tiene una operación atómica "crear solo si sigue libre". El bloqueo Postgres evita dos reservas del servidor en un mismo horario; no serializa escrituras externas de Google, Doctoralia u otros operadores. Se revalida disponibilidad inmediatamente antes del alta, pero una escritura externa concurrente sigue requiriendo revisión operativa. No alterar la integración Doctoralia.
-- La disponibilidad reconcilia las reservas Google confirmadas: libera un horario únicamente si los cuatro calendarios lo muestran libre y Google confirma que el evento original se canceló o cambió de horario. Un evento inaccesible, una respuesta incierta o un error conserva el bloqueo. Los intentos pendientes o inciertos requieren revisión privada; nunca se liberan automáticamente. Probar el procedimiento real de cancelaciones y movimientos antes de activar.
+- La disponibilidad reconcilia las reservas Google confirmadas: libera un horario únicamente si los cuatro calendarios lo muestran libre y Google confirma que el evento original se canceló o cambió de horario. Un evento inaccesible, una respuesta incierta o un error conserva el bloqueo. Los intentos pendientes o inciertos requieren revisión privada; nunca se liberan automáticamente. Las pruebas reales de eliminación y autocancelación están documentadas al final; repetirlas tras cambios de credenciales, calendario o proveedor.
 - La invitación no garantiza la entrega de correo ni un recordatorio al invitado 24 horas antes: los recordatorios del evento dependen de Google y de los ajustes del destinatario. El recordatorio configurado en la API corresponde al calendario organizador.
 - No usar una visita directa a gracias como prueba de reserva ni como conversión confirmada. No se añadieron conversiones falsas ni se cambiaron etiquetas de GTM.
 
@@ -68,15 +70,15 @@ Rechazar una invitación no ejecuta la cancelación. Las citas movidas o ya inic
 
 Aplicar `202612010001_google_cancellation.sql` y verificar `tests/cancellation-contract.sql` antes de desplegar los cuatro módulos de la función agenda. El RPC solo es ejecutable por service_role. No registrar el cuerpo de `/cancellation` ni el enlace privado. El fragmento del enlace se elimina mediante `cancel-bootstrap.js` antes de cargar analítica; solo se conserva en memoria mientras está abierta esa página. El botón de Gracias usa almacenamiento de sesión opcional, sin datos de contacto; la invitación contiene el enlace aunque el navegador bloquee ese almacenamiento.
 
-WhatsApp automático sigue pendiente de conectar la cuenta Business del teléfono mediante un proveedor oficial compatible. No se migró ni registró de nuevo el número.
+WhatsApp automático fue descartado por Annie; no es un pendiente de activación. No se migró ni registró de nuevo el número.
 
 ## Enlace corto de cancelación (1 de diciembre de 2026)
 
 La invitación muestra «Cancelar mi cita» como enlace HTML, no la dirección completa. El enlace nuevo mide unos 140 caracteres: lleva solo la clave del intento y la hora, firmadas; la referencia del evento se recalcula en el servidor. Los enlaces largos emitidos antes siguen funcionando. Requiere volver a desplegar la función `agenda`; no requiere publicar WordPress.
 
-## Cuenta y avisos (decisión del 1 de diciembre de 2026)
+## Historial: cuenta y avisos del 1 de diciembre (cuenta sustituida el 3 de diciembre)
 
-- La API usa la cuenta de Google personal del doctor, la misma que sincroniza Doctoralia. `GOOGLE_REFRESH_TOKEN` se autoriza con esa cuenta y `GOOGLE_CALENDAR_ID` es su calendario. No anotar ese correo en el repositorio.
+- En esa fecha la API usaba la cuenta de Google personal del doctor, la misma que sincronizaba Doctoralia. La autorización vigente pasó a info@ el 3 de diciembre, como se documenta debajo. En esa configuración `GOOGLE_REFRESH_TOKEN` se autorizaba con la cuenta personal y `GOOGLE_CALENDAR_ID` identificaba su calendario. No anotar ese correo en el repositorio.
 - Cada cita invita al paciente y a info@drcolumnavertebral.com; ninguno ve al otro invitado. La cancelación avisa a ambos.
 - Al cancelar se borra el evento de Google. Doctoralia libera el horario solo si su sincronización con ese calendario de Google está activa: revisarlo en Doctoralia.
 - `GOOGLE_CALENDAR_BUSY_IDS` acepta de 1 a 10 calendarios distintos e incluye siempre `GOOGLE_CALENDAR_ID`.

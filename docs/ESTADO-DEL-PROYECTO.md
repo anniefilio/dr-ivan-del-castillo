@@ -1,0 +1,50 @@
+# Estado del proyecto — 9 de diciembre de 2026
+
+Registro de cierre y pendientes. Distingue evidencia actual, pruebas históricas y tareas aún sin comprobar. No sustituye las notas médicas del doctor ni una inspección de cuentas privadas.
+
+## Verificado en este cierre
+
+| Área | Evidencia | Alcance |
+| --- | --- | --- |
+| Código del sitio | Fuente base `3bd5514`, tema `0d017d1`, versión 1.5.72, 162 páginas | Repositorios limpios antes de este cierre; estos cambios posteriores son pruebas y documentación |
+| Agenda pública | Agendar cita consultó disponibilidad y abrió el próximo día con horario | Lectura real del servidor; sin reservas nuevas ni mensajes |
+| Vista móvil | Agenda a 375 px sin desbordamiento horizontal | No equivale a auditoría completa de todas las páginas |
+| Cookies | JS/CSS públicos v4; GTM/GA4/Clarity después de aceptar, ausentes tras rechazar y recargar | Banner fijo y dentro de 375 px; sin cambios en producción |
+| Pruebas de agenda y cookies | Suite de 33 pruebas Node aprobadas y 23 comprobaciones del gateway aprobadas: confirmación y redirección, conflictos/error de red, cancelación y liberación, consentimiento y protección del enlace privado | Proveedores simulados; no valida Postgres real, entrega de correo o atribución publicitaria |
+| DNS de correo | MX Google; SPF delega en un registro que incluye `_spf.google.com`; DKIM con selector `google` publicado; DMARC `p=quarantine` | Publicación DNS; falta comprobar firma y recepción de mensajes reales |
+
+Las pruebas antiguas de cookies seguían usando consentimiento v1 y «solo analítica» tras el cambio v2 del 7 de diciembre. La prueba de reserva simulaba cualquier `closest()` como si fuera el mismo botón y activaba erróneamente «buscar siguiente día». Se actualizaron las pruebas al contrato vigente, sin alterar el código publicado. Se añadió la comprobación de que una aceptación antigua vuelve a pedir elección y una caída de red no redirige a Gracias.
+
+## Pendientes confirmados
+
+| Prioridad | Tarea | Quién / condición de cierre |
+| --- | --- | --- |
+| Alta | Reconciliar 51 entradas pendientes de revisión de contenido (42 aprobadas, 93 totales en la última lectura) | Dr. Iván/Annie: registrar aprobación o cambios en la página de revisión; corregir el contenido que corresponda |
+| Alta | Terminar y consolidar la auditoría SEO interrumpida | Hay resultados parciales de Claude; varias tareas fallaron por límite de uso. No afirmar auditoría completa ni calificación final |
+| Alta | Verificar conversión de reserva real en GTM/GA4/Ads | Con Annie: confirmar disparador, ausencia de conversión por visita directa y duplicados, y recepción/atribución. No confundir clic en Agendar con reserva |
+| Media | Comprobar entrega al paciente y decidir si hace falta un recordatorio propio | Invitaciones usan `sendUpdates=all`; la API configura recordatorios del organizador. No hay recordatorio propio garantizado al paciente 24 h antes |
+| Media | Retirar el secreto OAuth antiguo del cliente | Verificar primero que Supabase usa el secreto nuevo; retirar únicamente el antiguo desde Google Cloud. No registrar secretos en Git |
+| Condicional | Migrar propiedad de calendarios si se quiere cerrar la cuenta personal | No cerrar la cuenta actual. Requiere plan para eventos existentes, enlaces de cancelación, IDs de Supabase y Doctoralia; no es requisito para seguir reservando |
+
+Revisión del contenido: https://claude.ai/artifact/TpC85djnfuhc8K5gzCoDfi . Los contadores son el estado de esa herramienta en la última consulta, no prueba de que el doctor nunca haya leído una página.
+
+## Decisiones y límites
+
+- WhatsApp automático fue descartado por Annie; no se contrata proveedor ni se cambia su número.
+- Google Calendar conserva los calendarios personales, pero la autorización de web y Doctoralia usa info@ desde el 3 de diciembre. Las pruebas reales de ese día confirmaron bloqueo y liberación en ambos.
+- Las eliminaciones desde Calendar y la autocancelación tienen pruebas históricas reales documentadas en `services/agenda-supabase/GOOGLE-CALENDAR.md`; no se repitieron en este cierre.
+- No modificar GTM/Analytics sin una solicitud específica: Annie quiere hacer esos cambios ella misma.
+- No dar por terminadas indexación en Search Console, rendimiento real, autorización DKIM de Google o auditoría completa por pasar pruebas locales o publicar un registro DNS.
+- Este cierre no cambia páginas médicas, CSS, plugin ni servicio desplegado. Las modificaciones son pruebas y documentación: no requieren reinstalar WordPress o Supabase.
+
+## Cómo mantener este registro
+
+Actualizar la evidencia y fecha al cerrar cada tarea; separar «implementado», «publicado», «probado» y «revisado por el doctor». Los documentos anteriores quedan como referencia histórica cuando sus estados contradicen este registro. No trasladar una lista de noviembre como si describiera automáticamente la situación actual.
+
+Comandos de verificación automática de este cierre:
+
+```sh
+node --test tests/cookie-consent.test.cjs tests/cancel-bootstrap.test.cjs tests/booking-redirect.test.cjs services/agenda-supabase/tests/google-calendar.test.mjs services/agenda-supabase/tests/cancellation.test.mjs
+node --input-type=module -e "import('./services/agenda-supabase/tests/gateway.test.mjs').then(async m=>console.log(await m.runTests()))"
+git diff --check
+```

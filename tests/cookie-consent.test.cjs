@@ -9,7 +9,7 @@ const KEY = 'ivan-cookie-consent-v1';
 function browser({ stored, hostname = 'drcolumnavertebral.com', storageFails = false } = {}) {
   const storage = new Map(stored ? [[KEY, JSON.stringify(stored)]] : []);
   const scripts = [], deletedCookies = [], events = {}, windowEvents = {};
-  const cookies = new Map([['_ga', 'old'], ['_ga_F9YPDKJ64X', 'old'], ['necessary', 'keep']]);
+  const cookies = new Map([['_ga', 'old'], ['_ga_F9YPDKJ64X', 'old'], ['_gcl_aw', 'old'], ['_clck', 'old'], ['_clsk', 'old'], ['necessary', 'keep']]);
   if (stored) cookies.set('ivan_cookie_consent_v1', encodeURIComponent(JSON.stringify(stored)));
   let reloads = 0, section;
   const element = () => ({
@@ -55,7 +55,7 @@ function browser({ stored, hostname = 'drcolumnavertebral.com', storageFails = f
     storageEvent() { cookies.set('ivan_cookie_consent_v1', encodeURIComponent(storage.get(KEY))); windowEvents.storage({ key: KEY }); },
   };
 }
-const saved = analytics => ({ version: 1, analytics, expires: Date.now() + 86400000 });
+const saved = analytics => ({ version: 2, analytics, expires: Date.now() + 86400000 });
 
 test('no choice: denied defaults precede all tags, no Google request', () => {
   const b = browser();
@@ -66,23 +66,26 @@ test('no choice: denied defaults precede all tags, no Google request', () => {
   for (const value of Object.values(command[2])) assert.equal(value, 'denied');
   assert.equal(b.section.hidden, false);
 });
-test('accept: grant analytics only and load GTM exactly once', () => {
+test('accept: grant analytics and ad measurement without personalization; load GTM once', () => {
   const b = browser();
   b.click('accept'); b.click('accept');
   assert.deepEqual(b.scripts, ['https://www.googletagmanager.com/gtm.js?id=GTM-MQMHWNXK']);
   const commands = b.window.dataLayer.filter(value => value[0] === 'consent' && value[1] === 'update');
   assert.equal(commands[0][2].analytics_storage, 'granted');
-  assert.equal(commands[0][2].ad_storage, 'denied');
-  assert.equal(commands[0][2].ad_user_data, 'denied');
+  assert.equal(commands[0][2].ad_storage, 'granted');
+  assert.equal(commands[0][2].ad_user_data, 'granted');
   assert.equal(commands[0][2].ad_personalization, 'denied');
   assert.equal(b.window.dataLayer.filter(value => value.event === 'ivan_analytics_consent_granted').length, 1);
   assert.equal(JSON.parse(b.storage.get(KEY)).analytics, 'granted');
+  assert.equal(JSON.parse(b.storage.get(KEY)).version, 2);
 });
 test('reject: no Google request, persist denial, keep necessary cookies', () => {
   const b = browser(); b.click('reject');
   assert.equal(b.scripts.length, 0);
   assert.equal(JSON.parse(b.storage.get(KEY)).analytics, 'denied');
-  assert.ok(b.deletedCookies.some(value => value.startsWith('_ga=')));
+  for (const name of ['_ga', '_gcl_aw', '_clck', '_clsk']) assert.ok(b.deletedCookies.some(value => value.startsWith(name + '=')));
+  const update = b.window.dataLayer.findLast(value => value[0] === 'consent' && value[1] === 'update');
+  for (const value of Object.values(update[2])) assert.equal(value, 'denied');
   assert.ok(b.deletedCookies.every(value => !value.startsWith('necessary=')));
 });
 test('withdraw after acceptance: stop GA, clear cookies, reload to unload Google', () => {
@@ -99,8 +102,14 @@ test('saved acceptance loads GTM; saved rejection never loads it', () => {
   assert.equal(accepted.section.hidden, true);
   assert.equal(rejected.section.hidden, true);
 });
+test('legacy acceptance requires a new choice and cannot load tags', () => {
+  const b = browser({ stored: { ...saved('granted'), version: 1 } });
+  assert.equal(b.scripts.length, 0);
+  assert.equal(b.section.hidden, false);
+  assert.equal(b.window['ga-disable-G-F9YPDKJ64X'], true);
+});
 test('expired or blocked storage defaults to denial and shows banner', () => {
-  for (const args of [{ stored: { version: 1, analytics: 'granted', expires: 1 } }, { storageFails: true }]) {
+  for (const args of [{ stored: { version: 2, analytics: 'granted', expires: 1 } }, { storageFails: true }]) {
     const b = browser(args);
     assert.equal(b.scripts.length, 0);
     assert.equal(b.section.hidden, false);
