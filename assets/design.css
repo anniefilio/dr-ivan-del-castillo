@@ -2880,8 +2880,8 @@ html.story-modal-open { overflow: hidden; }
 @media(max-width:600px){.design-medunit .cancellation-page{padding:32px 16px 48px;min-height:60vh}.design-medunit .cancellation-card{padding:28px 20px;border-radius:20px}.design-medunit .cancellation-card h1{font-size:27px}.design-medunit .cancellation-card .button{width:100%}.cancellation-symbol{margin-bottom:20px}}
 
 /* Enlaces de atención de columna en CDMX: píldoras en portada y páginas locales. */
-.design-medunit .local-links { margin: 40px auto 4px; padding: 26px 28px 28px; max-width: 1040px; background: #F8F8F5; border: 1px solid #E8F0F4; border-radius: 24px; text-align: center; }
-.design-medunit .local-links-title { margin: 0 0 16px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(20px, 2.2vw, 24px); line-height: 1.2; letter-spacing: -.02em; color: #123451; }
+.design-medunit nav.local-links { display: block; width: auto; margin: 40px 0 4px; padding: 26px 28px 28px; max-width: none; background: #F8F8F5; border: 1px solid #E8F0F4; border-radius: 24px; text-align: center; }
+.design-medunit nav.local-links .local-links-title { display: block; width: 100%; max-width: none; margin: 0 0 16px; text-align: center; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(20px, 2.2vw, 24px); line-height: 1.2; letter-spacing: -.02em; color: #123451; }
 .design-medunit ul.local-chips, .design-medunit .prose ul.local-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 0; padding: 0; list-style: none; }
 .design-medunit .prose ul.local-chips { justify-content: flex-start; margin: 4px 0 8px; }
 .design-medunit ul.local-chips li { margin: 0; padding: 0; }
@@ -2890,7 +2890,7 @@ html.story-modal-open { overflow: hidden; }
 .design-medunit ul.local-chips a:hover, .design-medunit ul.local-chips a:focus-visible { background: #245779; border-color: #245779; color: #fff; }
 .design-medunit ul.local-chips a:focus-visible { outline: 2px solid #123451; outline-offset: 2px; }
 @media (max-width: 600px) {
-  .design-medunit .local-links { margin-top: 28px; padding: 20px 16px 22px; border-radius: 20px; }
+  .design-medunit nav.local-links { margin-top: 28px; padding: 20px 16px 22px; border-radius: 20px; }
   .design-medunit ul.local-chips { gap: 8px; }
   .design-medunit ul.local-chips a { min-height: 44px; padding: 0 14px; font-size: 14px; white-space: normal; text-align: center; }
 }
