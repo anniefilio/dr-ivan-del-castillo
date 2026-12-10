@@ -19,17 +19,33 @@ Las pruebas antiguas de cookies seguían usando consentimiento v1 y «solo anal�
 
 | Prioridad | Tarea | Quién / condición de cierre |
 | --- | --- | --- |
-| Alta | Reconciliar 51 entradas pendientes de revisión de contenido (42 aprobadas, 93 totales en la última lectura) | Dr. Iván/Annie: registrar aprobación o cambios en la página de revisión; corregir el contenido que corresponda |
-| Alta | Terminar y consolidar la auditoría SEO interrumpida | Hay resultados parciales de Claude; varias tareas fallaron por límite de uso. No afirmar auditoría completa ni calificación final |
+| Media | Reflejar en la página de revisión que el contenido ya está aprobado | Annie indicó que todo lo publicado hasta el 9 de diciembre ya estaba aprobado; los contadores de la herramienta (51 pendientes en la última lectura) no se han puesto al día. Las páginas nuevas se publican primero y el doctor las revisa después |
+| Alta | Aplicar el plan de la auditoría SEO del 9 de diciembre | Auditoría terminada: 72/100. Informe, plan de acción y PDF en la carpeta del doctor (`Auditorías SEO/2026-12-09/`, fuera de Git). Ver «SEO: acuerdos vigentes» abajo |
 | Media | Decidir si hace falta un recordatorio propio al paciente | Invitación y correo de cancelación comprobados en una prueba real del 9 de diciembre. La API configura recordatorios del organizador; no hay recordatorio propio garantizado al paciente 24 h antes |
 | Media | Retirar el secreto OAuth antiguo del cliente | Verificar primero que Supabase usa el secreto nuevo; retirar únicamente el antiguo desde Google Cloud. No registrar secretos en Git |
 | Condicional | Migrar propiedad de calendarios si se quiere cerrar la cuenta personal | No cerrar la cuenta actual. Requiere plan para eventos existentes, enlaces de cancelación, IDs de Supabase y Doctoralia; no es requisito para seguir reservando |
 
 Revisión del contenido: https://claude.ai/artifact/TpC85djnfuhc8K5gzCoDfi . Los contadores son el estado de esa herramienta en la última consulta, no prueba de que el doctor nunca haya leído una página.
 
+## SEO: acuerdos vigentes (10 de diciembre)
+
+Para que Claude y Codex trabajen con lo mismo. Si algo de aquí cambia, actualizarlo antes de actuar.
+
+- **Una página por búsqueda.** «cirujano de columna cdmx» la atiende `/cirujano-de-columna-cdmx/` (publicada el 9 de diciembre, enlazada desde el pie de todas las páginas). No dar ese título ni ese texto a otra página.
+- **`/columna/` es el índice de padecimientos.** Si se refuerza: título y H1 «Padecimientos de columna», introducción breve y enlace visible a `/cirujano-de-columna-cdmx/` y a `/agendar-cita/`. Solo con aprobación de Annie.
+- **Medir antes de cambiar.** Los datos de 28 días de Search Console del 10 de diciembre son casi todos anteriores a las páginas locales. Revisar «cirujano de columna cdmx» y «cirugía de columna» entre el 29 y el 31 de diciembre.
+- **Mielopatía:** juzgar el total de sus páginas, no una sola URL; el 8 de diciembre se separó una búsqueda por página.
+- **«ortopedista cdmx»:** segunda fase; ya existe `/blog/ortopedista-traumatologo-cirujano-de-columna/`.
+- **No tocar indexación** mientras siga la validación del 8 de diciembre en Search Console.
+- **Horario real: lunes a viernes de 11:00 a 20:00** (confirmado por Annie el 10 de diciembre). El sitio ya lo dice; falta corregir Facebook, que dice 10:00 (lo hace Annie).
+- **«Atención de emergencias»:** no repetirla en textos nuevos hasta definir por qué medio y en qué horario.
+- **Hecho de la auditoría:** Gracias y Cancelar fuera de Google y del sitemap (tema 1.5.73); página OLIF publicada.
+- **Pendiente de la auditoría, con decisión de Annie:** Doctoralia (sitio web antiguo y dos teléfonos), quitar `priceRange` de la portada, unificar el número de opiniones (145), enlazar las 14 páginas de `/noticias/` sin enlaces, banner de cookies que tapa WhatsApp en celular, títulos de más de 65 caracteres.
+- **Reglas que no cambian:** sin `BreadcrumbList`; sin medicamentos ni costos en el blog; método `docs/seo-geo/motor-contenido-medico.md` para cada artículo médico.
+
 ## Decisiones y límites
 
-- WhatsApp automático fue descartado por Annie; no se contrata proveedor ni se cambia su número.
+- WhatsApp automático está en pausa por decisión de Annie (no puede quitar el número de la app); no se contrata proveedor ni se cambia su número.
 - Google Calendar conserva los calendarios personales, pero la autorización de web y Doctoralia usa info@ desde el 3 de diciembre. Las pruebas reales de ese día confirmaron bloqueo y liberación en ambos.
 - Las eliminaciones desde Calendar y la autocancelación tienen pruebas históricas reales documentadas en `services/agenda-supabase/GOOGLE-CALENDAR.md`; no se repitieron en este cierre.
 - No modificar GTM/Analytics sin una solicitud específica: Annie quiere hacer esos cambios ella misma.
@@ -73,4 +89,4 @@ git diff --check
 | Limpieza de pruebas | La prueba de medición se canceló desde el enlace del paciente; sumada a las dos del día anterior, las tres quedaron canceladas |
 | Pruebas automáticas | 39 pruebas Node aprobadas; verificador del tema aprobó 163 páginas, recursos y regresiones de enlaces |
 
-Se cierra la comprobación del disparador de Ads y de la deduplicación. La atribución real por campaña, la revisión médica del contenido, la auditoría SEO global interrumpida, la retirada del secreto antiguo y un recordatorio propio de 24 horas siguen siendo trabajos distintos. No se afirman como terminados por esta publicación.
+Se cierra la comprobación del disparador de Ads y de la deduplicación. La atribución real por campaña, la revisión médica del contenido, la aplicación del plan de la auditoría SEO, la retirada del secreto antiguo y un recordatorio propio de 24 horas siguen siendo trabajos distintos. No se afirman como terminados por esta publicación.
