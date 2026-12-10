@@ -2983,3 +2983,15 @@ html.story-modal-open { overflow: hidden; }
   .design-medunit .blog-topics a { flex: 0 0 auto; min-height: 34px; font-size: 13px; }
   .design-medunit .blog-topic.spaced { padding-top: 18px; padding-bottom: 18px; }
 }
+
+/* Columna y Atención ordenadas por temas, con los mismos íconos del blog. */
+.design-medunit .topic-intro { margin: 0 0 18px; color: var(--muted); font-size: 16px; }
+.design-medunit .topic-subtitle { margin: 34px 0 16px; font-size: 22px; color: #123451; scroll-margin-top: 110px; }
+.design-medunit .attention-collection .topic-subtitle:first-of-type { margin-top: 8px; }
+.design-medunit .attention-thumb { display: block; width: 100%; margin: -4px 0 6px; border-radius: 12px; overflow: hidden; background: #E8F0F4; }
+.design-medunit .attention-thumb img { display: block; width: 100%; height: 130px; object-fit: cover; }
+@media (max-width: 780px) {
+  .design-medunit .topic-intro { margin: 0 0 14px; font-size: 15px; }
+  .design-medunit .topic-subtitle { margin: 24px 0 12px; font-size: 19px; }
+  .design-medunit .attention-thumb img { height: 110px; }
+}
