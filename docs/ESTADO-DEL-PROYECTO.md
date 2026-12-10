@@ -1,8 +1,8 @@
-# Estado del proyecto — 9 de diciembre de 2026
+# Estado del proyecto — actualizado el 10 de diciembre de 2026
 
 Registro de cierre y pendientes. Distingue evidencia actual, pruebas históricas y tareas aún sin comprobar. No sustituye las notas médicas del doctor ni una inspección de cuentas privadas.
 
-## Verificado en este cierre
+## Comprobaciones iniciales del 9 de diciembre
 
 | Área | Evidencia | Alcance |
 | --- | --- | --- |
@@ -21,7 +21,6 @@ Las pruebas antiguas de cookies seguían usando consentimiento v1 y «solo anal�
 | --- | --- | --- |
 | Alta | Reconciliar 51 entradas pendientes de revisión de contenido (42 aprobadas, 93 totales en la última lectura) | Dr. Iván/Annie: registrar aprobación o cambios en la página de revisión; corregir el contenido que corresponda |
 | Alta | Terminar y consolidar la auditoría SEO interrumpida | Hay resultados parciales de Claude; varias tareas fallaron por límite de uso. No afirmar auditoría completa ni calificación final |
-| Alta | Verificar conversión de reserva real en GTM/GA4/Ads | Con Annie: confirmar disparador, ausencia de conversión por visita directa y duplicados, y recepción/atribución. No confundir clic en Agendar con reserva |
 | Media | Decidir si hace falta un recordatorio propio al paciente | Invitación y correo de cancelación comprobados en una prueba real del 9 de diciembre. La API configura recordatorios del organizador; no hay recordatorio propio garantizado al paciente 24 h antes |
 | Media | Retirar el secreto OAuth antiguo del cliente | Verificar primero que Supabase usa el secreto nuevo; retirar únicamente el antiguo desde Google Cloud. No registrar secretos en Git |
 | Condicional | Migrar propiedad de calendarios si se quiere cerrar la cuenta personal | No cerrar la cuenta actual. Requiere plan para eventos existentes, enlaces de cancelación, IDs de Supabase y Doctoralia; no es requisito para seguir reservando |
@@ -54,6 +53,24 @@ git diff --check
 - Se hicieron dos reservas sintéticas en el mismo horario libre, ambas identificadas como PRUEBA WEB, con destinatarios de prueba autorizados. No se modificaron citas de pacientes.
 - La primera abrió Gracias y apareció en el calendario Ivan, creada por info@. El horario desapareció de la web. Se eliminó desde la cuenta personal del doctor mediante Borrar evento y Enviar, sin abandonar Calendar. El horario volvió a ofrecerse y el enlace del paciente mostró la cita cancelada.
 - La segunda reutilizó ese horario y abrió Gracias. La invitación llegó al destinatario de prueba. Se canceló desde el enlace del paciente y llegó el correo de evento cancelado. Las dos pruebas quedaron canceladas. No se incluyen contactos, IDs o enlaces privados en este registro.
-- GTM público: versión 7. Su etiqueta Google Ads «cita agendada» usa una vista de `/agendar-cita/gracias/`, por lo que cuenta también accesos directos y recargas. Es un fallo confirmado. El código nuevo prepara `appointment_confirmed` una sola vez tras confirmación y consentimiento, sin datos personales; **aún requiere sustituir el activador en GTM y publicar ese contenedor**. Guía: [GTM-RESERVAS.md](GTM-RESERVAS.md).
-- WordPress eliminaba el noindex del origen también en las pantallas operativas. El tema se prepara para excluir únicamente Gracias y Cancelar de robots y sitemap. El noindex general de GitHub Pages sigue siendo exclusivo de la vista previa; no se traslada a las páginas informativas de producción.
+- GTM público: versión 7. Su etiqueta Google Ads «cita agendada» usa una vista de `/agendar-cita/gracias/`, por lo que cuenta también accesos directos y recargas. Es un fallo confirmado. El código nuevo prepara `appointment_confirmed` una sola vez tras confirmación y consentimiento, sin datos personales; **el activador quedó sustituido y publicado en GTM versión 8 el 10 de diciembre**. Guía: [GTM-RESERVAS.md](GTM-RESERVAS.md).
+- WordPress eliminaba el noindex del origen también en las pantallas operativas. El tema 1.5.73 publicado el 10 de diciembre excluye únicamente Gracias y Cancelar de robots y sitemap. El noindex general de GitHub Pages sigue siendo exclusivo de la vista previa; no se traslada a las páginas informativas de producción.
 - Las pruebas reales validan confirmación y cancelación inmediatas; no prueban la entrega futura de un recordatorio 24 horas antes ni la atribución de anuncios.
+
+## Publicación y cierre comprobados el 10 de diciembre
+
+| Área | Resultado |
+| --- | --- |
+| Fuente publicada | `5a083c9`; incluye la página OLIF añadida en `36b6a53` |
+| Tema | 1.5.73, commit `9149fd0`; ZIP armado desde Git y verificado antes de instalar |
+| Sincronización WordPress | 1 página creada y 162 actualizadas (163 totales) |
+| Caché | Limpieza solicitada en GoDaddy → Tools → Limpiar caché; HTML público actualizado comprobado tras recargar |
+| Gracias y Cancelar | `noindex, nofollow` públicos; la portada conserva indexación |
+| Sitemap | 160 URLs públicas; incluye OLIF; excluye `agendar-cita/gracias`, `primera-consulta/gracias` y `cancelar-cita` |
+| Móvil | Gracias y Cancelar comprobados a 375 px, sin desbordamiento horizontal; ilustración de Gracias dentro de pantalla |
+| Google Ads | GTM 8 publicado con autorización expresa; un solo activador modificado, sin cambios ajenos |
+| Medición real | Tag Assistant: visita directa = no activa la conversión; reserva confirmada = `appointment_confirmed` y una activación de «cita agendada»; recarga y cancelación = continúa en una |
+| Limpieza de pruebas | La prueba de medición se canceló desde el enlace del paciente; sumada a las dos del día anterior, las tres quedaron canceladas |
+| Pruebas automáticas | 39 pruebas Node aprobadas; verificador del tema aprobó 163 páginas, recursos y regresiones de enlaces |
+
+Se cierra la comprobación del disparador de Ads y de la deduplicación. La atribución real por campaña, la revisión médica del contenido, la auditoría SEO global interrumpida, la retirada del secreto antiguo y un recordatorio propio de 24 horas siguen siendo trabajos distintos. No se afirman como terminados por esta publicación.

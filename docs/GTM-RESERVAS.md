@@ -4,7 +4,7 @@
 
 Se inspeccionó en Google Tag Manager la versión pública 7 (3 de diciembre). La etiqueta Google Ads «cita agendada» usa el activador «cita agendada - página de gracias»: vista de página con `Page Path` igual a `/agendar-cita/gracias/`. Ese disparador también cuenta visitas directas y recargas; no demuestra una reserva.
 
-## Cambio preparado en el sitio
+## Código publicado: tema 1.5.73 (10 de diciembre de 2026)
 
 Con cookies aceptadas, después de validar una respuesta confirmada del servidor para el horario seleccionado, `assets/booking.js` guarda una marca temporal en sessionStorage. Contiene solo versión y vencimiento (30 minutos), sin nombre, teléfono, correo, fecha de cita ni referencia privada.
 
@@ -12,14 +12,31 @@ En Gracias, `assets/booking-confirmation.js` emite `appointment_confirmed` una s
 
 No se incluyen datos de contacto ni identificadores de Google Calendar en el dataLayer. La marca es un control de navegación y duplicados del cliente, no un comprobante criptográfico de reserva.
 
-## Cambio concreto pendiente en GTM
+## Configuración publicada: GTM versión 8 (10 de diciembre de 2026)
 
-Annie pidió hacer personalmente los cambios de Analytics y GTM; por eso inspeccionar no autoriza a modificarlos.
+Annie autorizó expresamente que Codex hiciera y publicara esta corrección. Su preferencia habitual de hacer personalmente los cambios de Analytics y GTM sigue vigente para otros cambios.
 
-1. Crear un activador de tipo **Evento personalizado**, nombre de evento exacto `appointment_confirmed`, sin expresiones regulares. Nombre sugerido: «Reserva confirmada - consentimiento aceptado».
-2. En la etiqueta Google Ads existente «cita agendada», sustituir el activador de vista de Gracias por el evento nuevo. No crear una segunda etiqueta de Ads ni dejar los dos activadores conectados.
-3. Conservar el ID de conversión, etiqueta de conversión y controles de consentimiento existentes. No activar publicidad personalizada ni detección de datos de usuarios.
-4. Revisar en Vista previa: visita directa a Gracias = no dispara; recarga = no dispara; reserva real confirmada con cookies aceptadas = una vez; cookies rechazadas = no carga GTM ni dispara Ads.
-5. Publicar con una descripción que indique que la conversión depende de la confirmación validada. El cambio del sitio por sí solo no corrige la etiqueta pública antigua.
+Se editó **el activador existente**, sin crear otra etiqueta ni otra conversión. Antes de editar, el espacio de trabajo tenía cero cambios pendientes. La versión 8 publicó únicamente este activador modificado:
+
+| Campo | Valor vigente |
+| --- | --- |
+| Nombre | Reserva confirmada - Gracias |
+| Tipo | Evento personalizado |
+| Nombre del evento | `appointment_confirmed` |
+| Expresión regular | Desactivada |
+| Condición adicional conservada | `Page Path` igual a `/agendar-cita/gracias/` |
+| Etiqueta que lo utiliza | La etiqueta Google Ads existente «cita agendada» |
+
+Se conservaron el ID y la etiqueta de conversión de Ads y los controles de consentimiento. No se habilitó publicidad personalizada ni detección de datos de usuarios. No se creó una etiqueta GA4 adicional para este evento.
+
+## Verificación real en Tag Assistant
+
+- Visita directa a Gracias, con cookies aceptadas: GA4 y Clarity cargaron; «cita agendada» apareció entre las etiquetas **no activadas**.
+- Se confirmó una nueva reserva sintética en el formulario publicado. Google confirmó y abrió Gracias. Tag Assistant recibió `appointment_confirmed` y mostró **«cita agendada — Activado 1 vez»**.
+- Se recargó Gracias y se navegó a Cancelar: el total de activaciones de la etiqueta de Ads **continuó en uno**.
+- La reserva sintética quedó cancelada desde el enlace del paciente. No quedaron citas de estas pruebas activas.
+- Las pruebas automáticas (39) cubren además errores de confirmación, ausencia de marca, caducidad, consentimiento rechazado, vista previa y almacenamiento bloqueado.
+
+Esta prueba comprueba el disparador y su deduplicación. No equivale a una conversión atribuida a una campaña: no se simuló un clic de anuncio ni se envió un identificador publicitario falso.
 
 Los eventos `appointment_click`, `phone_click` y `whatsapp_click` son interacciones de contacto; no tratarlos como prueba de cita confirmada. La atribución a un anuncio requiere tráfico y elegibilidad reales: comprobar el disparador no garantiza que los informes publicitarios atribuyan una conversión.
