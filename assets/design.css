@@ -2970,3 +2970,16 @@ html.story-modal-open { overflow: hidden; }
   .design-medunit .site-foot .foot-bottom .foot-legal a { min-height: 22px; line-height: 22px; font-size: 10.5px; }
   .design-medunit .site-foot .foot-bottom .foot-powered { display: block; margin: 2px 0 0; }
 }
+
+/* Blog ordenado por temas: índice de temas y secciones más juntas. */
+.design-medunit .blog-topics { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 32px; }
+.design-medunit .blog-topics a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border: 1px solid #d3dfe5; border-radius: 999px; background: #E8F0F4; color: #123451; font-size: 14px; font-weight: 600; text-decoration: none; }
+.design-medunit .blog-topics a:hover { background: #123451; color: #fff; }
+.design-medunit .blog-topic.spaced { padding-top: 28px; padding-bottom: 28px; }
+.design-medunit .blog-topic.spaced:first-of-type { padding-top: 56px; }
+.design-medunit .blog-topic .collection-title { scroll-margin-top: 110px; }
+@media (max-width: 780px) {
+  .design-medunit .blog-topics { flex-wrap: nowrap; overflow-x: auto; margin: 0 -20px 24px; padding: 0 20px 6px; scrollbar-width: none; }
+  .design-medunit .blog-topics a { flex: 0 0 auto; min-height: 34px; font-size: 13px; }
+  .design-medunit .blog-topic.spaced { padding-top: 18px; padding-bottom: 18px; }
+}
