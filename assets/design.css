@@ -2929,3 +2929,23 @@ html.story-modal-open { overflow: hidden; }
   .design-medunit .site-foot .foot-bottom .foot-legal a { min-height: 30px; line-height: 30px; font-size: 12px; }
   .design-medunit .site-foot .foot-bottom .foot-powered { margin: 0; }
 }
+
+/* El iPhone convierte las cédulas en enlace de teléfono: que se vean como texto normal. */
+.design-medunit .site-foot .foot-credits a { display: inline; min-height: 0; margin: 0; padding: 0; font: inherit; line-height: inherit; color: inherit; text-decoration: none; pointer-events: none; }
+/* Pie móvil compacto. */
+@media (max-width: 780px) {
+  .design-medunit .site-foot .foot-main { gap: 8px; padding: 22px 0 14px; }
+  .design-medunit .site-foot .foot-logo img { width: 34px; height: 30px; }
+  .design-medunit .site-foot .foot-logo span { font-size: 14px; }
+  .design-medunit .site-foot .foot-contact .foot-phone { font-size: 17px; }
+  .design-medunit .site-foot .foot-contact .foot-social { gap: 10px; margin: 0; }
+  .design-medunit .site-foot .foot-contact .foot-social a { width: 32px; height: 32px; min-width: 32px; min-height: 32px; flex: 0 0 32px; }
+  .design-medunit .site-foot .foot-contact .foot-social a svg { width: 15px; height: 15px; }
+  .design-medunit .site-foot .foot-col nav { gap: 0 14px; }
+  .design-medunit .site-foot .foot-col nav a { min-height: 28px; line-height: 28px; font-size: 13px; }
+  .design-medunit .site-foot .foot-contact > a:not(.foot-phone) { font-size: 12px; line-height: 1.4; }
+  .design-medunit .site-foot .foot-bottom { gap: 6px; padding: 12px 0 calc(76px + env(safe-area-inset-bottom, 0px)); }
+  .design-medunit .site-foot .foot-bottom p.foot-credits { font-size: 11px; line-height: 1.55; }
+  .design-medunit .site-foot nav.foot-legal { gap: 0 12px; max-width: 340px; }
+  .design-medunit .site-foot .foot-bottom .foot-legal a { min-height: 24px; line-height: 24px; font-size: 11px; }
+}
