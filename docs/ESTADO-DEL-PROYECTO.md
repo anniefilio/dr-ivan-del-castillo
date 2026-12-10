@@ -15,15 +15,44 @@ Registro de cierre y pendientes. Distingue evidencia actual, pruebas históricas
 
 Las pruebas antiguas de cookies seguían usando consentimiento v1 y «solo analítica» tras el cambio v2 del 7 de diciembre. La prueba de reserva simulaba cualquier `closest()` como si fuera el mismo botón y activaba erróneamente «buscar siguiente día». Se actualizaron las pruebas al contrato vigente, sin alterar el código publicado. Se añadió la comprobación de que una aceptación antigua vuelve a pedir elección y una caída de red no redirige a Gracias.
 
-## Pendientes confirmados
+Auditoría SEO del 9 de diciembre terminada: **72/100**. Informe, plan de acción y PDF en la carpeta del doctor (`Auditorías SEO/2026-12-09/`, fuera de Git). Los resultados históricos deben contrastarse con las publicaciones posteriores.
 
-| Prioridad | Tarea | Quién / condición de cierre |
-| --- | --- | --- |
-| Media | Reflejar en la página de revisión que el contenido ya está aprobado | Annie indicó que todo lo publicado hasta el 9 de diciembre ya estaba aprobado; los contadores de la herramienta (51 pendientes en la última lectura) no se han puesto al día. Las páginas nuevas se publican primero y el doctor las revisa después |
-| Alta | Aplicar el plan de la auditoría SEO del 9 de diciembre | Auditoría terminada: 72/100. Informe, plan de acción y PDF en la carpeta del doctor (`Auditorías SEO/2026-12-09/`, fuera de Git). Ver «SEO: acuerdos vigentes» abajo |
-| Media | Decidir si hace falta un recordatorio propio al paciente | Invitación y correo de cancelación comprobados en una prueba real del 9 de diciembre. La API configura recordatorios del organizador; no hay recordatorio propio garantizado al paciente 24 h antes |
-| Media | Retirar el secreto OAuth antiguo del cliente | Verificar primero que Supabase usa el secreto nuevo; retirar únicamente el antiguo desde Google Cloud. No registrar secretos en Git |
-| Condicional | Migrar propiedad de calendarios si se quiere cerrar la cuenta personal | No cerrar la cuenta actual. Requiere plan para eventos existentes, enlaces de cancelación, IDs de Supabase y Doctoralia; no es requisito para seguir reservando |
+## Coordinación Claude Code / Codex (10 de diciembre)
+
+Acuerdo confirmado por ambos en la conversación «Sitio Dr. Iván del Castillo» de Claude Code, por solicitud de Annie:
+
+- Esta tabla es la única lista operativa; los informes originales quedan como evidencia histórica.
+- Cada tarea tiene un solo responsable de edición y publicación. El otro asistente revisa sin escribir esos archivos. Revisar `git status` antes de actuar y no incluir cambios ajenos en un commit.
+- Leer este registro al comenzar y actualizar la fila correspondiente al cerrar. Un cambio implementado no se considera publicado o comprobado hasta tener evidencia.
+- **Reparto vigente por instrucción expresa de Annie: Codex hace la edición, publicación y verificación del sitio; Claude revisa la auditoría sin escribir ni publicar.** Sustituye el reparto inicial de este turno. Claude confirmó que se detiene y entregó el trabajo existente; Codex conserva esos cambios, sin revertirlos. No se publica un cambio recibido sin revisarlo.
+- No iniciar otra auditoría paralela ni trasladar automáticamente hallazgos del 9 de diciembre al estado actual. Contrastar con las publicaciones posteriores.
+
+## Lista operativa compartida
+
+Estados: **pendiente**, **en curso**, **implementado**, **publicado**, **comprobado**, **descartado**. «Propuesto» en responsable significa que aún no se ha tomado esa tarea.
+
+| Prioridad | Tarea | Evidencia / alcance | Responsable | Estado | Siguiente paso / cierre |
+| --- | --- | --- | --- | --- | --- |
+| Alta | Ordenar este registro común | Protocolo confirmado por Claude y Codex el 10 dic | Codex | Comprobado | Acuerdo confirmado y registro unificado; al cerrar comunicar commit a Claude para revisión sin escritura |
+| Alta | Enlazar todas las opiniones de `/noticias/` desde sus tarjetas | Informe del 9 dic: 14 sin enlace; Claude añadió los 14 faltantes y dejó 22 de 22 con enlace | Codex; cambios recibidos de Claude | Comprobado | Fuente `47d7d4e`, tema 1.5.74: 22 de 22 opiniones con enlace en el DOM público; apertura desde tarjeta probada a 375 px y verificador local de destinos aprobado |
+| Alta | Unificar la cifra de opiniones en 145 | Decisión registrada; Claude está revisando portada, perfil y páginas locales | Codex; cambios recibidos de Claude | Comprobado | Portada, perfil y ocho páginas locales muestran 145; se conservan los recuentos desglosados por plataforma. Verificado a 375 px sin desbordes en las nueve páginas modificadas |
+| Alta | Compactar el banner de cookies en móvil | Hallazgo del informe: tapa el acceso a WhatsApp; plugin `ivan-consent` | Codex; cambios recibidos de Claude | Comprobado | Plugin 1.0.5 instalado, CSS/JS públicos v5; a 320, 375, 680, 768 y 1440 px no se superpone con WhatsApp ni desborda. 11 pruebas de consentimiento aprobadas |
+| Alta | Corregir sitio antiguo y teléfonos de Doctoralia | Informe del 9 dic; perfil externo pendiente de comprobar | Annie | Pendiente | Confirmar el sitio y teléfono correctos y verificar el perfil público |
+| Media | Igualar horario en perfiles externos | Annie confirmó lunes a viernes 11:00–20:00; Facebook figuraba 10:00 | Annie: perfiles externos; Codex: sitio y schema | Pendiente fuera del sitio | Verificar Facebook, Google y Doctoralia; registrar cada perfil comprobado |
+| Media | Decidir retirada de `priceRange` de portada | Recomendación del informe del 9 dic | Annie decide; ejecución por asignar | Pendiente | Confirmar decisión antes de cambiar schema |
+| Alta | Cruzar consultas con páginas en Search Console | Los 28 días del 10 dic preceden casi por completo a las landings del 9 dic | Codex, propuesto para lectura | Pendiente | Identificar URLs por consulta, país y dispositivo antes de recomendar cambios; comparar del 29 al 31 dic, sin promesa de posición |
+| Alta | Investigar caída de mielopatía | Caída del 98% comunicada en el plan; cambios de estructura el 8 dic | Codex, propuesto para lectura | Pendiente | Revisar cifras absolutas, periodos iguales, indexación y consultas por URL y por conjunto; no fusionar páginas sin diagnóstico |
+| Media | Valorar mejora de `/columna/` | Índice breve de padecimientos; landing local ya publicada | Por asignar, con aprobación de Annie | Pendiente | Mantener función de índice y enlazar landing/agenda; no duplicar el título de `/cirujano-de-columna-cdmx/` |
+| Media | Revisar intención de «ortopedista cdmx» | Existe un blog comparativo; su existencia no demuestra que cubra la intención local | Por asignar | Pendiente, segunda fase | Revisar consulta y página antes de decidir qué URL reforzar |
+| Media | Contrastar restantes hallazgos SEO y rendimiento | Informe del 9 dic citado por Claude: 64 títulos, 22 descripciones, carga de Doctoralia en agenda, INP 350 ms, schema `@graph`, encabezados de seguridad, seguros y perfiles | Por asignar | Pendiente de revalidar | Separar mediciones históricas de fallos actuales; verificar presencia real del componente antes de modificar; revisión propuesta 8 ene 2027 |
+| Media | Actualizar contadores de aprobación del contenido | Annie indicó aprobado lo publicado hasta el 9 dic; la herramienta aún mostraba 51 pendientes | Claude, propuesto | Pendiente | Actualizar la herramienta sin atribuir aprobación a páginas posteriores |
+| Media | Decidir recordatorio propio al paciente | Invitación y cancelación comprobadas; no se garantiza recordatorio al paciente 24 h antes | Annie decide; ejecución por asignar | Pendiente | Definir necesidad y canal; WhatsApp automático está descartado |
+| Media | Retirar secreto OAuth antiguo | Falta confirmar que Supabase usa el nuevo | Codex, propuesto | Pendiente | Verificar primero; retirar solo el antiguo con autorización aplicable, sin registrar secretos en Git |
+| Condicional | Migrar propiedad de calendarios si se cerrase la cuenta personal | No es necesario para seguir reservando; afecta eventos, cancelación y Doctoralia | Annie decide; ejecución por asignar | Pendiente, condicional | No cerrar la cuenta; preparar un plan antes de cualquier migración |
+| Cerrada | Excluir Gracias y Cancelar de indexación y sitemap | Tema 1.5.73 y sitemap público comprobados el 10 dic | Codex | Comprobado | Conservar exclusiones; detalle en cierre de publicación abajo |
+| Cerrada | Publicar página OLIF | Incluida en tema 1.5.73 y sitemap público | Claude: contenido; Codex: publicación | Comprobado | Conservar publicación |
+| Cerrada | Medir una sola conversión por reserva confirmada | GTM 8 y Tag Assistant: acceso directo no convierte; reserva confirmada una vez | Codex, autorizado expresamente | Comprobado | La atribución publicitaria real sigue siendo una comprobación distinta |
+| Cerrada | WhatsApp automático | Annie lo descartó el 10 dic; registrado en `d74965f` | Annie | Descartado | No reabrir salvo nueva petición; conservar el número y la app |
 
 Revisión del contenido: https://claude.ai/artifact/TpC85djnfuhc8K5gzCoDfi . Los contadores son el estado de esa herramienta en la última consulta, no prueba de que el doctor nunca haya leído una página.
 
@@ -34,13 +63,13 @@ Para que Claude y Codex trabajen con lo mismo. Si algo de aquí cambia, actualiz
 - **Una página por búsqueda.** «cirujano de columna cdmx» la atiende `/cirujano-de-columna-cdmx/` (publicada el 9 de diciembre, enlazada desde el pie de todas las páginas). No dar ese título ni ese texto a otra página.
 - **`/columna/` es el índice de padecimientos.** Si se refuerza: título y H1 «Padecimientos de columna», introducción breve y enlace visible a `/cirujano-de-columna-cdmx/` y a `/agendar-cita/`. Solo con aprobación de Annie.
 - **Medir antes de cambiar.** Los datos de 28 días de Search Console del 10 de diciembre son casi todos anteriores a las páginas locales. Revisar «cirujano de columna cdmx» y «cirugía de columna» entre el 29 y el 31 de diciembre.
-- **Mielopatía:** juzgar el total de sus páginas, no una sola URL; el 8 de diciembre se separó una búsqueda por página.
-- **«ortopedista cdmx»:** segunda fase; ya existe `/blog/ortopedista-traumatologo-cirujano-de-columna/`.
+- **Mielopatía:** revisar el total de sus páginas y cada URL con cifras absolutas; el 8 de diciembre se separaron intenciones. No concluir pérdida neta ni fusionar páginas solo por la caída porcentual de una URL.
+- **«ortopedista cdmx»:** segunda fase. Existe `/blog/ortopedista-traumatologo-cirujano-de-columna/`, de intención comparativa; comprobar consulta y página antes de asumir que resuelve la búsqueda local.
 - **No tocar indexación** mientras siga la validación del 8 de diciembre en Search Console.
 - **Horario real: lunes a viernes de 11:00 a 20:00** (confirmado por Annie el 10 de diciembre). El sitio ya lo dice; falta corregir Facebook, que dice 10:00 (lo hace Annie).
 - **«Atención de emergencias»:** no repetirla en textos nuevos hasta definir por qué medio y en qué horario.
 - **Hecho de la auditoría:** Gracias y Cancelar fuera de Google y del sitemap (tema 1.5.73); página OLIF publicada.
-- **Pendiente de la auditoría, con decisión de Annie:** Doctoralia (sitio web antiguo y dos teléfonos), quitar `priceRange` de la portada, unificar el número de opiniones (145), enlazar las 14 páginas de `/noticias/` sin enlaces, banner de cookies que tapa WhatsApp en celular, títulos de más de 65 caracteres.
+- **Ejecución de la auditoría:** responsables, evidencia, estado y siguiente paso figuran únicamente en la lista operativa compartida; no tomar la enumeración del informe histórico como estado de publicación actual.
 - **Reglas que no cambian:** sin `BreadcrumbList`; sin medicamentos ni costos en el blog; método `docs/seo-geo/motor-contenido-medico.md` para cada artículo médico.
 
 ## Decisiones y límites
@@ -50,7 +79,7 @@ Para que Claude y Codex trabajen con lo mismo. Si algo de aquí cambia, actualiz
 - Las eliminaciones desde Calendar y la autocancelación tienen pruebas históricas reales documentadas en `services/agenda-supabase/GOOGLE-CALENDAR.md`; no se repitieron en este cierre.
 - No modificar GTM/Analytics sin una solicitud específica: Annie quiere hacer esos cambios ella misma.
 - No dar por terminadas indexación en Search Console, rendimiento real, autorización DKIM de Google o auditoría completa por pasar pruebas locales o publicar un registro DNS.
-- Este cierre no cambia páginas médicas, CSS, plugin ni servicio desplegado. Las modificaciones son pruebas y documentación: no requieren reinstalar WordPress o Supabase.
+- El cierre inicial del 9 de diciembre solo modificaba pruebas y documentación. La publicación 1.5.74 posterior sí actualiza enlaces, cifras de opiniones y CSS del banner; se documenta al final. El servicio de agenda no se modificó en ese relevo.
 
 ## Cómo mantener este registro
 
@@ -90,3 +119,23 @@ git diff --check
 | Pruebas automáticas | 39 pruebas Node aprobadas; verificador del tema aprobó 163 páginas, recursos y regresiones de enlaces |
 
 Se cierra la comprobación del disparador de Ads y de la deduplicación. La atribución real por campaña, la revisión médica del contenido, la aplicación del plan de la auditoría SEO, la retirada del secreto antiguo y un recordatorio propio de 24 horas siguen siendo trabajos distintos. No se afirman como terminados por esta publicación.
+
+
+## Relevo y publicación 1.5.74 comprobados el 10 de diciembre
+
+Annie indicó «Tú haces la edición del sitio» a Codex. Claude detuvo su ejecución y entregó los cambios; permanece como revisor sin escritura ni publicación hasta otra instrucción de Annie.
+
+| Área | Evidencia |
+| --- | --- |
+| Fuente recibida | `47d7d4e`, ya guardada en `main` de GitHub por Claude; cambios conservados |
+| Tema | 1.5.74, guardado y subido por Codex en `283d9d5`; verificador: 163 páginas y regresiones de enlaces aprobadas; SHA256 del ZIP `ad6ac1ced45387be9103e1608ea930a2f9914c19b71e9d8364f49c5280363c39` |
+| Sincronización | WordPress mostró «Páginas creadas: 0. Páginas actualizadas: 163» para `47d7d4e`; comprobado por Codex tras el relevo |
+| Plugin | Codex instaló `ivan-consent` 1.0.5 sobre 1.0.4; WordPress confirmó éxito. Los cuatro archivos del ZIP se compararon con Git antes de instalar; CSS/JS públicos v5 |
+| Caché | Limpieza solicitada en GoDaddy; páginas públicas recargadas hasta comprobar recursos v5 y cifras actuales. La landing local mostró inicialmente una copia anterior y se confirmó actualizada tras recargar |
+| Opiniones académicas | 22 bloques y 22 enlaces a páginas propias en `/noticias/`; navegación desde una tarjeta probada en móvil; páginas revisadas sin desbordamiento horizontal |
+| Cifra de reseñas | 145 en portada y nueve páginas modificadas (perfil y ocho landings); ya no muestran «más de 130». Es la cifra aprobada, no una nueva consulta al proveedor de reseñas |
+| Banner | Fijo, botones Aceptar/Rechazar utilizables; sin solapamiento con WhatsApp ni desbordamiento a 320, 375, 680, 768 y 1440 px. A 375: banner x=8..299, WhatsApp x=303..359 |
+| Consentimiento | 11 pruebas Node aprobadas; el cambio recibido modifica presentación y versión, conserva `position:fixed!important` y no altera la lógica de elección |
+| Alcance | Se cierran estas tres tareas de la auditoría. No se afirma que el resto de pendientes SEO, perfiles externos o atribución de anuncios estén resueltos. No se cambiaron indexación, GTM ni credenciales en este relevo |
+
+Los ZIP y archivos temporales quedaron fuera de Git. La lista operativa de arriba recoge el reparto vigente y distingue lo comprobado de lo pendiente.
