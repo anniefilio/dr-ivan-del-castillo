@@ -3007,3 +3007,20 @@ html.story-modal-open { overflow: hidden; }
   .design-medunit .attention-procedures .journal-cards { gap: 8px; }
   .design-medunit .attention-procedures .topic-subtitle { margin: 16px 0 8px; font-size: 17px; }
 }
+
+/* Procedimientos con más presencia: tarjeta grande en Atención y título del menú con enlace. */
+.design-medunit .proc-feature { display: grid; grid-template-columns: 260px minmax(0, 1fr); align-items: center; gap: 24px; margin-top: 8px; padding: 18px; border: 1px solid #d3dfe5; border-radius: 18px; background: #fff; color: #123451; text-decoration: none; box-shadow: 0 10px 28px #1234510d; }
+.design-medunit .proc-feature:hover { border-color: #245779; }
+.design-medunit .proc-feature-thumb img { display: block; width: 100%; height: 160px; object-fit: cover; border-radius: 12px; }
+.design-medunit .proc-feature-copy { display: grid; gap: 8px; }
+.design-medunit .proc-feature-copy strong { font: 500 26px/1.2 Georgia, serif; }
+.design-medunit .proc-feature-copy span { color: var(--muted); font-size: 16px; line-height: 1.5; }
+.design-medunit .proc-feature-copy b { justify-self: start; display: inline-flex; align-items: center; min-height: 42px; padding: 0 18px; border-radius: 999px; background: #123451; color: #fff; font-size: 15px; }
+.design-medunit .column-group-title a { color: inherit; text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 780px) {
+  .design-medunit .proc-feature { grid-template-columns: 1fr; gap: 10px; padding: 12px; }
+  .design-medunit .proc-feature-thumb img { height: 96px; }
+  .design-medunit .proc-feature-copy strong { font-size: 20px; }
+  .design-medunit .proc-feature-copy span { font-size: 14px; }
+  .design-medunit .proc-photo { display: none; }
+}
