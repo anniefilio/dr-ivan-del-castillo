@@ -2894,3 +2894,38 @@ html.story-modal-open { overflow: hidden; }
   .design-medunit ul.local-chips { gap: 8px; }
   .design-medunit ul.local-chips a { min-height: 44px; padding: 0 14px; font-size: 14px; white-space: normal; text-align: center; }
 }
+
+/* Pie: créditos en líneas continuas; las cédulas nunca se parten. */
+.design-medunit .site-foot .foot-credits span + span::before { content: " · "; }
+.design-medunit .site-foot .foot-cedulas { white-space: nowrap; }
+.design-medunit .site-foot .foot-bottom p.foot-credits { display: block; flex: 1 1 100%; min-height: 0; line-height: 1.6; }
+.design-medunit .site-foot .foot-credits span { display: inline; }
+@media (max-width: 780px) {
+  .design-medunit .site-foot .foot-bottom { padding-top: 10px; }
+  .design-medunit .site-foot .foot-bottom p.foot-credits {
+    display: block; flex-basis: 100%; min-height: 0;
+    margin: 0 0 6px; font-size: 12px; line-height: 1.5;
+  }
+}
+
+/* Pie móvil rediseñado: centrado, ordenado y con aire (10 dic 2026). */
+@media (max-width: 780px) {
+  .design-medunit .site-foot .foot-main { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 32px 0 22px; text-align: center; }
+  .design-medunit .site-foot :is(.foot-brand, .foot-contact, .foot-contact-head) { display: contents; }
+  .design-medunit .site-foot .foot-logo { order: 1; margin: 0; gap: 10px; }
+  .design-medunit .site-foot .foot-logo img { width: 40px; height: 36px; padding: 3px; }
+  .design-medunit .site-foot .foot-logo span { font-size: 15px; line-height: 1.2; }
+  .design-medunit .site-foot .foot-contact .foot-phone { order: 2; min-height: 0; padding: 0; font-size: 20px; letter-spacing: .02em; }
+  .design-medunit .site-foot .foot-contact .foot-social { order: 3; position: static; display: flex; justify-content: center; gap: 12px; margin: 2px 0; }
+  .design-medunit .site-foot .foot-contact .foot-social a { width: 38px; height: 38px; min-width: 38px; min-height: 38px; flex: 0 0 38px; }
+  .design-medunit .site-foot .foot-contact .foot-social a svg { width: 17px; height: 17px; }
+  .design-medunit .site-foot .foot-col { order: 4; width: 100%; border: 0; }
+  .design-medunit .site-foot .foot-col nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 18px; padding: 0; }
+  .design-medunit .site-foot .foot-col nav a { min-height: 32px; line-height: 32px; font-size: 14px; color: #fff; }
+  .design-medunit .site-foot .foot-contact > a:not(.foot-phone) { order: 5; max-width: 300px; min-height: 0; margin: 0; padding: 0; font-size: 13px; line-height: 1.5; }
+  .design-medunit .site-foot .foot-bottom { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 18px 0 calc(92px + env(safe-area-inset-bottom, 0px)); text-align: center; }
+  .design-medunit .site-foot .foot-bottom p.foot-credits { display: block; margin: 0; min-height: 0; font-size: 12px; line-height: 1.65; }
+  .design-medunit .site-foot nav.foot-legal { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 16px; max-width: 320px; }
+  .design-medunit .site-foot .foot-bottom .foot-legal a { min-height: 30px; line-height: 30px; font-size: 12px; }
+  .design-medunit .site-foot .foot-bottom .foot-powered { margin: 0; }
+}
