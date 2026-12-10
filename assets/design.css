@@ -2949,3 +2949,24 @@ html.story-modal-open { overflow: hidden; }
   .design-medunit .site-foot nav.foot-legal { gap: 0 12px; max-width: 340px; }
   .design-medunit .site-foot .foot-bottom .foot-legal a { min-height: 24px; line-height: 24px; font-size: 11px; }
 }
+
+/* Pie móvil mínimo: dos columnas arriba, todo alineado a la izquierda y libre del botón de WhatsApp. */
+@media (max-width: 780px) {
+  .design-medunit .site-foot .foot-main { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px 10px; padding: 14px 0 8px; text-align: left; }
+  .design-medunit .site-foot .foot-logo { grid-column: 1; grid-row: 1; order: 0; gap: 8px; }
+  .design-medunit .site-foot .foot-logo img { width: 28px; height: 25px; padding: 2px; }
+  .design-medunit .site-foot .foot-logo span { font-size: 12.5px; }
+  .design-medunit .site-foot .foot-contact .foot-phone { grid-column: 2; grid-row: 1; order: 0; font-size: 15px; }
+  .design-medunit .site-foot .foot-contact .foot-social { grid-column: 1 / -1; grid-row: 2; order: 0; justify-content: flex-start; gap: 8px; }
+  .design-medunit .site-foot .foot-contact .foot-social a { width: 28px; height: 28px; min-width: 28px; min-height: 28px; flex: 0 0 28px; }
+  .design-medunit .site-foot .foot-contact .foot-social a svg { width: 13px; height: 13px; }
+  .design-medunit .site-foot .foot-col { grid-column: 1 / -1; grid-row: 3; order: 0; }
+  .design-medunit .site-foot .foot-col nav { justify-content: flex-start; gap: 0 12px; }
+  .design-medunit .site-foot .foot-col nav a { min-height: 24px; line-height: 24px; font-size: 12.5px; }
+  .design-medunit .site-foot .foot-contact > a:not(.foot-phone) { grid-column: 1 / -1; grid-row: 4; order: 0; max-width: none; font-size: 11.5px; line-height: 1.35; }
+  .design-medunit .site-foot .foot-bottom { display: block; padding: 8px 64px calc(10px + env(safe-area-inset-bottom, 0px)) 0; text-align: left; }
+  .design-medunit .site-foot .foot-bottom p.foot-credits { margin: 0 0 4px; font-size: 10.5px; line-height: 1.45; }
+  .design-medunit .site-foot nav.foot-legal { justify-content: flex-start; gap: 0 10px; max-width: none; }
+  .design-medunit .site-foot .foot-bottom .foot-legal a { min-height: 22px; line-height: 22px; font-size: 10.5px; }
+  .design-medunit .site-foot .foot-bottom .foot-powered { display: block; margin: 2px 0 0; }
+}
