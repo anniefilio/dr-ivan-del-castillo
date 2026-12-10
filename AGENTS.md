@@ -14,6 +14,7 @@ Estas reglas valen para cualquier asistente (Codex, Claude u otro) que trabaje e
 ## Reglas de trabajo
 
 1. **Uno a la vez.** Antes de empezar, corre `git status`. Si hay cambios que no son tuyos, otro asistente está trabajando: avísale a Annie y no los toques.
+   Lee también `docs/ESTADO-DEL-PROYECTO.md`: ahí están los pendientes y los acuerdos entre asistentes (Claude y Codex). Si terminas o decides algo, actualízalo en el mismo commit.
 2. **Guarda en GitHub antes de publicar.** Termina cada cambio con commit y push a `main`. Nunca publiques en WordPress algo que no esté en GitHub.
 3. **Publica solo lo que está en GitHub.** El tema se arma desde `git archive HEAD`, no desde la carpeta de trabajo.
 4. **Revisa lo que guardas.** Agrega los archivos por nombre (`git add archivo`), no con `git add -A`. Si `git status` muestra archivos borrados que tú no borraste, no los incluyas: avísale a Annie.
