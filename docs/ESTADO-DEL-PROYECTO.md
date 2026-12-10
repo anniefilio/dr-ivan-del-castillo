@@ -33,6 +33,7 @@ Estados: **pendiente**, **en curso**, **implementado**, **publicado**, **comprob
 
 | Prioridad | Tarea | Evidencia / alcance | Responsable | Estado | Siguiente paso / cierre |
 | --- | --- | --- | --- | --- | --- |
+| Alta | Publicar artículo de lordosis y cifosis | Encargo de Annie del 10 dic; Search Console confirma la guía existente como destino de la consulta en México | Codex edita y publica; Claude revisa sin escribir | Implementado, pendiente de publicación | Conserva `/blog/curvas-normales-de-la-columna/`; artículo, tabla, FAQ, enlaces y WebP listos; revisión médica de la actualización pendiente |
 | Alta | Ordenar este registro común | Protocolo confirmado por Claude y Codex el 10 dic | Codex | Comprobado | Acuerdo confirmado y registro unificado; al cerrar comunicar commit a Claude para revisión sin escritura |
 | Alta | Enlazar todas las opiniones de `/noticias/` desde sus tarjetas | Informe del 9 dic: 14 sin enlace; Claude añadió los 14 faltantes y dejó 22 de 22 con enlace | Codex; cambios recibidos de Claude | Comprobado | Fuente `47d7d4e`, tema 1.5.74: 22 de 22 opiniones con enlace en el DOM público; apertura desde tarjeta probada a 375 px y verificador local de destinos aprobado |
 | Alta | Unificar la cifra de opiniones en 145 | Decisión registrada; Claude está revisando portada, perfil y páginas locales | Codex; cambios recibidos de Claude | Comprobado | Portada, perfil y ocho páginas locales muestran 145; se conservan los recuentos desglosados por plataforma. Verificado a 375 px sin desbordes en las nueve páginas modificadas |

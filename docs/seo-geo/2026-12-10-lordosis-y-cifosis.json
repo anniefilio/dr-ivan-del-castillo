@@ -1,0 +1,290 @@
+{
+  "investigacion_seo": {
+    "keyword": "lordosis y cifosis",
+    "secundarias": [
+      "diferencia entre lordosis y cifosis",
+      "hiperlordosis",
+      "hipercifosis"
+    ],
+    "intencion": "comparativa informacional",
+    "decision": "Actualiza la guía existente y conserva su URL; no crea una segunda página de la misma intención.",
+    "h1_segun_encargo": "Lordosis y cifosis: qué son y en qué se diferencian",
+    "gsc_verificado": {
+      "fecha_consulta": "2026-12-10",
+      "propiedad": "sc-domain:drcolumnavertebral.com",
+      "tipo": "Web (texto)",
+      "periodo_selector": "28 días",
+      "rango_efectivo_visible": "16 noviembre–8 diciembre 2026",
+      "pais": "México",
+      "dispositivo": "todos",
+      "consulta": "exacta: lordosis y cifosis",
+      "clics": 0,
+      "impresiones": 12,
+      "ctr": "0%",
+      "posicion_media": 9.5,
+      "pagina": "https://drcolumnavertebral.com/blog/curvas-normales-de-la-columna/"
+    },
+    "gsc_de_claude": "95 impresiones y posición 8.5 comunicadas por Claude; no equiparar sin comprobar filtros.",
+    "otros_periodos": "No se levantó auditoría histórica de 90 días, 6 o 12 meses en este encargo de publicación.",
+    "serp": "Resultados revisados: predomina explicación de curvaturas y diferencias. La propia guía ya aparecía; no se copió contenido de otros sitios."
+  },
+  "metadatos": {
+    "title": "Lordosis y cifosis: diferencias | Dr. Iván del Castillo",
+    "title_caracteres": 55,
+    "h1": "Lordosis y cifosis: qué son y en qué se diferencian",
+    "description": "Lordosis y cifosis son curvas normales de la columna. Conoce sus diferencias, cuándo una curva está aumentada, señales de alarma y cuándo pedir valoración.",
+    "description_caracteres": 155,
+    "canonical_publico": "https://drcolumnavertebral.com/blog/curvas-normales-de-la-columna/",
+    "categoria": "Anatomía",
+    "autor": "Redacción editorial del sitio",
+    "revisor_designado": "Dr. Iván del Castillo Vergara",
+    "revision_actualizacion": "pendiente",
+    "datePublished": "2026-11-28",
+    "dateModified": "2026-12-10",
+    "preview_robots": "noindex, nofollow; no trasladar a producción"
+  },
+  "articulo_completo": {
+    "archivo": "blog/curvas-normales-de-la-columna/index.html",
+    "alcance": "El HTML contiene el artículo completo, una tabla comparativa, señales de alarma, cuatro preguntas frecuentes, fuentes y CTA."
+  },
+  "matrices_enlaces": {
+    "salientes": [
+      {
+        "origen": "blog/curvas-normales-de-la-columna",
+        "anchor": "huesos de la columna vertebral",
+        "destino": "/blog/huesos-de-la-columna-vertebral/",
+        "tipo": "interno",
+        "objetivo": "anatomía"
+      },
+      {
+        "origen": "blog/curvas-normales-de-la-columna",
+        "anchor": "fracturas vertebrales por osteoporosis",
+        "destino": "/blog/fractura-vertebral-caida-osteoporosis/",
+        "tipo": "interno",
+        "objetivo": "causas"
+      },
+      {
+        "origen": "blog/curvas-normales-de-la-columna",
+        "anchor": "escoliosis",
+        "destino": "/blog/escoliosis/",
+        "tipo": "interno",
+        "objetivo": "diferenciar plano y rotación"
+      },
+      {
+        "origen": "blog/curvas-normales-de-la-columna",
+        "anchor": "tipos de escoliosis",
+        "destino": "/blog/tipos-de-escoliosis/",
+        "tipo": "interno",
+        "objetivo": "ampliar"
+      },
+      {
+        "origen": "blog/curvas-normales-de-la-columna",
+        "anchor": "Solicitar primera consulta",
+        "destino": "/primera-consulta/",
+        "tipo": "interno",
+        "objetivo": "valoración"
+      }
+    ],
+    "entrantes": [
+      {
+        "origen": "/blog/huesos-de-la-columna-vertebral/",
+        "anchor": "Lordosis y cifosis: diferencias",
+        "destino": "/blog/curvas-normales-de-la-columna/",
+        "estado": "implementado"
+      },
+      {
+        "origen": "/blog/escoliosis/",
+        "anchor": "Lordosis y cifosis: diferencias",
+        "destino": "/blog/curvas-normales-de-la-columna/",
+        "estado": "implementado"
+      },
+      {
+        "origen": "/blog/tipos-de-escoliosis/",
+        "anchor": "Lordosis y cifosis: diferencias",
+        "destino": "/blog/curvas-normales-de-la-columna/",
+        "estado": "implementado"
+      },
+      {
+        "origen": "/blog/",
+        "anchor": "Lordosis y cifosis: qué son y en qué se diferencian",
+        "destino": "/blog/curvas-normales-de-la-columna/",
+        "estado": "tarjeta actualizada y destacada"
+      }
+    ],
+    "externos": [
+      {
+        "url": "https://medlineplus.gov/spanish/ency/article/003278.htm",
+        "tipo": "fuente médica consultada"
+      },
+      {
+        "url": "https://medlineplus.gov/spanish/ency/article/001240.htm",
+        "tipo": "fuente médica consultada"
+      },
+      {
+        "url": "https://www.orthoinfo.org/bodypart/back/kyphosis-roundback-of-the-spine/",
+        "tipo": "fuente médica consultada"
+      },
+      {
+        "url": "https://www.nhs.uk/conditions/back-pain/",
+        "tipo": "fuente médica consultada"
+      },
+      {
+        "url": "https://www.nhs.uk/conditions/kyphosis/",
+        "tipo": "fuente médica consultada"
+      }
+    ]
+  },
+  "json_ld": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#website",
+        "name": "Dr. Iván del Castillo",
+        "url": "https://anniefilio.github.io/dr-ivan-del-castillo/",
+        "inLanguage": "es-MX"
+      },
+      {
+        "@type": [
+          "BlogPosting",
+          "MedicalWebPage"
+        ],
+        "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/blog/curvas-normales-de-la-columna/#page",
+        "url": "https://anniefilio.github.io/dr-ivan-del-castillo/blog/curvas-normales-de-la-columna/",
+        "mainEntityOfPage": "https://anniefilio.github.io/dr-ivan-del-castillo/blog/curvas-normales-de-la-columna/",
+        "name": "Lordosis y cifosis: diferencias | Dr. Iván del Castillo",
+        "headline": "Lordosis y cifosis: qué son y en qué se diferencian",
+        "description": "Lordosis y cifosis son curvas normales de la columna. Conoce sus diferencias, cuándo una curva está aumentada, señales de alarma y cuándo pedir valoración.",
+        "inLanguage": "es-MX",
+        "isPartOf": {
+          "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#website"
+        },
+        "articleSection": "Anatomía y alineación de columna",
+        "datePublished": "2026-11-28",
+        "dateModified": "2026-12-10",
+        "author": {
+          "@type": "Organization",
+          "name": "Redacción editorial del sitio"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://anniefilio.github.io/dr-ivan-del-castillo/assets/blog-lordosis-y-cifosis.webp",
+          "width": 640,
+          "height": 400
+        },
+        "about": {
+          "@type": "AnatomicalStructure",
+          "name": "Columna vertebral"
+        },
+        "reviewedBy": {
+          "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#doctor"
+        },
+        "medicalAudience": {
+          "@type": "MedicalAudience",
+          "audienceType": "Pacientes"
+        },
+        "keywords": [
+          "lordosis y cifosis",
+          "diferencia entre lordosis y cifosis",
+          "hiperlordosis",
+          "hipercifosis"
+        ],
+        "citation": [
+          "https://medlineplus.gov/spanish/ency/article/003278.htm",
+          "https://medlineplus.gov/spanish/ency/article/001240.htm",
+          "https://www.orthoinfo.org/bodypart/back/kyphosis-roundback-of-the-spine/",
+          "https://www.nhs.uk/conditions/back-pain/",
+          "https://www.nhs.uk/conditions/kyphosis/"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#doctor",
+        "name": "Iván del Castillo Vergara",
+        "honorificPrefix": "Dr.",
+        "jobTitle": "Ortopedista y traumatólogo con alta especialidad en columna vertebral",
+        "url": "https://anniefilio.github.io/dr-ivan-del-castillo/doctor/"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/blog/curvas-normales-de-la-columna/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Se puede tener lordosis y cifosis al mismo tiempo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Una columna normal combina lordosis en cuello y zona lumbar con cifosis torácica. El problema se valora cuando una curva cambia o se acompaña de síntomas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuál de las dos es más grave?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ninguna es más grave por su nombre. La causa, la evolución, el dolor y la función orientan la valoración de una curva aumentada."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Los ejercicios corrigen todas las curvas?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. La rehabilitación puede ayudar con postura, fuerza y molestias, pero no modifica todas las alteraciones estructurales. El programa debe individualizarse con un médico rehabilitador."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Una curva aumentada siempre necesita cirugía?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Según la causa y la evolución, pueden bastar seguimiento o rehabilitación. La cirugía se considera en situaciones seleccionadas, después de valorar síntomas, progresión y estudios."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "recurso_visual": {
+    "archivo": "assets/blog-lordosis-y-cifosis.webp",
+    "origen": "Conversión a WebP de assets/columna-guia.svg, ilustración ya usada en el sitio; sin alterar el contenido.",
+    "alt": "Ilustración esquemática de la columna vertebral",
+    "width": 640,
+    "height": 400,
+    "bytes": 3726
+  },
+  "validacion": {
+    "revision_medica": "Pendiente para esta actualización, indicado en la página; no se añade una fecha lastReviewed ficticia.",
+    "geo_score_editorial": 85,
+    "maximo": 100,
+    "advertencia": "Puntuación interna orientativa, no métrica de Google ni garantía de posicionamiento.",
+    "desglose": {
+      "intencion": 10,
+      "precision_medica": 12,
+      "eeat": 7,
+      "seo_onpage": 10,
+      "geo_citabilidad": 13,
+      "tabla": 10,
+      "enlaces": 10,
+      "schema": 8,
+      "tecnico": 5
+    },
+    "pendiente": "Validación pública y solicitud de indexación tras publicar; auditoría completa de Core Web Vitals fuera de alcance."
+  },
+  "publicacion": {
+    "estado": "preparado, sin publicar",
+    "url": "https://drcolumnavertebral.com/blog/curvas-normales-de-la-columna/",
+    "cluster": "Anatomía y deformidades de columna",
+    "pagina_pilar": "/columna/",
+    "total_paginas_esperado": 163,
+    "sitemap": "Conserva la URL existente; no añade rutas duplicadas ni cambia exclusiones de Gracias/Cancelar.",
+    "search_console": "Inspeccionar esta URL actualizada y solicitar indexación; no alterar la validación del 8 dic.",
+    "seguimiento_sugerido_dias": [
+      7,
+      28,
+      60,
+      90
+    ],
+    "seguimiento_programado": false
+  }
+}
