@@ -45,7 +45,7 @@ Para que Claude y Codex trabajen con lo mismo. Si algo de aquí cambia, actualiz
 
 ## Decisiones y límites
 
-- WhatsApp automático está en pausa por decisión de Annie (no puede quitar el número de la app); no se contrata proveedor ni se cambia su número.
+- WhatsApp automático fue descartado por Annie (confirmado el 10 de diciembre); no se contrata proveedor ni se cambia su número.
 - Google Calendar conserva los calendarios personales, pero la autorización de web y Doctoralia usa info@ desde el 3 de diciembre. Las pruebas reales de ese día confirmaron bloqueo y liberación en ambos.
 - Las eliminaciones desde Calendar y la autocancelación tienen pruebas históricas reales documentadas en `services/agenda-supabase/GOOGLE-CALENDAR.md`; no se repitieron en este cierre.
 - No modificar GTM/Analytics sin una solicitud específica: Annie quiere hacer esos cambios ella misma.
