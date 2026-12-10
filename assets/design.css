@@ -2995,3 +2995,15 @@ html.story-modal-open { overflow: hidden; }
   .design-medunit .topic-subtitle { margin: 24px 0 12px; font-size: 19px; }
   .design-medunit .attention-thumb img { height: 110px; }
 }
+
+/* Atención en celular: máximo 3 pantallas (regla de Annie de los 3 scrolls). */
+@media (max-width: 780px) {
+  .design-medunit .care-choices { display: flex; gap: 8px; }
+  .design-medunit .care-choices .care-choice { flex: 1 1 0; padding: 10px 12px; }
+  .design-medunit .care-choices .care-choice span { display: none; }
+  .design-medunit .attention-card ul { display: none; }
+  .design-medunit .attention-thumb img { height: 84px; }
+  .design-medunit .attention-cta { display: none; }
+  .design-medunit .attention-procedures .journal-cards { gap: 8px; }
+  .design-medunit .attention-procedures .topic-subtitle { margin: 16px 0 8px; font-size: 17px; }
+}

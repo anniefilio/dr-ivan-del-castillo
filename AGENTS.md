@@ -20,6 +20,7 @@ Estas reglas valen para cualquier asistente (Codex, Claude u otro) que trabaje e
 4. **Revisa lo que guardas.** Agrega los archivos por nombre (`git add archivo`), no con `git add -A`. Si `git status` muestra archivos borrados que tú no borraste, no los incluyas: avísale a Annie.
 5. **No subas a GitHub** ZIPs, videos de pacientes, datos personales ni archivos temporales.
 6. **Verifica antes de decir que quedó**: revisa en el sitio publicado, en computadora y en celular (375 px de ancho), sin desbordes.
+7. **Regla de los 3 scrolls**: en celular (375 × 812 px) cada página debe caber en unas 3 pantallas de alto. Mide `scrollHeight / 812` antes de publicar; si se pasa, compacta (textos y recuadros más pequeños, ocultar detalles repetidos en celular).
 
 ## Cómo publicar en WordPress
 
