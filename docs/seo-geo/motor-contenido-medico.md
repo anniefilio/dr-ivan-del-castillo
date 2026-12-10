@@ -120,7 +120,7 @@ No cambies URLs publicadas sin seguir `docs/PROTOCOLO-404-301.md`.
 8. **Preguntas frecuentes reales**, de 4 a 8 cuando el tema lo justifique. Cada respuesta empieza respondiendo y se entiende sola.
 9. **Conclusión médica.**
 10. **CTA:** el bloque «¿Quieres revisar tu caso con el Dr. Iván?» con «Solicitar primera consulta», sin presión ni promesas.
-11. **Autoría y revisión:** «Revisado por el Dr. Iván del Castillo Vergara».
+11. **Autoría y revisión:** «Revisado por el Dr. Iván del Castillo Vergara». Nunca se publica «revisión pendiente» ni nada parecido en la página (regla de Annie, 10 de diciembre de 2026).
 12. **Referencias** con enlaces directos.
 
 ## GEO

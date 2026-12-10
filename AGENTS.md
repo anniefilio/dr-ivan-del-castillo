@@ -49,6 +49,7 @@ El navegador integrado no sube archivos; con la extensión de Chrome sí se pued
 - Los enlaces internos se abren en la misma pestaña. No uses `/#`, ni flechas en botones o enlaces.
 - Todas las páginas llevan favicon y el bloque de llamada a la acción «¿Quieres revisar tu caso con el Dr. Iván?» con el botón «Solicitar primera consulta».
 - Todo contenido médico lleva «Revisado por el Dr. Iván del Castillo Vergara» y el aviso médico como desplegable (cerrado por defecto). Fuera del aviso médico, el blog va sin desplegables.
+- **Nunca se publica «revisión pendiente»** (ni «pendiente de revisión» ni nada parecido) en una página: todo sale como «Revisado por el Dr. Iván del Castillo Vergara». El estado de la revisión solo se anota en la página de revisión privada y en `docs/ESTADO-DEL-PROYECTO.md`.
 
 ## Blog (temas diarios)
 
