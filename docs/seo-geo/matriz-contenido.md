@@ -64,7 +64,7 @@ Inventario de URLs publicadas, generado por `scripts/seo_geo_report.py`. Title r
 | /columna/fracturas-y-traumatismos/ | Patología | Fracturas y traumatismos de columna | Fracturas y traumatismos de columna \| Dr. Iván del Castillo | 59 | 196 | OK | Sí | 316 | 0 | No | No |
 | /columna/hernia-de-disco-ciatica-y-radiculopatia/ | Patología | Hernia de disco, ciática y radiculopatía | Hernia de disco, ciática y radiculopatía \| Dr. Iván del Castillo | 64 | 206 | OK | Sí | 316 | 0 | No | No |
 | /columna/mielopatia-y-compresion-nerviosa/ | Patología | Mielopatía y compresión nerviosa | Mielopatía y compresión nerviosa \| Dr. Iván del Castillo | 56 | 200 | OK | Sí | 305 | 0 | No | No |
-| /columna/ | Patologías (índice) | Ponerle nombre a tus molestias es el primer paso. | Padecimientos de columna \| Dr. Iván del Castillo | 48 | 133 | OK | Sí | 169 | 0 | No | No |
+| /columna/ | Patologías (índice) | Padecimientos de columna | Padecimientos de columna \| Dr. Iván del Castillo | 48 | 133 | OK | Sí | 169 | 0 | No | No |
 | /doctor/ | Perfil | Una atención que empieza por comprender. | Sobre el Dr. Iván del Castillo \| Ortopedia y columna en CDMX | 60 | 129 | OK | Sí | 438 | 0 | No | No |
 | /doctor/equipo/dr-jose-augusto-ruiz-gurria/ | Perfil | Dr. José Augusto Ruiz Gurría | Dr. José Augusto Ruiz Gurría, Neurocirugía y cirugía de columna \| Equipo del Dr. Iván del Castillo | 98 | 268 | OK | Sí | 143 | 0 | No | No |
 | /doctor/equipo/dra-carmen-maria-chavez-pina/ | Perfil | Dra. Carmen María Chávez Piña | Dra. Carmen María Chávez Piña, Neuroanestesia \| Equipo del Dr. Iván del Castillo | 80 | 197 | OK | Sí | 209 | 0 | No | No |
@@ -79,7 +79,7 @@ Inventario de URLs publicadas, generado por `scripts/seo_geo_report.py`. Title r
 | /procedimientos/fusion-vertebral/ | Procedimiento | Fusión vertebral e instrumentación | Fusión vertebral e instrumentación \| Dr. Iván del Castillo | 58 | 127 | OK | Sí | 250 | 0 | Sí | Sí |
 | /procedimientos/minima-invasion/ | Procedimiento | Cirugía de columna mínimamente invasiva | Cirugía de columna mínimamente invasiva \| Dr. Iván del Castillo | 63 | 120 | OK | Sí | 250 | 0 | Sí | Sí |
 | /procedimientos/recuperacion/ | Procedimiento | Recuperación después de una cirugía de columna | Recuperación después de una cirugía de columna \| Dr. Iván del Castillo | 70 | 137 | OK | Sí | 243 | 0 | Sí | Sí |
-| /procedimientos/ | Procedimientos (índice) | La técnica responde al diagnóstico. | Procedimientos de columna explicados \| Dr. Iván del Castillo | 60 | 133 | OK | Sí | 307 | 0 | No | No |
+| /procedimientos/ | Procedimientos (índice) | Cirugía de columna: tipos de procedimientos | Cirugía de columna: tipos de procedimientos \| Dr. Iván del Castillo | 60 | 133 | OK | Sí | 307 | 0 | No | No |
 | /atencion/ | Servicio / contacto | Atención de columna | Atención de columna: consulta médica y procedimientos \| Dr. Iván del Castillo | 77 | 179 | OK | Sí | 510 | 0 | No | No |
 | /atencion/casos-complejos-y-segunda-opinion/ | Servicio / contacto | Casos complejos y segunda opinión | Casos complejos y segunda opinión \| Dr. Iván del Castillo | 57 | 160 | OK | Sí | 121 | 0 | No | No |
 | /atencion/deformidades-y-alineacion/ | Servicio / contacto | Deformidades y alineación | Deformidades y alineación \| Dr. Iván del Castillo | 49 | 136 | OK | Sí | 108 | 0 | No | No |
