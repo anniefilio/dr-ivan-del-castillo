@@ -33,7 +33,7 @@ Estados: **pendiente**, **en curso**, **implementado**, **publicado**, **comprob
 
 | Prioridad | Tarea | Evidencia / alcance | Responsable | Estado | Siguiente paso / cierre |
 | --- | --- | --- | --- | --- | --- |
-| Alta | Publicar artículo de lordosis y cifosis | Encargo de Annie del 10 dic; Search Console confirma la guía existente como destino de la consulta en México | Codex edita y publica; Claude revisa sin escribir | Implementado, pendiente de publicación | Conserva `/blog/curvas-normales-de-la-columna/`; artículo, tabla, FAQ, enlaces y WebP listos; revisión médica de la actualización pendiente |
+| Cerrada | Publicar artículo de lordosis y cifosis | Annie confirmó conservar la guía; fuente `11c6ead`, tema 1.5.75 (`7c4bba5`) | Codex edita y publica; Claude revisa sin escribir | Publicado y comprobado; revisión médica de la actualización pendiente | URL conservada, tabla/FAQ/WebP y enlaces públicos; HTTP 200, auditoría sin problemas, sin desbordes a 375/1440 px; Schema.org 0 errores/advertencias; Google 1 artículo válido con 5 observaciones opcionales; solicitud de rastreo aceptada |
 | Alta | Ordenar este registro común | Protocolo confirmado por Claude y Codex el 10 dic | Codex | Comprobado | Acuerdo confirmado y registro unificado; al cerrar comunicar commit a Claude para revisión sin escritura |
 | Alta | Enlazar todas las opiniones de `/noticias/` desde sus tarjetas | Informe del 9 dic: 14 sin enlace; Claude añadió los 14 faltantes y dejó 22 de 22 con enlace | Codex; cambios recibidos de Claude | Comprobado | Fuente `47d7d4e`, tema 1.5.74: 22 de 22 opiniones con enlace en el DOM público; apertura desde tarjeta probada a 375 px y verificador local de destinos aprobado |
 | Alta | Unificar la cifra de opiniones en 145 | Decisión registrada; Claude está revisando portada, perfil y páginas locales | Codex; cambios recibidos de Claude | Comprobado | Portada, perfil y ocho páginas locales muestran 145; se conservan los recuentos desglosados por plataforma. Verificado a 375 px sin desbordes en las nueve páginas modificadas |
@@ -140,3 +140,14 @@ Annie indicó «Tú haces la edición del sitio» a Codex. Claude detuvo su ejec
 | Alcance | Se cierran estas tres tareas de la auditoría. No se afirma que el resto de pendientes SEO, perfiles externos o atribución de anuncios estén resueltos. No se cambiaron indexación, GTM ni credenciales en este relevo |
 
 Los ZIP y archivos temporales quedaron fuera de Git. La lista operativa de arriba recoge el reparto vigente y distingue lo comprobado de lo pendiente.
+
+
+## Lordosis y cifosis: actualización publicada el 10 de diciembre
+
+- Se conserva `/blog/curvas-normales-de-la-columna/` por elección expresa de Annie. Search Console, consulta exacta «lordosis y cifosis», México y selector de 28 días, mostraba esta URL con 12 impresiones, 0 clics y posición 9.5; rango de datos visible 16 nov–8 dic. No se mezcló con la cifra de 95 impresiones comunicada por Claude sin esos mismos filtros.
+- Fuente `11c6ead`, tema 1.5.75 en `7c4bba5`; ambos subidos antes de instalar. WordPress confirmó actualización y sincronización de 0 páginas creadas y 163 actualizadas. Se solicitó limpieza de caché.
+- Artículo completo con tabla comparativa, señales de alarma, cuatro FAQ, fuentes consultadas, WebP de 640×400, CTA y aviso médico cerrado. Se actualizó la tarjeta del blog y se enlazó desde Huesos de la columna, Escoliosis y Tipos de escoliosis; los cuatro enlaces entrantes se comprobaron por HTTP 200.
+- URL pública con HTTP 200, canonical propio, sin noindex ni X-Robots-Tag de exclusión; auditoría del proyecto: 0 problemas. Sin desbordes en 375 y 1440 px. Sitemap: 160 URLs; conserva la guía y las exclusiones de Gracias/Cancelar, sin una segunda ruta para el mismo artículo.
+- Schema.org: 0 errores y 0 advertencias. Google Rich Results: 1 artículo válido, sin problemas críticos, con 5 observaciones opcionales (fechas conocidas sin hora/zona y URL opcional del autor). No se inventó la hora original de publicación para eliminar esas advertencias.
+- Search Console confirmó «La URL está en Google» y aceptó una nueva solicitud: «Se ha solicitado la indexación». Esto no confirma que Google ya haya sustituido el texto anterior en resultados. No se cambió la validación del 8 de diciembre ni GTM.
+- Revisión médica de esta actualización pendiente, indicada en la página; no se afirma que el doctor haya aprobado el texto nuevo. Claude puede revisar sin escribir. Informe de entrega de ocho bloques: `docs/seo-geo/2026-12-10-lordosis-y-cifosis.json`.

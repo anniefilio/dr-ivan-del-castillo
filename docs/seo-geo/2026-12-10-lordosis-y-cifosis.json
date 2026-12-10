@@ -269,22 +269,148 @@
       "schema": 8,
       "tecnico": 5
     },
-    "pendiente": "Validación pública y solicitud de indexación tras publicar; auditoría completa de Core Web Vitals fuera de alcance."
+    "pendiente": "Revisión médica de la actualización y revisión editorial de Claude; observaciones opcionales de Google. No se midieron CWV de campo ni cambios de ranking.",
+    "auditoria_publica": {
+      "url": "https://drcolumnavertebral.com/blog/curvas-normales-de-la-columna/",
+      "status": 200,
+      "tipo": "Artículo",
+      "main_class": "blog-post-page",
+      "title": "Lordosis y cifosis: diferencias | Dr. Iván del Castillo",
+      "description": "Lordosis y cifosis son curvas normales de la columna. Conoce sus diferencias, cuándo una curva está aumentada, señales de alarma y cuándo pedir valoración.",
+      "h1": "Lordosis y cifosis: qué son y en qué se diferencian",
+      "canonical": "https://drcolumnavertebral.com/blog/curvas-normales-de-la-columna/",
+      "robots": "max-image-preview:large",
+      "x_robots": "",
+      "schema": [
+        "AnatomicalStructure",
+        "Answer",
+        "BlogPosting",
+        "FAQPage",
+        "ImageObject",
+        "MedicalAudience",
+        "MedicalWebPage",
+        "Organization",
+        "Person",
+        "Question",
+        "WebSite"
+      ],
+      "schema_ids": [
+        "https://drcolumnavertebral.com/#doctor",
+        "https://drcolumnavertebral.com/#website",
+        "https://drcolumnavertebral.com/blog/curvas-normales-de-la-columna/#faq",
+        "https://drcolumnavertebral.com/blog/curvas-normales-de-la-columna/#page"
+      ],
+      "palabras": 968,
+      "enlaces_internos": 64,
+      "tablas": 1,
+      "tablas_con_caption_o_thead": 1,
+      "th_scope": 6,
+      "revisado": true,
+      "aviso_medico": true,
+      "cta": true,
+      "faq": true,
+      "fuentes": true,
+      "fecha_visible": true,
+      "respuesta_directa_palabras": 54,
+      "citabilidad": 70,
+      "secciones": 12,
+      "h2": [
+        "¿En qué se diferencian la lordosis y la cifosis?",
+        "¿Tener lordosis o cifosis significa estar enfermo?",
+        "¿Qué síntomas conviene revisar en consulta?",
+        "¿Cuándo buscar atención urgente?",
+        "¿Lordosis, cifosis y escoliosis son lo mismo?",
+        "Preguntas frecuentes sobre lordosis y cifosis",
+        "¿Qué conviene recordar?",
+        "Fuentes y alcance"
+      ],
+      "problemas": []
+    },
+    "sitemap_enlaces": {
+      "sitemap_urls": 160,
+      "articulo_presente": true,
+      "url_duplicada": false,
+      "operativas_excluidas": true,
+      "enlaces_entrantes": [
+        {
+          "path": "/blog/",
+          "status": 200,
+          "enlace_actualizado": true
+        },
+        {
+          "path": "/blog/huesos-de-la-columna-vertebral/",
+          "status": 200,
+          "enlace_actualizado": true
+        },
+        {
+          "path": "/blog/escoliosis/",
+          "status": 200,
+          "enlace_actualizado": true
+        },
+        {
+          "path": "/blog/tipos-de-escoliosis/",
+          "status": 200,
+          "enlace_actualizado": true
+        }
+      ]
+    },
+    "movil": {
+      "ancho": 375,
+      "scrollWidth": 375,
+      "aviso_medico": "cerrado por defecto",
+      "imagen": "WebP 640x400 cargada",
+      "desbordes": false
+    },
+    "escritorio": {
+      "ancho": 1440,
+      "scrollWidth": 1440,
+      "desbordes": false
+    },
+    "schema_org": {
+      "errores": 0,
+      "advertencias": 0,
+      "elementos": [
+        "BlogPosting / MedicalWebPage",
+        "FAQPage"
+      ],
+      "metodo": "Validador oficial, URL pública"
+    },
+    "google_rich_results": {
+      "validos": 1,
+      "tipo": "Artículos de noticias",
+      "problemas_criticos": 0,
+      "observaciones_opcionales": 5,
+      "detalle": [
+        "datePublished: fecha sin hora y sin zona horaria (dos observaciones)",
+        "dateModified: fecha sin hora y sin zona horaria (dos observaciones)",
+        "author: URL opcional ausente"
+      ],
+      "nota": "Se conservan las fechas reales conocidas; no se inventa una hora para ocultar advertencias. No garantiza resultados enriquecidos."
+    }
   },
   "publicacion": {
-    "estado": "preparado, sin publicar",
+    "estado": "publicado y comprobado",
     "url": "https://drcolumnavertebral.com/blog/curvas-normales-de-la-columna/",
     "cluster": "Anatomía y deformidades de columna",
     "pagina_pilar": "/columna/",
     "total_paginas_esperado": 163,
     "sitemap": "Conserva la URL existente; no añade rutas duplicadas ni cambia exclusiones de Gracias/Cancelar.",
-    "search_console": "Inspeccionar esta URL actualizada y solicitar indexación; no alterar la validación del 8 dic.",
+    "search_console": "Inspección: la URL ya está en Google. Nueva solicitud de rastreo aceptada el 10 dic 2026: «Se ha solicitado la indexación». No prueba que el contenido actualizado ya se muestre en los resultados.",
     "seguimiento_sugerido_dias": [
       7,
       28,
       60,
       90
     ],
-    "seguimiento_programado": false
+    "seguimiento_programado": false,
+    "fuente_commit": "11c6ead58069f95b8e5dc9d6a3eeeaf01dfc2500",
+    "tema_version": "1.5.75",
+    "tema_commit": "7c4bba5",
+    "zip_sha256": "bc8b694452022bf26c7fb12a277be99fd43f6b1e3083a1d3d6e3d89cfaade271",
+    "sincronizacion": {
+      "creadas": 0,
+      "actualizadas": 163
+    },
+    "decision_url": "Annie confirmó actualizar la guía y conservar la URL. No se creó /blog/lordosis-y-cifosis/ ni se cambiaron redirecciones."
   }
 }
