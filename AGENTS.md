@@ -56,6 +56,7 @@ El navegador integrado no sube archivos; con la extensión de Chrome sí se pued
 - **Método obligatorio para cada artículo médico: `docs/seo-geo/motor-contenido-medico.md`** (investigación SEO/GEO, H1 igual a la búsqueda, estructura, enlaces, schema, entrega en 8 bloques; se publica y el Dr. revisa después). Si choca con estas reglas, mandan estas reglas.
 
 - Annie da el tema del día; de cada tema salen **4 blogs distintos** (enfoques diferentes, sin repetir contenido).
+- **El índice del blog va ordenado por temas** (15 secciones con su botón arriba). Cada blog nuevo se coloca en la sección de su tema y usa el ícono de esa sección, tanto en la tarjeta como en la portada del artículo. Si un tema nuevo no cabe en ninguna, se crea su sección con un ícono propio en colores de marca.
 - **Obligatorio en cada blog: al menos una tabla comparativa** (por ejemplo, diagnóstico diferencial de mielopatía frente a otras causas de debilidad; opciones de tratamiento; síntomas de alarma frente a síntomas comunes).
 - Cortos y resumidos: frases simples, para pacientes, sin relleno.
 - Cada blog cierra con el bloque de llamada a la acción y lleva el aviso médico desplegable.
