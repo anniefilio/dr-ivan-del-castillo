@@ -1,0 +1,1639 @@
+{
+  "fecha": "2026-12-14",
+  "fase": "A",
+  "fase_b": "No iniciada: requiere aviso expreso de Annie; sin redirecciones, bajas ni cambios de indexación.",
+  "datos_base": "Documento de Claude del 14 dic; Search Console últimos 28 días. No son una nueva medición ni volumen de búsquedas.",
+  "articulos": [
+    {
+      "slug": "/blog/degeneracion-discal/",
+      "1_investigacion": {
+        "keyword": "¿Qué es la discopatía?",
+        "intencion": "informativa",
+        "serp": "Consultas verificadas el 14 dic; fuentes médicas y términos observados en resultados, sin inferir volumen. A2, A5 y A6 conservan H1 por instrucción expresa.",
+        "base_28_dias": {
+          "impresiones": 296,
+          "clics": 0,
+          "posicion": 13.4
+        },
+        "canibalizacion": "Se conserva URL y se diferencia del pilar y artículos complementarios indicados por Claude."
+      },
+      "2_metadatos": {
+        "title": "Discopatía: qué es y qué significa | Dr. Iván del Castillo",
+        "description": "Discopatía y disco desgastado: qué significan en una resonancia, qué cambia si hay dolor y cuándo buscar una valoración por degeneración del disco.",
+        "h1": "¿Qué es la discopatía?",
+        "canonical": "https://drcolumnavertebral.com/blog/degeneracion-discal/",
+        "datePublished": "2026-11-12",
+        "dateModified": "2026-12-14"
+      },
+      "3_articulo": {
+        "archivo": "blog/degeneracion-discal/index.html",
+        "html_main": "<main class=\"blog-post-page phase-a-blog\" id=\"contenido\" tabindex=\"-1\"><section class=\"page-head wrap has-hero\"><nav class=\"breadcrumbs\" aria-label=\"Ubicación\"><ol><li><a href=\"/dr-ivan-del-castillo/\">Inicio</a></li><li><a href=\"/dr-ivan-del-castillo/blog/\">Blog</a></li><li><span aria-current=\"page\">Artículo</span></li></ol></nav><h1>¿Qué es la discopatía?</h1><p class=\"lead\">Discopatía es un término general para las alteraciones de un disco intervertebral. Si un reporte dice «discopatía degenerativa», describe cambios por desgaste, como pérdida de agua o de altura. La palabra por sí sola no confirma la causa del dolor ni significa que necesites cirugía; se interpreta junto con tus síntomas y la exploración.</p><ul class=\"post-meta\"><li><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/></svg>12 de noviembre de 2026</li><li><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>Lectura de 2 min</li><li><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 13.5 13.5 20a2 2 0 0 1-2.8 0L3 12.3V3h9.3l7.7 7.7a2 2 0 0 1 0 2.8Z\"/><circle cx=\"7.5\" cy=\"7.5\" r=\"1.5\"/></svg>Discos</li></ul><p class=\"post-note post-reviewed\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z\"/><path d=\"m9 12 2 2 4-4\"/></svg>Revisado por el Dr. Iván del Castillo Vergara</p><p class=\"post-updated\">Actualizado el 14 de diciembre de 2026</p><figure class=\"post-hero\"><img src=\"/dr-ivan-del-castillo/assets/disco-guia.svg?v=5\" alt=\"Ilustración de discos intervertebrales\" width=\"640\" height=\"400\" fetchpriority=\"high\"></figure></section><article class=\"wrap prose\"><section><h2>¿Qué es la discopatía?</h2><p>El disco amortigua y permite movimiento entre las vértebras. «Discopatía» es un término general para sus alteraciones; «discopatía degenerativa» se refiere al desgaste. El término no mide el dolor ni la limitación.</p></section><section><h2>¿Disco desgastado significa enfermedad?</h2><p>No necesariamente. Los cambios de la imagen pueden aparecer en personas sin molestias, como muestra la <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4464797/\" target=\"_blank\" rel=\"noopener noreferrer\">revisión de Brinjikji y colaboradores</a>.</p><div class=\"article-table compare-table\" role=\"region\" aria-label=\"Comparación: Cambios por la edad frente a enfermedad del disco\" tabindex=\"0\"><table><caption>Cambios por la edad frente a enfermedad del disco</caption><thead><tr><th scope=\"col\">Aspecto</th><th scope=\"col\">Cambios por la edad</th><th scope=\"col\">Enfermedad del disco con síntomas</th></tr></thead><tbody><tr><th scope=\"row\">Qué es</th><td>El disco pierde agua y altura con los años</td><td>Esos cambios se acompañan de dolor o de compresión de un nervio</td></tr><tr><th scope=\"row\">Qué tan frecuente es</th><td>Frecuentes incluso sin dolor</td><td>La imagen debe coincidir con la exploración</td></tr><tr><th scope=\"row\">Qué se siente</th><td>Nada, en muchos casos</td><td>Dolor, hormigueo o debilidad</td></tr><tr><th scope=\"row\">Qué se hace</th><td>Actividad y ejercicio habituales</td><td>Valoración y tratamiento según los síntomas y la exploración</td></tr></tbody></table></div><p>El hallazgo importa cuando coincide con el lugar del dolor, la pérdida de fuerza u otros datos de la exploración.</p></section><section><h2>¿Qué significa en mi resonancia?</h2><p>Deshidratación significa pérdida de agua; disminución de altura, que el disco se adelgazó. Una protrusión o extrusión describe material que sobresale: consulta las <a href=\"/dr-ivan-del-castillo/blog/hernia-de-disco/\">diferencias entre protrusión y extrusión discal</a>. Los términos pueden coexistir y no eligen un tratamiento por sí solos.</p></section><section><h2>¿Cuándo pedir una valoración?</h2><p>Si el dolor persiste, limita tus actividades o baja al brazo o la pierna, conviene revisarlo. El plan puede incluir actividad adaptada y rehabilitación. La <a href=\"/dr-ivan-del-castillo/columna/degeneracion-discal/\">valoración de degeneración discal</a> explica las opciones de atención según los síntomas.</p></section><section><h2>¿Cuándo acudir a urgencias?</h2><p>Busca atención urgente ante debilidad que avanza, pérdida del control de orina o evacuaciones, o falta de sensibilidad en la zona genital.</p></section><section class=\"sources\"><h2>Fuentes y alcance</h2><p>Texto educativo de la redacción del sitio. Fuentes consultadas el 14 de diciembre de 2026; no ofrece indicaciones personalizadas.</p><ul><li><a href=\"https://www.gob.mx/salud/articulos/que-es-la-discopatia\" target=\"_blank\" rel=\"noopener noreferrer\">Secretaría de Salud: ¿Qué es la discopatía?</a></li><li><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4464797/\" target=\"_blank\" rel=\"noopener noreferrer\">Brinjikji y col., hallazgos de desgaste sin síntomas, AJNR 2015</a></li><li><a href=\"https://www.aans.org/patients/conditions-treatments/herniated-disc/\" target=\"_blank\" rel=\"noopener noreferrer\">AANS: hernia discal y señales de alarma</a></li></ul></section><details class=\"medical-disclaimer\"><summary class=\"medical-disclaimer-title\" id=\"aviso-medico-titulo\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 2 20h20L12 3Z\"/><path d=\"M12 10v4M12 17h.01\"/></svg>Aviso médico<span class=\"medical-disclaimer-toggle\" aria-hidden=\"true\"></span></summary><div class=\"medical-disclaimer-body\"><p>La información de este artículo es educativa y no sustituye una consulta, un diagnóstico ni un tratamiento médico. Cada caso es distinto: no inicies, suspendas ni cambies un tratamiento sin hablarlo con tu médico.</p><p>Si tienes debilidad que avanza, pérdida del control de la orina o las evacuaciones, falta de sensibilidad en la zona genital o un dolor intenso tras un accidente, acude a urgencias o llama al 911.</p></div></details><aside class=\"post-cta\"><span class=\"post-cta-ico\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 3v5a4 4 0 0 0 8 0V3\"/><path d=\"M9 12v2.5a5.5 5.5 0 0 0 11 0V12\"/><circle cx=\"20\" cy=\"10\" r=\"2\"/></svg></span><div><p class=\"post-cta-title\">¿Quieres revisar tu caso con el Dr. Iván?</p><p>Agenda una primera consulta para resolver tus dudas y definir los siguientes pasos.</p><a class=\"button\" href=\"/dr-ivan-del-castillo/primera-consulta/\" data-section=\"solicitar-cita\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4\"/></svg>Solicitar primera consulta</a></div></aside><a href=\"/dr-ivan-del-castillo/blog/\">Volver al blog</a></article></main>"
+      },
+      "4_enlaces": {
+        "salientes": [
+          {
+            "destino": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4464797/",
+            "anchor": "revisión de Brinjikji y colaboradores",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "/blog/hernia-de-disco/",
+            "anchor": "diferencias entre protrusión y extrusión discal",
+            "tipo": "interno"
+          },
+          {
+            "destino": "/columna/degeneracion-discal/",
+            "anchor": "valoración de degeneración discal",
+            "tipo": "interno"
+          },
+          {
+            "destino": "https://www.gob.mx/salud/articulos/que-es-la-discopatia",
+            "anchor": "Secretaría de Salud: ¿Qué es la discopatía?",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4464797/",
+            "anchor": "Brinjikji y col., hallazgos de desgaste sin síntomas, AJNR 2015",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "https://www.aans.org/patients/conditions-treatments/herniated-disc/",
+            "anchor": "AANS: hernia discal y señales de alarma",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "/primera-consulta/",
+            "anchor": "Solicitar primera consulta",
+            "tipo": "interno"
+          },
+          {
+            "destino": "/blog/",
+            "anchor": "Volver al blog",
+            "tipo": "interno"
+          }
+        ],
+        "entrantes": []
+      },
+      "5_schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#website",
+            "name": "Dr. Iván del Castillo",
+            "url": "https://anniefilio.github.io/dr-ivan-del-castillo/",
+            "inLanguage": "es-MX"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": [
+              "BlogPosting",
+              "MedicalWebPage"
+            ],
+            "headline": "¿Qué es la discopatía?",
+            "description": "Discopatía y disco desgastado: qué significan en una resonancia, qué cambia si hay dolor y cuándo buscar una valoración por degeneración del disco.",
+            "url": "https://anniefilio.github.io/dr-ivan-del-castillo/blog/degeneracion-discal/",
+            "inLanguage": "es-MX",
+            "datePublished": "2026-11-12",
+            "author": {
+              "@type": "Person",
+              "name": "Dr. Iván del Castillo Vergara"
+            },
+            "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/blog/degeneracion-discal/#page",
+            "name": "Discopatía: qué es y qué significa | Dr. Iván del Castillo",
+            "dateModified": "2026-12-14",
+            "image": "https://anniefilio.github.io/dr-ivan-del-castillo/assets/disco-guia.svg",
+            "reviewedBy": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#doctor"
+            },
+            "isPartOf": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#website"
+            },
+            "citation": [
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC4464797/",
+              "https://www.gob.mx/salud/articulos/que-es-la-discopatia",
+              "https://www.aans.org/patients/conditions-treatments/herniated-disc/"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#doctor",
+            "name": "Iván del Castillo Vergara",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Ortopedista y traumatólogo con alta especialidad en columna vertebral",
+            "url": "https://anniefilio.github.io/dr-ivan-del-castillo/perfil-profesional/",
+            "image": "https://anniefilio.github.io/dr-ivan-del-castillo/assets/retrato.webp",
+            "knowsAbout": [
+              "Ortopedia",
+              "Traumatología",
+              "Columna vertebral",
+              "Segunda opinión de columna"
+            ],
+            "memberOf": {
+              "@type": "Organization",
+              "name": "EUROSPINE",
+              "url": "https://www.eurospine.org/"
+            },
+            "workLocation": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#consultorio"
+            },
+            "sameAs": [
+              "https://www.doctoralia.com.mx/perfil/ivan-del-castillo-vergara",
+              "https://www.instagram.com/dr.ivandelcastillo/",
+              "https://www.facebook.com/profile.php?id=100064074638006"
+            ]
+          }
+        ]
+      },
+      "6_recursos": {
+        "imagen_existente": "/dr-ivan-del-castillo/assets/disco-guia.svg",
+        "alt": "Ilustración de discos intervertebrales",
+        "width": 640,
+        "height": 400,
+        "nota": "Se conserva la ilustración del tema, sin nuevos assets ni imágenes médicas generadas."
+      },
+      "7_validacion": {
+        "revision_medica": "Actualización autorizada para publicar por Annie; revisión posterior del Dr. en la herramienta privada. Sin atribuir una nueva fecha de aprobación.",
+        "pendiente": "Publicar y comprobar el HTML público; sin cambios de indexación.",
+        "geo_score": "No asignado: no se inventa una evaluación antes de comprobar el resultado.",
+        "auditoria_local": {
+          "url": "https://drcolumnavertebral.com/blog/degeneracion-discal/",
+          "status": 200,
+          "tipo": "Artículo",
+          "main_class": "blog-post-page phase-a-blog",
+          "title": "Discopatía: qué es y qué significa | Dr. Iván del Castillo",
+          "description": "Discopatía y disco desgastado: qué significan en una resonancia, qué cambia si hay dolor y cuándo buscar una valoración por degeneración del disco.",
+          "h1": "¿Qué es la discopatía?",
+          "canonical": "https://drcolumnavertebral.com/blog/degeneracion-discal/",
+          "robots": "max-image-preview:large",
+          "x_robots": "",
+          "schema": [
+            "BlogPosting",
+            "MedicalWebPage",
+            "Organization",
+            "Person",
+            "WebSite"
+          ],
+          "schema_ids": [
+            "https://drcolumnavertebral.com/#doctor",
+            "https://drcolumnavertebral.com/#website",
+            "https://drcolumnavertebral.com/blog/degeneracion-discal/#page"
+          ],
+          "palabras": 502,
+          "enlaces_internos": 64,
+          "tablas": 1,
+          "tablas_con_caption_o_thead": 1,
+          "th_scope": 7,
+          "revisado": true,
+          "aviso_medico": true,
+          "cta": true,
+          "faq": false,
+          "fuentes": true,
+          "fecha_visible": true,
+          "respuesta_directa_palabras": 54,
+          "citabilidad": 68,
+          "secciones": 7,
+          "h2": [
+            "¿Qué es la discopatía?",
+            "¿Disco desgastado significa enfermedad?",
+            "¿Qué significa en mi resonancia?",
+            "¿Cuándo pedir una valoración?",
+            "¿Cuándo acudir a urgencias?",
+            "Fuentes y alcance"
+          ],
+          "problemas": []
+        },
+        "movil_375x812": {
+          "alto": 2351,
+          "pantallas": 2.9,
+          "ancho": 375,
+          "desborde": false
+        },
+        "escritorio_1440": {
+          "ancho": 1440,
+          "desborde": false,
+          "imagen_cargada": true
+        },
+        "geo_score_interno_preliminar": {
+          "total": 88,
+          "maximo": 100,
+          "no_es_metrica_de_google": true,
+          "criterios": {
+            "intencion_keywords": 9,
+            "precision_medica": 13,
+            "eeat": 12,
+            "on_page": 10,
+            "geo_citabilidad": 13,
+            "tablas": 10,
+            "enlaces": 9,
+            "schema": 8,
+            "tecnico": 4
+          },
+          "limites": "Fuentes y render local comprobados; falta revisión médica posterior y verificación pública/validadores externos. Sin nuevo acceso a datos de Search Console."
+        }
+      },
+      "8_publicacion": {
+        "estado": "Preparado",
+        "cluster": "Blog existente, sin URL nueva",
+        "seguimiento": "Comparar a las 4 semanas desde la publicación con la base de este documento; no se solicitan cambios de indexación durante la validación."
+      }
+    },
+    {
+      "slug": "/blog/ortopedista-traumatologo-cirujano-de-columna/",
+      "1_investigacion": {
+        "keyword": "¿Ortopedista, traumatólogo o cirujano de columna? Quién es quién",
+        "intencion": "comparativa",
+        "serp": "Consultas verificadas el 14 dic; fuentes médicas y términos observados en resultados, sin inferir volumen. A2, A5 y A6 conservan H1 por instrucción expresa.",
+        "base_28_dias": {
+          "impresiones": 84,
+          "clics": 0,
+          "posicion": 16.7
+        },
+        "canibalizacion": "Se conserva URL y se diferencia del pilar y artículos complementarios indicados por Claude."
+      },
+      "2_metadatos": {
+        "title": "Ortopedista, traumatólogo o cirujano | Dr. Iván del Castillo",
+        "description": "Diferencias entre ortopedista, traumatólogo y cirujano de columna en México: qué atiende cada uno y qué médico puede valorar la ciática o el dolor de espalda.",
+        "h1": "¿Ortopedista, traumatólogo o cirujano de columna? Quién es quién",
+        "canonical": "https://drcolumnavertebral.com/blog/ortopedista-traumatologo-cirujano-de-columna/",
+        "datePublished": "2026-11-25",
+        "dateModified": "2026-12-14"
+      },
+      "3_articulo": {
+        "archivo": "blog/ortopedista-traumatologo-cirujano-de-columna/index.html",
+        "html_main": "<main class=\"blog-post-page phase-a-blog\" id=\"contenido\" tabindex=\"-1\"><section class=\"page-head wrap has-hero\"><nav class=\"breadcrumbs\" aria-label=\"Ubicación\"><ol><li><a href=\"/dr-ivan-del-castillo/\">Inicio</a></li><li><a href=\"/dr-ivan-del-castillo/blog/\">Blog</a></li><li><span aria-current=\"page\">Artículo</span></li></ol></nav><h1>¿Ortopedista, traumatólogo o cirujano de columna? Quién es quién</h1><p class=\"lead\">En México, ortopedia y traumatología son una sola especialidad. El cirujano de columna es un ortopedista que, además, hizo una alta especialidad dedicada a la columna vertebral.</p><ul class=\"post-meta\"><li><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/></svg>25 de noviembre de 2026</li><li><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>Lectura de 2 min</li><li><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 13.5 13.5 20a2 2 0 0 1-2.8 0L3 12.3V3h9.3l7.7 7.7a2 2 0 0 1 0 2.8Z\"/><circle cx=\"7.5\" cy=\"7.5\" r=\"1.5\"/></svg>Especialistas</li></ul><p class=\"post-note post-reviewed\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z\"/><path d=\"m9 12 2 2 4-4\"/></svg>Revisado por el Dr. Iván del Castillo Vergara</p><p class=\"post-updated\">Actualizado el 14 de diciembre de 2026</p><figure class=\"post-hero\"><img src=\"/dr-ivan-del-castillo/assets/consulta-editorial.svg\" alt=\"Ilustración de una hoja de consulta\" width=\"640\" height=\"400\" fetchpriority=\"high\"></figure></section><article class=\"wrap prose\"><section><h2>¿Ortopedista y traumatólogo son lo mismo?</h2><p>Sí. En México la especialidad se llama Ortopedia y Traumatología. Atiende huesos, articulaciones, músculos y ligamentos, por lesiones, desgaste o deformidades.</p></section><section><h2>¿Y el cirujano de columna?</h2><p>Algunos ortopedistas hacen una alta especialidad en columna; también hay neurocirujanos dedicados a ella. El Dr. Iván del Castillo es ortopedista y traumatólogo con alta especialidad en cirugía de columna.</p><div class=\"article-table compare-table\" tabindex=\"0\" role=\"region\" aria-label=\"Ortopedista, traumatólogo y cirujano de columna\">\n<table><caption>Ortopedista, traumatólogo y cirujano de columna</caption><thead><tr><th scope=\"col\">Aspecto</th><th scope=\"col\">Ortopedista y traumatólogo</th><th scope=\"col\">Cirujano de columna</th></tr></thead><tbody>\n\n<tr><th scope=\"row\">Qué atiende</th><td>Fracturas, rodilla, cadera, hombro, mano, pie y también espalda</td><td>Cuello y espalda: hernias, canal estrecho, curvaturas y fracturas de columna</td></tr>\n<tr><th scope=\"row\">Cuándo acudir</th><td>Lesiones, dolor de articulaciones o fracturas</td><td>Dolor de espalda que no mejora o síntomas en brazos o piernas</td></tr>\n<tr><th scope=\"row\">¿Siempre opera?</th><td>No: muchos casos se tratan sin cirugía</td><td>No: la mayoría de los problemas de columna se tratan sin cirugía</td></tr>\n</tbody></table></div></section><section><h2>¿Qué médico trata la ciática?</h2><p>Un médico general puede iniciar la valoración de la ciática. Si persiste, limita tus actividades o hay debilidad, puede valorarte un ortopedista o neurocirujano dedicado a columna, con opciones de atención con o sin cirugía. Conoce la <a href=\"/dr-ivan-del-castillo/especialista-ciatica-cdmx/\">valoración de ciática en CDMX</a>.</p></section><section><h2>¿Cuándo buscar atención urgente?</h2><p>Acude a urgencias ante debilidad que avanza, pérdida del control de orina o evacuaciones, falta de sensibilidad genital, fiebre con dolor de espalda o dolor intenso tras un accidente.</p></section><section><h2>Preguntas frecuentes</h2><h3>¿Ir con un cirujano significa que me van a operar?</h3><p>No. La valoración incluye las alternativas sin cirugía.</p><h3>¿Cómo compruebo su formación?</h3><p>Consulta la cédula de especialidad en el Registro Nacional de Profesionistas de la SEP y su certificación en el Consejo Mexicano de Ortopedia y Traumatología.</p></section><section><h2>Lecturas relacionadas</h2><p><a href=\"/dr-ivan-del-castillo/blog/que-hace-un-traumatologo/\">Qué hace un traumatólogo</a> · <a href=\"/dr-ivan-del-castillo/blog/cuando-ir-con-cirujano-de-columna/\">Cuándo acudir con un cirujano de columna</a> · <a href=\"/dr-ivan-del-castillo/perfil-profesional/\">Perfil profesional del Dr. Iván</a></p></section><section class=\"sources\"><h2><span class=\"h-ico\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5Z\"/><path d=\"M4 19a2 2 0 0 1 2-2h13\"/></svg></span>Fuentes y alcance</h2>\n<p>Texto educativo original, revisado por el Dr. Iván del Castillo Vergara. No ofrece indicaciones personalizadas.</p>\n<a href=\"https://www.cmot.org.mx/\" target=\"_blank\" rel=\"noopener noreferrer\">Consejo Mexicano de Ortopedia y Traumatología</a><a href=\"https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/\" target=\"_blank\" rel=\"noopener noreferrer\">AAOS OrthoInfo: dolor lumbar</a><a href=\"https://www.aans.org/patients/conditions-treatments/herniated-disc/\" target=\"_blank\" rel=\"noopener noreferrer\">AANS: evaluación de hernia discal y ciática</a></section><details class=\"medical-disclaimer\"><summary class=\"medical-disclaimer-title\" id=\"aviso-medico-titulo\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 2 20h20L12 3Z\"/><path d=\"M12 10v4M12 17h.01\"/></svg>Aviso médico<span class=\"medical-disclaimer-toggle\" aria-hidden=\"true\"></span></summary><div class=\"medical-disclaimer-body\"><p>La información de este artículo es educativa y no sustituye una consulta, un diagnóstico ni un tratamiento médico. Cada caso es distinto: no inicies, suspendas ni cambies un tratamiento sin hablarlo con tu médico.</p><p>Si tienes debilidad que avanza, pérdida del control de la orina o las evacuaciones, falta de sensibilidad en la zona genital o un dolor intenso tras un accidente, acude a urgencias o llama al 911.</p></div></details><aside class=\"post-cta\"><span class=\"post-cta-ico\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 3v5a4 4 0 0 0 8 0V3\"/><path d=\"M9 12v2.5a5.5 5.5 0 0 0 11 0V12\"/><circle cx=\"20\" cy=\"10\" r=\"2\"/></svg></span><div><p class=\"post-cta-title\">¿Quieres revisar tu caso con el Dr. Iván?</p><p>Agenda una primera consulta para resolver tus dudas y definir los siguientes pasos.</p><a class=\"button\" href=\"/dr-ivan-del-castillo/primera-consulta/\" data-section=\"solicitar-cita\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4\"/></svg>Solicitar primera consulta</a></div></aside><a href=\"/dr-ivan-del-castillo/blog/\">Volver al blog</a></article></main>"
+      },
+      "4_enlaces": {
+        "salientes": [
+          {
+            "destino": "/especialista-ciatica-cdmx/",
+            "anchor": "valoración de ciática en CDMX",
+            "tipo": "interno"
+          },
+          {
+            "destino": "/blog/que-hace-un-traumatologo/",
+            "anchor": "Qué hace un traumatólogo",
+            "tipo": "interno"
+          },
+          {
+            "destino": "/blog/cuando-ir-con-cirujano-de-columna/",
+            "anchor": "Cuándo acudir con un cirujano de columna",
+            "tipo": "interno"
+          },
+          {
+            "destino": "/perfil-profesional/",
+            "anchor": "Perfil profesional del Dr. Iván",
+            "tipo": "interno"
+          },
+          {
+            "destino": "https://www.cmot.org.mx/",
+            "anchor": "Consejo Mexicano de Ortopedia y Traumatología",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/",
+            "anchor": "AAOS OrthoInfo: dolor lumbar",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "https://www.aans.org/patients/conditions-treatments/herniated-disc/",
+            "anchor": "AANS: evaluación de hernia discal y ciática",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "/primera-consulta/",
+            "anchor": "Solicitar primera consulta",
+            "tipo": "interno"
+          },
+          {
+            "destino": "/blog/",
+            "anchor": "Volver al blog",
+            "tipo": "interno"
+          }
+        ],
+        "entrantes": []
+      },
+      "5_schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#website",
+            "name": "Dr. Iván del Castillo",
+            "url": "https://anniefilio.github.io/dr-ivan-del-castillo/",
+            "inLanguage": "es-MX"
+          },
+          {
+            "@type": [
+              "BlogPosting",
+              "MedicalWebPage"
+            ],
+            "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/blog/ortopedista-traumatologo-cirujano-de-columna/#page",
+            "url": "https://anniefilio.github.io/dr-ivan-del-castillo/blog/ortopedista-traumatologo-cirujano-de-columna/",
+            "name": "Ortopedista, traumatólogo o cirujano | Dr. Iván del Castillo",
+            "description": "Diferencias entre ortopedista, traumatólogo y cirujano de columna en México: qué atiende cada uno y qué médico puede valorar la ciática o el dolor de espalda.",
+            "inLanguage": "es-MX",
+            "isPartOf": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#website"
+            },
+            "headline": "¿Ortopedista, traumatólogo o cirujano de columna? Quién es quién",
+            "datePublished": "2026-11-25",
+            "dateModified": "2026-12-14",
+            "author": {
+              "@type": "Organization",
+              "name": "Redacción editorial del sitio",
+              "url": "https://anniefilio.github.io/dr-ivan-del-castillo/"
+            },
+            "image": "https://anniefilio.github.io/dr-ivan-del-castillo/assets/consulta-editorial.svg",
+            "about": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#doctor"
+            },
+            "reviewedBy": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#doctor"
+            },
+            "citation": [
+              "https://www.cmot.org.mx/",
+              "https://orthoinfo.aaos.org/en/diseases--conditions/low-back-pain/",
+              "https://www.aans.org/patients/conditions-treatments/herniated-disc/"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#doctor",
+            "name": "Iván del Castillo Vergara",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Ortopedista y traumatólogo con alta especialidad en columna vertebral",
+            "url": "https://anniefilio.github.io/dr-ivan-del-castillo/perfil-profesional/",
+            "image": "https://anniefilio.github.io/dr-ivan-del-castillo/assets/retrato.webp",
+            "knowsAbout": [
+              "Ortopedia",
+              "Traumatología",
+              "Columna vertebral",
+              "Segunda opinión de columna"
+            ],
+            "memberOf": {
+              "@type": "Organization",
+              "name": "EUROSPINE",
+              "url": "https://www.eurospine.org/"
+            },
+            "workLocation": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#consultorio"
+            },
+            "sameAs": [
+              "https://www.doctoralia.com.mx/perfil/ivan-del-castillo-vergara",
+              "https://www.instagram.com/dr.ivandelcastillo/",
+              "https://www.facebook.com/profile.php?id=100064074638006"
+            ]
+          }
+        ]
+      },
+      "6_recursos": {
+        "imagen_existente": "/dr-ivan-del-castillo/assets/consulta-editorial.svg",
+        "alt": "Ilustración de una hoja de consulta",
+        "width": 640,
+        "height": 400,
+        "nota": "Se conserva la ilustración del tema, sin nuevos assets ni imágenes médicas generadas."
+      },
+      "7_validacion": {
+        "revision_medica": "Actualización autorizada para publicar por Annie; revisión posterior del Dr. en la herramienta privada. Sin atribuir una nueva fecha de aprobación.",
+        "pendiente": "Publicar y comprobar el HTML público; sin cambios de indexación.",
+        "geo_score": "No asignado: no se inventa una evaluación antes de comprobar el resultado.",
+        "auditoria_local": {
+          "url": "https://drcolumnavertebral.com/blog/ortopedista-traumatologo-cirujano-de-columna/",
+          "status": 200,
+          "tipo": "Artículo",
+          "main_class": "blog-post-page phase-a-blog",
+          "title": "Ortopedista, traumatólogo o cirujano | Dr. Iván del Castillo",
+          "description": "Diferencias entre ortopedista, traumatólogo y cirujano de columna en México: qué atiende cada uno y qué médico puede valorar la ciática o el dolor de espalda.",
+          "h1": "¿Ortopedista, traumatólogo o cirujano de columna? Quién es quién",
+          "canonical": "https://drcolumnavertebral.com/blog/ortopedista-traumatologo-cirujano-de-columna/",
+          "robots": "max-image-preview:large",
+          "x_robots": "",
+          "schema": [
+            "BlogPosting",
+            "MedicalWebPage",
+            "Organization",
+            "Person",
+            "WebSite"
+          ],
+          "schema_ids": [
+            "https://drcolumnavertebral.com/#doctor",
+            "https://drcolumnavertebral.com/#website",
+            "https://drcolumnavertebral.com/blog/ortopedista-traumatologo-cirujano-de-columna/#page"
+          ],
+          "palabras": 461,
+          "enlaces_internos": 66,
+          "tablas": 1,
+          "tablas_con_caption_o_thead": 1,
+          "th_scope": 6,
+          "revisado": true,
+          "aviso_medico": true,
+          "cta": true,
+          "faq": true,
+          "fuentes": true,
+          "fecha_visible": true,
+          "respuesta_directa_palabras": 27,
+          "citabilidad": 61,
+          "secciones": 7,
+          "h2": [
+            "¿Ortopedista y traumatólogo son lo mismo?",
+            "¿Y el cirujano de columna?",
+            "¿Qué médico trata la ciática?",
+            "¿Cuándo buscar atención urgente?",
+            "Preguntas frecuentes",
+            "Lecturas relacionadas",
+            "Fuentes y alcance"
+          ],
+          "problemas": []
+        },
+        "movil_375x812": {
+          "alto": 2385,
+          "pantallas": 2.94,
+          "ancho": 375,
+          "desborde": false
+        },
+        "escritorio_1440": {
+          "ancho": 1440,
+          "desborde": false,
+          "imagen_cargada": true
+        },
+        "geo_score_interno_preliminar": {
+          "total": 88,
+          "maximo": 100,
+          "no_es_metrica_de_google": true,
+          "criterios": {
+            "intencion_keywords": 9,
+            "precision_medica": 13,
+            "eeat": 12,
+            "on_page": 10,
+            "geo_citabilidad": 13,
+            "tablas": 10,
+            "enlaces": 9,
+            "schema": 8,
+            "tecnico": 4
+          },
+          "limites": "Fuentes y render local comprobados; falta revisión médica posterior y verificación pública/validadores externos. Sin nuevo acceso a datos de Search Console."
+        }
+      },
+      "8_publicacion": {
+        "estado": "Preparado",
+        "cluster": "Blog existente, sin URL nueva",
+        "seguimiento": "Comparar a las 4 semanas desde la publicación con la base de este documento; no se solicitan cambios de indexación durante la validación."
+      }
+    },
+    {
+      "slug": "/blog/minima-invasion/",
+      "1_investigacion": {
+        "keyword": "¿Qué es la cirugía endoscópica de columna?",
+        "intencion": "informativa",
+        "serp": "Consultas verificadas el 14 dic; fuentes médicas y términos observados en resultados, sin inferir volumen. A2, A5 y A6 conservan H1 por instrucción expresa.",
+        "base_28_dias": {
+          "impresiones": 9,
+          "clics": 0,
+          "posicion": null
+        },
+        "canibalizacion": "Se conserva URL y se diferencia del pilar y artículos complementarios indicados por Claude."
+      },
+      "2_metadatos": {
+        "title": "Cirugía endoscópica de columna | Dr. Iván del Castillo",
+        "description": "Qué es la cirugía endoscópica de columna y cómo se compara con la microdiscectomía para una hernia lumbar. Conoce sus límites, riesgos y preguntas clave.",
+        "h1": "¿Qué es la cirugía endoscópica de columna?",
+        "canonical": "https://drcolumnavertebral.com/blog/minima-invasion/",
+        "datePublished": "2026-11-02",
+        "dateModified": "2026-12-14"
+      },
+      "3_articulo": {
+        "archivo": "blog/minima-invasion/index.html",
+        "html_main": "<main class=\"blog-post-page phase-a-blog\" id=\"contenido\" tabindex=\"-1\"><section class=\"page-head wrap has-hero\"><nav class=\"breadcrumbs\" aria-label=\"Ubicación\"><ol><li><a href=\"/dr-ivan-del-castillo/\">Inicio</a></li><li><a href=\"/dr-ivan-del-castillo/blog/\">Blog</a></li><li><span aria-current=\"page\">Artículo</span></li></ol></nav><h1>¿Qué es la cirugía endoscópica de columna?</h1><p class=\"lead\">La cirugía endoscópica de columna usa una cámara y pequeños instrumentos para acceder a la zona que se va a tratar. En una discectomía endoscópica se retira material de una hernia lumbar que comprime un nervio. Se diferencia de la microdiscectomía por la forma de acceso y visualización; ninguna técnica es adecuada para todos los casos.</p><ul class=\"post-meta\"><li><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/></svg>2 de noviembre de 2026</li><li><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>Lectura de 2 min</li><li><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 13.5 13.5 20a2 2 0 0 1-2.8 0L3 12.3V3h9.3l7.7 7.7a2 2 0 0 1 0 2.8Z\"/><circle cx=\"7.5\" cy=\"7.5\" r=\"1.5\"/></svg>Procedimientos</li></ul><p class=\"post-note post-reviewed\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z\"/><path d=\"m9 12 2 2 4-4\"/></svg>Revisado por el Dr. Iván del Castillo Vergara</p><p class=\"post-updated\">Actualizado el 14 de diciembre de 2026</p><figure class=\"post-hero\"><img src=\"/dr-ivan-del-castillo/assets/procedimiento-editorial.svg?v=2\" alt=\"Ilustración de un estudio de columna en pantalla\" width=\"640\" height=\"400\" fetchpriority=\"high\"></figure></section><article class=\"wrap prose\"><section><h2>¿En qué se diferencia de la microdiscectomía?</h2><p>Ambas pueden retirar el fragmento de una hernia lumbar que comprime una raíz nerviosa. Esta comparación se refiere a discectomía lumbar, no a todas las operaciones de columna.</p><div class=\"article-table compare-table\" role=\"region\" aria-label=\"Comparación: Cirugía endoscópica frente a microdiscectomía\" tabindex=\"0\"><table><caption>Cirugía endoscópica frente a microdiscectomía</caption><thead><tr><th scope=\"col\">Aspecto</th><th scope=\"col\">Endoscópica</th><th scope=\"col\">Microdiscectomía</th></tr></thead><tbody><tr><th scope=\"row\">Cómo se ve el interior</th><td>Cámara mediante un endoscopio</td><td>Microscopio a través de una incisión pequeña</td></tr><tr><th scope=\"row\">Tamaño de la incisión</th><td>Muy pequeña</td><td>Pequeña</td></tr><tr><th scope=\"row\">Resultados en dolor de pierna</th><td>No inferior al año en el ensayo citado (BMJ, 2022)</td><td>Fue el tratamiento de comparación del ensayo</td></tr></tbody></table></div><p>El <a href=\"https://pubmed.ncbi.nlm.nih.gov/35190388/\" target=\"_blank\" rel=\"noopener noreferrer\">ensayo de Gadjradj y colaboradores (BMJ, 2022)</a> encontró que la discectomía endoscópica transforaminal no fue inferior a la microdiscectomía abierta para reducir el dolor de pierna al año. El resultado corresponde a pacientes seleccionados con hernia lumbar; no garantiza el resultado individual.</p></section><section><h2>¿Cuándo puede considerarse?</h2><p>Puede valorarse si una hernia lumbar explica los síntomas y no mejora con el manejo sin cirugía. La ubicación de la hernia, la anatomía y la experiencia del equipo influyen en la elección. No basta con preferir una incisión pequeña.</p></section><section><h2>¿Toda mínima invasión es endoscopia?</h2><p>No. «Mínima invasión» agrupa distintos accesos; la endoscopia es uno de ellos. Consulta la página de <a href=\"/dr-ivan-del-castillo/procedimientos/minima-invasion/\">cirugía de mínima invasión</a> para entender el enfoque general.</p></section><section><h2>¿Qué riesgos y límites debo conocer?</h2><p>Puede haber lesión nerviosa, infección, desgarro de la cubierta de los nervios o persistencia de síntomas. Algunas hernias o problemas en varios niveles requieren otro acceso. Pregunta qué se tratará, por qué se elige esa técnica y qué alternativas tienes.</p></section><section><h2>¿Cuándo no esperar una consulta programada?</h2><p>La pérdida del control de orina o evacuaciones, la falta de sensibilidad genital o una debilidad que progresa requieren valoración urgente.</p></section><section class=\"sources\"><h2>Fuentes y alcance</h2><p>Texto educativo de la redacción del sitio. Fuentes consultadas el 14 de diciembre de 2026; no ofrece indicaciones personalizadas.</p><ul><li><a href=\"https://www.orthoinfo.org/es/bodypart/back/endoscopic-diskectomy/\" target=\"_blank\" rel=\"noopener noreferrer\">AAOS: discectomía endoscópica</a></li><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/35190388/\" target=\"_blank\" rel=\"noopener noreferrer\">Gadjradj y col., ensayo de endoscopia frente a microdiscectomía, BMJ 2022</a></li></ul></section><details class=\"medical-disclaimer\"><summary class=\"medical-disclaimer-title\" id=\"aviso-medico-titulo\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 2 20h20L12 3Z\"/><path d=\"M12 10v4M12 17h.01\"/></svg>Aviso médico<span class=\"medical-disclaimer-toggle\" aria-hidden=\"true\"></span></summary><div class=\"medical-disclaimer-body\"><p>La información de este artículo es educativa y no sustituye una consulta, un diagnóstico ni un tratamiento médico. Cada caso es distinto: no inicies, suspendas ni cambies un tratamiento sin hablarlo con tu médico.</p><p>Si tienes debilidad que avanza, pérdida del control de la orina o las evacuaciones, falta de sensibilidad en la zona genital o un dolor intenso tras un accidente, acude a urgencias o llama al 911.</p></div></details><aside class=\"post-cta\"><span class=\"post-cta-ico\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 3v5a4 4 0 0 0 8 0V3\"/><path d=\"M9 12v2.5a5.5 5.5 0 0 0 11 0V12\"/><circle cx=\"20\" cy=\"10\" r=\"2\"/></svg></span><div><p class=\"post-cta-title\">¿Quieres revisar tu caso con el Dr. Iván?</p><p>Agenda una primera consulta para resolver tus dudas y definir los siguientes pasos.</p><a class=\"button\" href=\"/dr-ivan-del-castillo/primera-consulta/\" data-section=\"solicitar-cita\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4\"/></svg>Solicitar primera consulta</a></div></aside><a href=\"/dr-ivan-del-castillo/blog/\">Volver al blog</a></article></main>"
+      },
+      "4_enlaces": {
+        "salientes": [
+          {
+            "destino": "https://pubmed.ncbi.nlm.nih.gov/35190388/",
+            "anchor": "ensayo de Gadjradj y colaboradores (BMJ, 2022)",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "/procedimientos/minima-invasion/",
+            "anchor": "cirugía de mínima invasión",
+            "tipo": "interno"
+          },
+          {
+            "destino": "https://www.orthoinfo.org/es/bodypart/back/endoscopic-diskectomy/",
+            "anchor": "AAOS: discectomía endoscópica",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "https://pubmed.ncbi.nlm.nih.gov/35190388/",
+            "anchor": "Gadjradj y col., ensayo de endoscopia frente a microdiscectomía, BMJ 2022",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "/primera-consulta/",
+            "anchor": "Solicitar primera consulta",
+            "tipo": "interno"
+          },
+          {
+            "destino": "/blog/",
+            "anchor": "Volver al blog",
+            "tipo": "interno"
+          }
+        ],
+        "entrantes": [
+          {
+            "origen": "blog/cirugia-minima-invasion-recuperacion/index.html",
+            "antes": "Cirugía de mínima invasión: preguntas antes de elegir",
+            "destino": "/dr-ivan-del-castillo/blog/minima-invasion/",
+            "anchor": "Cirugía endoscópica de columna: qué es y en qué se diferencia"
+          },
+          {
+            "origen": "blog/cirugia-lumbar-hernia-l4-l5/index.html",
+            "antes": "Cirugía de mínima invasión: preguntas antes de elegir",
+            "destino": "/dr-ivan-del-castillo/blog/minima-invasion/",
+            "anchor": "Cirugía endoscópica de columna: qué es y en qué se diferencia"
+          }
+        ]
+      },
+      "5_schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#website",
+            "name": "Dr. Iván del Castillo",
+            "url": "https://anniefilio.github.io/dr-ivan-del-castillo/",
+            "inLanguage": "es-MX"
+          },
+          {
+            "@type": [
+              "BlogPosting",
+              "MedicalWebPage"
+            ],
+            "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/blog/minima-invasion/#page",
+            "url": "https://anniefilio.github.io/dr-ivan-del-castillo/blog/minima-invasion/",
+            "name": "Cirugía endoscópica de columna | Dr. Iván del Castillo",
+            "description": "Qué es la cirugía endoscópica de columna y cómo se compara con la microdiscectomía para una hernia lumbar. Conoce sus límites, riesgos y preguntas clave.",
+            "inLanguage": "es-MX",
+            "isPartOf": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#website"
+            },
+            "headline": "¿Qué es la cirugía endoscópica de columna?",
+            "datePublished": "2026-11-02",
+            "dateModified": "2026-12-14",
+            "author": {
+              "@type": "Organization",
+              "name": "Redacción editorial del sitio",
+              "url": "https://anniefilio.github.io/dr-ivan-del-castillo/"
+            },
+            "image": "https://anniefilio.github.io/dr-ivan-del-castillo/assets/procedimiento-editorial.svg",
+            "about": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#doctor"
+            },
+            "reviewedBy": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#doctor"
+            },
+            "citation": [
+              "https://pubmed.ncbi.nlm.nih.gov/35190388/",
+              "https://www.orthoinfo.org/es/bodypart/back/endoscopic-diskectomy/"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#doctor",
+            "name": "Iván del Castillo Vergara",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Ortopedista y traumatólogo con alta especialidad en columna vertebral",
+            "url": "https://anniefilio.github.io/dr-ivan-del-castillo/perfil-profesional/",
+            "image": "https://anniefilio.github.io/dr-ivan-del-castillo/assets/retrato.webp",
+            "knowsAbout": [
+              "Ortopedia",
+              "Traumatología",
+              "Columna vertebral",
+              "Segunda opinión de columna"
+            ],
+            "memberOf": {
+              "@type": "Organization",
+              "name": "EUROSPINE",
+              "url": "https://www.eurospine.org/"
+            },
+            "workLocation": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#consultorio"
+            },
+            "sameAs": [
+              "https://www.doctoralia.com.mx/perfil/ivan-del-castillo-vergara",
+              "https://www.instagram.com/dr.ivandelcastillo/",
+              "https://www.facebook.com/profile.php?id=100064074638006"
+            ]
+          }
+        ]
+      },
+      "6_recursos": {
+        "imagen_existente": "/dr-ivan-del-castillo/assets/procedimiento-editorial.svg",
+        "alt": "Ilustración de un estudio de columna en pantalla",
+        "width": 640,
+        "height": 400,
+        "nota": "Se conserva la ilustración del tema, sin nuevos assets ni imágenes médicas generadas."
+      },
+      "7_validacion": {
+        "revision_medica": "Actualización autorizada para publicar por Annie; revisión posterior del Dr. en la herramienta privada. Sin atribuir una nueva fecha de aprobación.",
+        "pendiente": "Publicar y comprobar el HTML público; sin cambios de indexación.",
+        "geo_score": "No asignado: no se inventa una evaluación antes de comprobar el resultado.",
+        "auditoria_local": {
+          "url": "https://drcolumnavertebral.com/blog/minima-invasion/",
+          "status": 200,
+          "tipo": "Artículo",
+          "main_class": "blog-post-page phase-a-blog",
+          "title": "Cirugía endoscópica de columna | Dr. Iván del Castillo",
+          "description": "Qué es la cirugía endoscópica de columna y cómo se compara con la microdiscectomía para una hernia lumbar. Conoce sus límites, riesgos y preguntas clave.",
+          "h1": "¿Qué es la cirugía endoscópica de columna?",
+          "canonical": "https://drcolumnavertebral.com/blog/minima-invasion/",
+          "robots": "max-image-preview:large",
+          "x_robots": "",
+          "schema": [
+            "BlogPosting",
+            "MedicalWebPage",
+            "Organization",
+            "Person",
+            "WebSite"
+          ],
+          "schema_ids": [
+            "https://drcolumnavertebral.com/#doctor",
+            "https://drcolumnavertebral.com/#website",
+            "https://drcolumnavertebral.com/blog/minima-invasion/#page"
+          ],
+          "palabras": 496,
+          "enlaces_internos": 63,
+          "tablas": 1,
+          "tablas_con_caption_o_thead": 1,
+          "th_scope": 6,
+          "revisado": true,
+          "aviso_medico": true,
+          "cta": true,
+          "faq": false,
+          "fuentes": true,
+          "fecha_visible": true,
+          "respuesta_directa_palabras": 56,
+          "citabilidad": 63,
+          "secciones": 7,
+          "h2": [
+            "¿En qué se diferencia de la microdiscectomía?",
+            "¿Cuándo puede considerarse?",
+            "¿Toda mínima invasión es endoscopia?",
+            "¿Qué riesgos y límites debo conocer?",
+            "¿Cuándo no esperar una consulta programada?",
+            "Fuentes y alcance"
+          ],
+          "problemas": []
+        },
+        "movil_375x812": {
+          "alto": 2484,
+          "pantallas": 3.06,
+          "ancho": 375,
+          "desborde": false
+        },
+        "escritorio_1440": {
+          "ancho": 1440,
+          "desborde": false,
+          "imagen_cargada": true
+        },
+        "geo_score_interno_preliminar": {
+          "total": 88,
+          "maximo": 100,
+          "no_es_metrica_de_google": true,
+          "criterios": {
+            "intencion_keywords": 9,
+            "precision_medica": 13,
+            "eeat": 12,
+            "on_page": 10,
+            "geo_citabilidad": 13,
+            "tablas": 10,
+            "enlaces": 9,
+            "schema": 8,
+            "tecnico": 4
+          },
+          "limites": "Fuentes y render local comprobados; falta revisión médica posterior y verificación pública/validadores externos. Sin nuevo acceso a datos de Search Console."
+        }
+      },
+      "8_publicacion": {
+        "estado": "Preparado",
+        "cluster": "Blog existente, sin URL nueva",
+        "seguimiento": "Comparar a las 4 semanas desde la publicación con la base de este documento; no se solicitan cambios de indexación durante la validación."
+      }
+    },
+    {
+      "slug": "/blog/hernia-de-disco/",
+      "1_investigacion": {
+        "keyword": "Protrusión y extrusión discal: diferencias",
+        "intencion": "comparativa",
+        "serp": "Consultas verificadas el 14 dic; fuentes médicas y términos observados en resultados, sin inferir volumen. A2, A5 y A6 conservan H1 por instrucción expresa.",
+        "base_28_dias": {
+          "impresiones": 39,
+          "clics": 0,
+          "posicion": 33.8
+        },
+        "canibalizacion": "Se conserva URL y se diferencia del pilar y artículos complementarios indicados por Claude."
+      },
+      "2_metadatos": {
+        "title": "Protrusión y extrusión discal | Dr. Iván del Castillo",
+        "description": "Diferencias entre protrusión y extrusión discal en una resonancia: qué describen, cómo se relacionan con los síntomas y por qué no deciden por sí solas operar.",
+        "h1": "Protrusión y extrusión discal: diferencias",
+        "canonical": "https://drcolumnavertebral.com/blog/hernia-de-disco/",
+        "datePublished": "2026-11-02",
+        "dateModified": "2026-12-14"
+      },
+      "3_articulo": {
+        "archivo": "blog/hernia-de-disco/index.html",
+        "html_main": "<main class=\"blog-post-page phase-a-blog\" id=\"contenido\" tabindex=\"-1\"><section class=\"page-head wrap has-hero\"><nav class=\"breadcrumbs\" aria-label=\"Ubicación\"><ol><li><a href=\"/dr-ivan-del-castillo/\">Inicio</a></li><li><a href=\"/dr-ivan-del-castillo/blog/\">Blog</a></li><li><span aria-current=\"page\">Artículo</span></li></ol></nav><h1>Protrusión y extrusión discal: diferencias</h1><p class=\"lead\">Protrusión y extrusión discal describen la forma del material que sobresale de un disco en una resonancia. Se diferencian por su forma y continuidad con el disco. Ninguna palabra del reporte determina por sí sola la gravedad: el tratamiento se decide con los síntomas y la exploración.</p><ul class=\"post-meta\"><li><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/></svg>2 de noviembre de 2026</li><li><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>Lectura de 2 min</li><li><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 13.5 13.5 20a2 2 0 0 1-2.8 0L3 12.3V3h9.3l7.7 7.7a2 2 0 0 1 0 2.8Z\"/><circle cx=\"7.5\" cy=\"7.5\" r=\"1.5\"/></svg>Decisiones</li></ul><p class=\"post-note post-reviewed\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z\"/><path d=\"m9 12 2 2 4-4\"/></svg>Revisado por el Dr. Iván del Castillo Vergara</p><p class=\"post-updated\">Actualizado el 14 de diciembre de 2026</p><figure class=\"post-hero\"><img src=\"/dr-ivan-del-castillo/assets/disco-guia.svg?v=5\" alt=\"Ilustración de discos intervertebrales\" width=\"640\" height=\"400\" fetchpriority=\"high\"></figure></section><article class=\"wrap prose\"><section><h2>¿Cuál es la diferencia entre protrusión y extrusión?</h2><p>Ambas son formas de hernia discal. La <a href=\"https://pubmed.ncbi.nlm.nih.gov/24768732/\" target=\"_blank\" rel=\"noopener noreferrer\">nomenclatura de Fardon y colaboradores</a> distingue su forma y continuidad, no el dolor que producen.</p><div class=\"article-table compare-table\" role=\"region\" aria-label=\"Comparación: Protrusión frente a extrusión del disco\" tabindex=\"0\"><table><caption>Protrusión frente a extrusión del disco</caption><thead><tr><th scope=\"col\">Aspecto</th><th scope=\"col\">Protrusión</th><th scope=\"col\">Extrusión</th></tr></thead><tbody><tr><th scope=\"row\">Qué es</th><td>Material que sobresale con una base más ancha</td><td>Material más ancho que su base en algún plano, o sin continuidad con el disco</td></tr><tr><th scope=\"row\">Relación con los síntomas</th><td>Puede aparecer sin dolor; debe coincidir con tus síntomas</td><td>Puede afectar un nervio, pero el nombre no indica cuánto duele</td></tr></tbody></table></div><p>Un fragmento separado del disco se llama secuestro. Migración significa desplazamiento; no es lo mismo. La gravedad depende de los síntomas y de qué estructura se afecta.</p></section><section><h2>¿Protrusión o extrusión significa cirugía?</h2><p>No. La decisión depende de los síntomas, la exploración y la respuesta al tratamiento. Para la pregunta de operar o esperar, lee <a href=\"/dr-ivan-del-castillo/blog/que-pasa-si-no-me-opero-hernia/\">qué pasa si no me opero una hernia discal</a>.</p></section><section><h2>¿Qué cambia si el disco es cervical o lumbar?</h2><p>Si se considera retirar material del disco, el objetivo y el acceso dependen de la región.</p><div class=\"article-table compare-table\" role=\"region\" aria-label=\"Comparación: Discectomía cervical frente a lumbar\" tabindex=\"0\"><table><caption>Discectomía cervical frente a lumbar</caption><thead><tr><th scope=\"col\">Aspecto</th><th scope=\"col\">Cervical</th><th scope=\"col\">Lumbar</th></tr></thead><tbody><tr><th scope=\"row\">Por dónde se entra</th><td>Habitualmente por el frente del cuello</td><td>Habitualmente por la espalda</td></tr><tr><th scope=\"row\">Qué se retira</th><td>Disco que comprime un nervio o la médula</td><td>Fragmento que comprime el nervio</td></tr><tr><th scope=\"row\">Qué se pone después</th><td>Injerto o implante de fusión, o prótesis según el caso</td><td>Habitualmente sin implante</td></tr><tr><th scope=\"row\">Síntomas que busca aliviar</th><td>Síntomas del brazo o de compresión medular</td><td>Síntomas de la pierna (ciática)</td></tr></tbody></table></div><p>Son opciones habituales, no un plan individual. La <a href=\"/dr-ivan-del-castillo/cirujano-hernia-discal-cdmx/\">valoración de hernia discal</a> ayuda a relacionar el reporte con tus síntomas.</p></section><section><h2>¿Qué síntomas requieren atención urgente?</h2><p>Acude a urgencias ante debilidad que aumenta, pérdida del control de orina o evacuaciones, o falta de sensibilidad en la zona genital.</p></section><section class=\"sources\"><h2>Fuentes y alcance</h2><p>Texto educativo de la redacción del sitio. Fuentes consultadas el 14 de diciembre de 2026; no ofrece indicaciones personalizadas.</p><ul><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/24768732/\" target=\"_blank\" rel=\"noopener noreferrer\">Fardon y col., nomenclatura del disco lumbar 2.0, Spine Journal 2014</a></li><li><a href=\"https://www.aans.org/patients/conditions-treatments/herniated-disc/\" target=\"_blank\" rel=\"noopener noreferrer\">AANS: hernia discal</a></li><li><a href=\"https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-surgical-treatment-options/\" target=\"_blank\" rel=\"noopener noreferrer\">AAOS: cirugía para radiculopatía cervical</a></li></ul></section><details class=\"medical-disclaimer\"><summary class=\"medical-disclaimer-title\" id=\"aviso-medico-titulo\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 2 20h20L12 3Z\"/><path d=\"M12 10v4M12 17h.01\"/></svg>Aviso médico<span class=\"medical-disclaimer-toggle\" aria-hidden=\"true\"></span></summary><div class=\"medical-disclaimer-body\"><p>La información de este artículo es educativa y no sustituye una consulta, un diagnóstico ni un tratamiento médico. Cada caso es distinto: no inicies, suspendas ni cambies un tratamiento sin hablarlo con tu médico.</p><p>Si tienes debilidad que avanza, pérdida del control de la orina o las evacuaciones, falta de sensibilidad en la zona genital o un dolor intenso tras un accidente, acude a urgencias o llama al 911.</p></div></details><aside class=\"post-cta\"><span class=\"post-cta-ico\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 3v5a4 4 0 0 0 8 0V3\"/><path d=\"M9 12v2.5a5.5 5.5 0 0 0 11 0V12\"/><circle cx=\"20\" cy=\"10\" r=\"2\"/></svg></span><div><p class=\"post-cta-title\">¿Quieres revisar tu caso con el Dr. Iván?</p><p>Agenda una primera consulta para resolver tus dudas y definir los siguientes pasos.</p><a class=\"button\" href=\"/dr-ivan-del-castillo/primera-consulta/\" data-section=\"solicitar-cita\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4\"/></svg>Solicitar primera consulta</a></div></aside><a href=\"/dr-ivan-del-castillo/blog/\">Volver al blog</a></article></main>"
+      },
+      "4_enlaces": {
+        "salientes": [
+          {
+            "destino": "https://pubmed.ncbi.nlm.nih.gov/24768732/",
+            "anchor": "nomenclatura de Fardon y colaboradores",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "/blog/que-pasa-si-no-me-opero-hernia/",
+            "anchor": "qué pasa si no me opero una hernia discal",
+            "tipo": "interno"
+          },
+          {
+            "destino": "/cirujano-hernia-discal-cdmx/",
+            "anchor": "valoración de hernia discal",
+            "tipo": "interno"
+          },
+          {
+            "destino": "https://pubmed.ncbi.nlm.nih.gov/24768732/",
+            "anchor": "Fardon y col., nomenclatura del disco lumbar 2.0, Spine Journal 2014",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "https://www.aans.org/patients/conditions-treatments/herniated-disc/",
+            "anchor": "AANS: hernia discal",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-surgical-treatment-options/",
+            "anchor": "AAOS: cirugía para radiculopatía cervical",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "/primera-consulta/",
+            "anchor": "Solicitar primera consulta",
+            "tipo": "interno"
+          },
+          {
+            "destino": "/blog/",
+            "anchor": "Volver al blog",
+            "tipo": "interno"
+          }
+        ],
+        "entrantes": [
+          {
+            "origen": "columna/hernia-de-disco-ciatica-y-radiculopatia/index.html",
+            "antes": "Hernia discal, ciática y radiculopatía",
+            "destino": "/dr-ivan-del-castillo/blog/hernia-de-disco/",
+            "anchor": "Protrusión y extrusión discal"
+          },
+          {
+            "origen": "blog/quedar-paralitico-hernia-cirugia-columna/index.html",
+            "antes": "Hernia discal",
+            "destino": "/dr-ivan-del-castillo/blog/hernia-de-disco/",
+            "anchor": "Protrusión y extrusión discal"
+          },
+          {
+            "origen": "blog/dolor-espalda-lado-izquierdo-o-derecho/index.html",
+            "antes": "hernia discal",
+            "destino": "/dr-ivan-del-castillo/blog/hernia-de-disco/",
+            "anchor": "protrusión y extrusión discal"
+          },
+          {
+            "origen": "blog/ciatica-que-no-se-quita/index.html",
+            "antes": "hernia discal",
+            "destino": "/dr-ivan-del-castillo/blog/hernia-de-disco/",
+            "anchor": "protrusión y extrusión discal"
+          },
+          {
+            "origen": "blog/que-pasa-si-no-me-opero-hernia/index.html",
+            "antes": "Hernia discal",
+            "destino": "/dr-ivan-del-castillo/blog/hernia-de-disco/",
+            "anchor": "Protrusión y extrusión discal"
+          }
+        ]
+      },
+      "5_schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#website",
+            "name": "Dr. Iván del Castillo",
+            "url": "https://anniefilio.github.io/dr-ivan-del-castillo/",
+            "inLanguage": "es-MX"
+          },
+          {
+            "@type": [
+              "BlogPosting",
+              "MedicalWebPage"
+            ],
+            "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/blog/hernia-de-disco/#page",
+            "url": "https://anniefilio.github.io/dr-ivan-del-castillo/blog/hernia-de-disco/",
+            "name": "Protrusión y extrusión discal | Dr. Iván del Castillo",
+            "description": "Diferencias entre protrusión y extrusión discal en una resonancia: qué describen, cómo se relacionan con los síntomas y por qué no deciden por sí solas operar.",
+            "inLanguage": "es-MX",
+            "isPartOf": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#website"
+            },
+            "headline": "Protrusión y extrusión discal: diferencias",
+            "datePublished": "2026-11-02",
+            "dateModified": "2026-12-14",
+            "author": {
+              "@type": "Organization",
+              "name": "Redacción editorial del sitio",
+              "url": "https://anniefilio.github.io/dr-ivan-del-castillo/"
+            },
+            "image": "https://anniefilio.github.io/dr-ivan-del-castillo/assets/disco-guia.svg",
+            "about": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#doctor"
+            },
+            "reviewedBy": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#doctor"
+            },
+            "citation": [
+              "https://pubmed.ncbi.nlm.nih.gov/24768732/",
+              "https://www.aans.org/patients/conditions-treatments/herniated-disc/",
+              "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-surgical-treatment-options/"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#doctor",
+            "name": "Iván del Castillo Vergara",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Ortopedista y traumatólogo con alta especialidad en columna vertebral",
+            "url": "https://anniefilio.github.io/dr-ivan-del-castillo/perfil-profesional/",
+            "image": "https://anniefilio.github.io/dr-ivan-del-castillo/assets/retrato.webp",
+            "knowsAbout": [
+              "Ortopedia",
+              "Traumatología",
+              "Columna vertebral",
+              "Segunda opinión de columna"
+            ],
+            "memberOf": {
+              "@type": "Organization",
+              "name": "EUROSPINE",
+              "url": "https://www.eurospine.org/"
+            },
+            "workLocation": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#consultorio"
+            },
+            "sameAs": [
+              "https://www.doctoralia.com.mx/perfil/ivan-del-castillo-vergara",
+              "https://www.instagram.com/dr.ivandelcastillo/",
+              "https://www.facebook.com/profile.php?id=100064074638006"
+            ]
+          }
+        ]
+      },
+      "6_recursos": {
+        "imagen_existente": "/dr-ivan-del-castillo/assets/disco-guia.svg",
+        "alt": "Ilustración de discos intervertebrales",
+        "width": 640,
+        "height": 400,
+        "nota": "Se conserva la ilustración del tema, sin nuevos assets ni imágenes médicas generadas."
+      },
+      "7_validacion": {
+        "revision_medica": "Actualización autorizada para publicar por Annie; revisión posterior del Dr. en la herramienta privada. Sin atribuir una nueva fecha de aprobación.",
+        "pendiente": "Publicar y comprobar el HTML público; sin cambios de indexación.",
+        "geo_score": "No asignado: no se inventa una evaluación antes de comprobar el resultado.",
+        "auditoria_local": {
+          "url": "https://drcolumnavertebral.com/blog/hernia-de-disco/",
+          "status": 200,
+          "tipo": "Artículo",
+          "main_class": "blog-post-page phase-a-blog",
+          "title": "Protrusión y extrusión discal | Dr. Iván del Castillo",
+          "description": "Diferencias entre protrusión y extrusión discal en una resonancia: qué describen, cómo se relacionan con los síntomas y por qué no deciden por sí solas operar.",
+          "h1": "Protrusión y extrusión discal: diferencias",
+          "canonical": "https://drcolumnavertebral.com/blog/hernia-de-disco/",
+          "robots": "max-image-preview:large",
+          "x_robots": "",
+          "schema": [
+            "BlogPosting",
+            "MedicalWebPage",
+            "Organization",
+            "Person",
+            "WebSite"
+          ],
+          "schema_ids": [
+            "https://drcolumnavertebral.com/#doctor",
+            "https://drcolumnavertebral.com/#website",
+            "https://drcolumnavertebral.com/blog/hernia-de-disco/#page"
+          ],
+          "palabras": 507,
+          "enlaces_internos": 64,
+          "tablas": 2,
+          "tablas_con_caption_o_thead": 2,
+          "th_scope": 12,
+          "revisado": true,
+          "aviso_medico": true,
+          "cta": true,
+          "faq": false,
+          "fuentes": true,
+          "fecha_visible": true,
+          "respuesta_directa_palabras": 47,
+          "citabilidad": 55,
+          "secciones": 6,
+          "h2": [
+            "¿Cuál es la diferencia entre protrusión y extrusión?",
+            "¿Protrusión o extrusión significa cirugía?",
+            "¿Qué cambia si el disco es cervical o lumbar?",
+            "¿Qué síntomas requieren atención urgente?",
+            "Fuentes y alcance"
+          ],
+          "problemas": []
+        },
+        "movil_375x812": {
+          "alto": 2422,
+          "pantallas": 2.98,
+          "ancho": 375,
+          "desborde": false
+        },
+        "escritorio_1440": {
+          "ancho": 1440,
+          "desborde": false,
+          "imagen_cargada": true
+        },
+        "geo_score_interno_preliminar": {
+          "total": 88,
+          "maximo": 100,
+          "no_es_metrica_de_google": true,
+          "criterios": {
+            "intencion_keywords": 9,
+            "precision_medica": 13,
+            "eeat": 12,
+            "on_page": 10,
+            "geo_citabilidad": 13,
+            "tablas": 10,
+            "enlaces": 9,
+            "schema": 8,
+            "tecnico": 4
+          },
+          "limites": "Fuentes y render local comprobados; falta revisión médica posterior y verificación pública/validadores externos. Sin nuevo acceso a datos de Search Console."
+        }
+      },
+      "8_publicacion": {
+        "estado": "Preparado",
+        "cluster": "Blog existente, sin URL nueva",
+        "seguimiento": "Comparar a las 4 semanas desde la publicación con la base de este documento; no se solicitan cambios de indexación durante la validación."
+      }
+    },
+    {
+      "slug": "/blog/fusion-cervical-anterior/",
+      "1_investigacion": {
+        "keyword": "Fusión cervical anterior: ¿qué es una ACDF?",
+        "intencion": "informativa",
+        "serp": "Consultas verificadas el 14 dic; fuentes médicas y términos observados en resultados, sin inferir volumen. A2, A5 y A6 conservan H1 por instrucción expresa.",
+        "base_28_dias": {
+          "impresiones": 18,
+          "clics": 0,
+          "posicion": 21.9
+        },
+        "canibalizacion": "Se conserva URL y se diferencia del pilar y artículos complementarios indicados por Claude."
+      },
+      "2_metadatos": {
+        "title": "Fusión cervical anterior (ACDF) | Dr. Iván del Castillo",
+        "description": "Qué es la fusión cervical anterior o ACDF, cuándo se considera, sus pasos y riesgos del acceso por el cuello y señales que requieren atención urgente.",
+        "h1": "Fusión cervical anterior: ¿qué es una ACDF?",
+        "canonical": "https://drcolumnavertebral.com/blog/fusion-cervical-anterior/",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-14"
+      },
+      "3_articulo": {
+        "archivo": "blog/fusion-cervical-anterior/index.html",
+        "html_main": "<main class=\"blog-post-page phase-a-blog\" id=\"contenido\" tabindex=\"-1\"><section class=\"page-head wrap has-hero\"><nav class=\"breadcrumbs\" aria-label=\"Ubicación\"><ol><li><a href=\"/dr-ivan-del-castillo/\">Inicio</a></li><li><a href=\"/dr-ivan-del-castillo/blog/\">Blog</a></li><li><span aria-current=\"page\">Artículo</span></li></ol></nav><h1>Fusión cervical anterior: ¿qué es una ACDF?</h1><p class=\"lead\">La discectomía y fusión cervical anterior, o ACDF, es una operación que se realiza por la parte delantera del cuello. El cirujano retira el disco que contribuye a comprimir un nervio o la médula. Después coloca un injerto o espaciador para favorecer que se unan las vértebras.</p><ul class=\"post-meta\"><li><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/></svg>2 de diciembre de 2026</li><li><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>Lectura de 3 min</li><li><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 13.5 13.5 20a2 2 0 0 1-2.8 0L3 12.3V3h9.3l7.7 7.7a2 2 0 0 1 0 2.8Z\"/><circle cx=\"7.5\" cy=\"7.5\" r=\"1.5\"/></svg>Cirugía de columna</li></ul><p class=\"post-note post-reviewed\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z\"/><path d=\"m9 12 2 2 4-4\"/></svg>Revisado por el Dr. Iván del Castillo Vergara</p><p class=\"post-updated\">Actualizado el 14 de diciembre de 2026</p><figure class=\"post-hero\"><img src=\"/dr-ivan-del-castillo/assets/blog-cirugia-cervical.svg\" alt=\"Ilustración de vértebras cervicales con placa de fijación\" width=\"640\" height=\"400\" fetchpriority=\"high\"></figure></section><article class=\"wrap prose\"><section><h2>¿Cuándo se considera una ACDF?</h2><p>Puede considerarse si la compresión nerviosa causa síntomas persistentes pese al manejo sin cirugía. Si afecta la médula, requiere valoración específica. Deben coincidir síntomas, exploración e imágenes.</p></section><section><h2>¿Cómo se hace, paso a paso?</h2><p>Se accede al disco por delante del cuello. Estos son los pasos y sus objetivos:</p><div class=\"article-table compare-table\" role=\"region\" aria-label=\"Tabla comparativa\" tabindex=\"0\"><table><caption>Etapas de una fusión cervical anterior</caption><thead><tr><th scope=\"col\">Parte de la operación</th><th scope=\"col\">Qué busca</th></tr></thead><tbody><tr><th scope=\"row\">Retirar el disco</th><td>Liberar el nervio o la médula.</td></tr><tr><th scope=\"row\">Fusionar las vértebras</th><td>Estabilizar el nivel operado.</td></tr><tr><th scope=\"row\">Colocar placa o tornillos si se necesitan</th><td>Dar soporte mientras se consolida la unión.</td></tr></tbody></table></div><p>Pregunta qué nivel se operaría y qué síntoma se espera mejorar. Fuente: AAOS, en las referencias.</p></section><section><h2>¿Qué riesgos tiene el abordaje anterior?</h2><p>Incluye dificultad para tragar, cambios de voz, lesión del esófago o de estructuras nerviosas, problemas del implante y falta de unión ósea. También puede haber infección o sangrado. El equipo explicará el riesgo individual.</p></section><section><h2>¿Cuándo acudir a urgencias después de operarme?</h2><p>Busca atención urgente si tienes dificultad para respirar, hinchazón del cuello que aumenta o empeoramiento de la deglución o la voz asociado a problemas respiratorios. La <a href=\"https://www.cuh.nhs.uk/patient-information/post-operative-recovery-following-cervical-decompression-surgery/\" target=\"_blank\" rel=\"noopener noreferrer\">guía del NHS sobre cirugía cervical</a> explica estas alarmas. La debilidad nueva también requiere revisión urgente.</p></section><section><h2>Preguntas frecuentes</h2><h3>¿ACDF significa discectomía cervical anterior?</h3><p>Incluye retirar el disco y fusionar las vértebras del nivel tratado.</p><h3>¿Es lo mismo que una prótesis de disco?</h3><p>No. La fusión une el segmento; la prótesis busca conservar su movimiento.</p><h3>¿La unión ósea es inmediata?</h3><p>No. El injerto debe consolidarse; los implantes ofrecen soporte mientras tanto.</p><h3>¿Siempre elimina todos los síntomas?</h3><p>No. Depende del daño previo y del problema tratado; pueden persistir molestias.</p></section><section><h2>¿Dónde consultar recuperación y alternativas?</h2><p>Consulta la <a href=\"/dr-ivan-del-castillo/blog/recuperacion-fusion-cervical/\">recuperación tras una fusión cervical</a> y las <a href=\"/dr-ivan-del-castillo/blog/fusion-cervical-o-protesis/\">diferencias entre fusión cervical y prótesis</a>. También puedes leer sobre <a href=\"/dr-ivan-del-castillo/blog/protesis-disco-cervical/\">candidatos a prótesis de disco cervical</a>.</p></section><section class=\"sources\"><h2>Fuentes y alcance</h2><p>Texto educativo de la redacción del sitio. Fuentes consultadas el 14 de diciembre de 2026; no ofrece indicaciones personalizadas.</p><ul><li><a href=\"https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-surgical-treatment-options/\" target=\"_blank\" rel=\"noopener noreferrer\">AAOS: cirugía de radiculopatía cervical</a></li><li><a href=\"https://www.cuh.nhs.uk/patient-information/post-operative-recovery-following-cervical-decompression-surgery/\" target=\"_blank\" rel=\"noopener noreferrer\">Cambridge University Hospitals, NHS: señales de alarma tras cirugía cervical</a></li></ul></section><details class=\"medical-disclaimer\"><summary class=\"medical-disclaimer-title\" id=\"aviso-medico-titulo\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 2 20h20L12 3Z\"/><path d=\"M12 10v4M12 17h.01\"/></svg>Aviso médico<span class=\"medical-disclaimer-toggle\" aria-hidden=\"true\"></span></summary><div class=\"medical-disclaimer-body\"><p>La información de este artículo es educativa y no sustituye una consulta, un diagnóstico ni un tratamiento médico. Cada caso es distinto: no inicies, suspendas ni cambies un tratamiento sin hablarlo con tu médico.</p><p>Si tienes debilidad que avanza, pérdida del control de la orina o las evacuaciones, falta de sensibilidad en la zona genital o un dolor intenso tras un accidente, acude a urgencias o llama al 911.</p></div></details><aside class=\"post-cta\"><span class=\"post-cta-ico\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 3v5a4 4 0 0 0 8 0V3\"/><path d=\"M9 12v2.5a5.5 5.5 0 0 0 11 0V12\"/><circle cx=\"20\" cy=\"10\" r=\"2\"/></svg></span><div><p class=\"post-cta-title\">¿Quieres revisar tu caso con el Dr. Iván?</p><p>Agenda una primera consulta para resolver tus dudas y definir los siguientes pasos.</p><a class=\"button\" href=\"/dr-ivan-del-castillo/primera-consulta/\" data-section=\"solicitar-cita\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4\"/></svg>Solicitar primera consulta</a></div></aside><a href=\"/dr-ivan-del-castillo/blog/\">Volver al blog</a></article></main>"
+      },
+      "4_enlaces": {
+        "salientes": [
+          {
+            "destino": "https://www.cuh.nhs.uk/patient-information/post-operative-recovery-following-cervical-decompression-surgery/",
+            "anchor": "guía del NHS sobre cirugía cervical",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "/blog/recuperacion-fusion-cervical/",
+            "anchor": "recuperación tras una fusión cervical",
+            "tipo": "interno"
+          },
+          {
+            "destino": "/blog/fusion-cervical-o-protesis/",
+            "anchor": "diferencias entre fusión cervical y prótesis",
+            "tipo": "interno"
+          },
+          {
+            "destino": "/blog/protesis-disco-cervical/",
+            "anchor": "candidatos a prótesis de disco cervical",
+            "tipo": "interno"
+          },
+          {
+            "destino": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-surgical-treatment-options/",
+            "anchor": "AAOS: cirugía de radiculopatía cervical",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "https://www.cuh.nhs.uk/patient-information/post-operative-recovery-following-cervical-decompression-surgery/",
+            "anchor": "Cambridge University Hospitals, NHS: señales de alarma tras cirugía cervical",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "/primera-consulta/",
+            "anchor": "Solicitar primera consulta",
+            "tipo": "interno"
+          },
+          {
+            "destino": "/blog/",
+            "anchor": "Volver al blog",
+            "tipo": "interno"
+          }
+        ],
+        "entrantes": []
+      },
+      "5_schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#website",
+            "name": "Dr. Iván del Castillo",
+            "url": "https://anniefilio.github.io/dr-ivan-del-castillo/",
+            "inLanguage": "es-MX"
+          },
+          {
+            "@type": [
+              "BlogPosting",
+              "MedicalWebPage"
+            ],
+            "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/blog/fusion-cervical-anterior/#page",
+            "url": "https://anniefilio.github.io/dr-ivan-del-castillo/blog/fusion-cervical-anterior/",
+            "name": "Fusión cervical anterior (ACDF) | Dr. Iván del Castillo",
+            "description": "Qué es la fusión cervical anterior o ACDF, cuándo se considera, sus pasos y riesgos del acceso por el cuello y señales que requieren atención urgente.",
+            "inLanguage": "es-MX",
+            "isPartOf": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#website"
+            },
+            "headline": "Fusión cervical anterior: ¿qué es una ACDF?",
+            "datePublished": "2026-12-02",
+            "dateModified": "2026-12-14",
+            "author": {
+              "@type": "Organization",
+              "name": "Redacción editorial del sitio",
+              "url": "https://anniefilio.github.io/dr-ivan-del-castillo/"
+            },
+            "image": "https://anniefilio.github.io/dr-ivan-del-castillo/assets/blog-cirugia-cervical.svg",
+            "about": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#doctor"
+            },
+            "reviewedBy": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#doctor"
+            },
+            "citation": [
+              "https://www.cuh.nhs.uk/patient-information/post-operative-recovery-following-cervical-decompression-surgery/",
+              "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-surgical-treatment-options/"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#doctor",
+            "name": "Iván del Castillo Vergara",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Ortopedista y traumatólogo con alta especialidad en columna vertebral",
+            "url": "https://anniefilio.github.io/dr-ivan-del-castillo/perfil-profesional/",
+            "image": "https://anniefilio.github.io/dr-ivan-del-castillo/assets/retrato.webp",
+            "knowsAbout": [
+              "Ortopedia",
+              "Traumatología",
+              "Columna vertebral",
+              "Segunda opinión de columna"
+            ],
+            "memberOf": {
+              "@type": "Organization",
+              "name": "EUROSPINE",
+              "url": "https://www.eurospine.org/"
+            },
+            "workLocation": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#consultorio"
+            },
+            "sameAs": [
+              "https://www.doctoralia.com.mx/perfil/ivan-del-castillo-vergara",
+              "https://www.instagram.com/dr.ivandelcastillo/",
+              "https://www.facebook.com/profile.php?id=100064074638006"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/blog/fusion-cervical-anterior/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿ACDF significa discectomía cervical anterior?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Incluye retirar el disco y fusionar las vértebras del nivel tratado."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Es lo mismo que una prótesis de disco?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. La fusión une el segmento; la prótesis busca conservar su movimiento."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿La unión ósea es inmediata?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. El injerto debe consolidarse; los implantes ofrecen soporte mientras tanto."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Siempre elimina todos los síntomas?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Depende del daño previo y del problema tratado; pueden persistir molestias."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "6_recursos": {
+        "imagen_existente": "/dr-ivan-del-castillo/assets/blog-cirugia-cervical.svg",
+        "alt": "Ilustración de vértebras cervicales con placa de fijación",
+        "width": 640,
+        "height": 400,
+        "nota": "Se conserva la ilustración del tema, sin nuevos assets ni imágenes médicas generadas."
+      },
+      "7_validacion": {
+        "revision_medica": "Actualización autorizada para publicar por Annie; revisión posterior del Dr. en la herramienta privada. Sin atribuir una nueva fecha de aprobación.",
+        "pendiente": "Publicar y comprobar el HTML público; sin cambios de indexación.",
+        "geo_score": "No asignado: no se inventa una evaluación antes de comprobar el resultado.",
+        "auditoria_local": {
+          "url": "https://drcolumnavertebral.com/blog/fusion-cervical-anterior/",
+          "status": 200,
+          "tipo": "Artículo",
+          "main_class": "blog-post-page phase-a-blog",
+          "title": "Fusión cervical anterior (ACDF) | Dr. Iván del Castillo",
+          "description": "Qué es la fusión cervical anterior o ACDF, cuándo se considera, sus pasos y riesgos del acceso por el cuello y señales que requieren atención urgente.",
+          "h1": "Fusión cervical anterior: ¿qué es una ACDF?",
+          "canonical": "https://drcolumnavertebral.com/blog/fusion-cervical-anterior/",
+          "robots": "max-image-preview:large",
+          "x_robots": "",
+          "schema": [
+            "Answer",
+            "BlogPosting",
+            "FAQPage",
+            "MedicalWebPage",
+            "Organization",
+            "Person",
+            "Question",
+            "WebSite"
+          ],
+          "schema_ids": [
+            "https://drcolumnavertebral.com/#doctor",
+            "https://drcolumnavertebral.com/#website",
+            "https://drcolumnavertebral.com/blog/fusion-cervical-anterior/#faq",
+            "https://drcolumnavertebral.com/blog/fusion-cervical-anterior/#page"
+          ],
+          "palabras": 514,
+          "enlaces_internos": 65,
+          "tablas": 1,
+          "tablas_con_caption_o_thead": 1,
+          "th_scope": 5,
+          "revisado": true,
+          "aviso_medico": true,
+          "cta": true,
+          "faq": true,
+          "fuentes": true,
+          "fecha_visible": true,
+          "respuesta_directa_palabras": 47,
+          "citabilidad": 67,
+          "secciones": 7,
+          "h2": [
+            "¿Cuándo se considera una ACDF?",
+            "¿Cómo se hace, paso a paso?",
+            "¿Qué riesgos tiene el abordaje anterior?",
+            "¿Cuándo acudir a urgencias después de operarme?",
+            "Preguntas frecuentes",
+            "¿Dónde consultar recuperación y alternativas?",
+            "Fuentes y alcance"
+          ],
+          "problemas": []
+        },
+        "movil_375x812": {
+          "alto": 2497,
+          "pantallas": 3.08,
+          "ancho": 375,
+          "desborde": false
+        },
+        "escritorio_1440": {
+          "ancho": 1440,
+          "desborde": false,
+          "imagen_cargada": true
+        },
+        "geo_score_interno_preliminar": {
+          "total": 88,
+          "maximo": 100,
+          "no_es_metrica_de_google": true,
+          "criterios": {
+            "intencion_keywords": 9,
+            "precision_medica": 13,
+            "eeat": 12,
+            "on_page": 10,
+            "geo_citabilidad": 13,
+            "tablas": 10,
+            "enlaces": 9,
+            "schema": 8,
+            "tecnico": 4
+          },
+          "limites": "Fuentes y render local comprobados; falta revisión médica posterior y verificación pública/validadores externos. Sin nuevo acceso a datos de Search Console."
+        }
+      },
+      "8_publicacion": {
+        "estado": "Preparado",
+        "cluster": "Blog existente, sin URL nueva",
+        "seguimiento": "Comparar a las 4 semanas desde la publicación con la base de este documento; no se solicitan cambios de indexación durante la validación."
+      }
+    },
+    {
+      "slug": "/blog/fractura-vertebral-caida-osteoporosis/",
+      "1_investigacion": {
+        "keyword": "Caída de espalda: consecuencias y cuándo puede ser una fractura",
+        "intencion": "informativa",
+        "serp": "Consultas verificadas el 14 dic; fuentes médicas y términos observados en resultados, sin inferir volumen. A2, A5 y A6 conservan H1 por instrucción expresa.",
+        "base_28_dias": {
+          "impresiones": 513,
+          "clics": 3,
+          "posicion": 11.5
+        },
+        "canibalizacion": "Se conserva URL y se diferencia del pilar y artículos complementarios indicados por Claude."
+      },
+      "2_metadatos": {
+        "title": "Caída de espalda: consecuencias | Dr. Iván del Castillo",
+        "description": "Consecuencias de una caída de espalda: cuándo sospechar una fractura por osteoporosis, qué es la cifoplastia y por qué no todas las fracturas la necesitan.",
+        "h1": "Caída de espalda: consecuencias y cuándo puede ser una fractura",
+        "canonical": "https://drcolumnavertebral.com/blog/fractura-vertebral-caida-osteoporosis/",
+        "datePublished": "2026-11-10",
+        "dateModified": "2026-12-14"
+      },
+      "3_articulo": {
+        "archivo": "blog/fractura-vertebral-caida-osteoporosis/index.html",
+        "html_main": "<main class=\"blog-post-page phase-a-blog\" id=\"contenido\" tabindex=\"-1\">\n  <section class=\"page-head wrap has-hero\">\n    <nav class=\"breadcrumbs\" aria-label=\"Ubicación\"><ol>\n      <li><a href=\"/dr-ivan-del-castillo/\">Inicio</a></li>\n      <li><a href=\"/dr-ivan-del-castillo/blog/\">Blog</a></li>\n      <li><span aria-current=\"page\">Artículo</span></li>\n    </ol></nav>\n\n    <h1>Caída de espalda: consecuencias y cuándo puede ser una fractura</h1>\n    <p class=\"lead\">Una caída leve puede fracturar una vértebra si el hueso está debilitado por osteoporosis. El dolor nuevo, repentino y localizado merece valoración; los síntomas y los estudios ayudan a distinguir un golpe de una fractura. No todas las fracturas requieren cirugía ni cifoplastia.</p><ul class=\"post-meta\"><li><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/></svg>10 de noviembre de 2026</li><li><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>Lectura de 3 min</li><li><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 13.5 13.5 20a2 2 0 0 1-2.8 0L3 12.3V3h9.3l7.7 7.7a2 2 0 0 1 0 2.8Z\"/><circle cx=\"7.5\" cy=\"7.5\" r=\"1.5\"/></svg>Hueso y fracturas</li></ul><p class=\"post-note post-reviewed\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z\"/><path d=\"m9 12 2 2 4-4\"/></svg>Revisado por el Dr. Iván del Castillo Vergara</p><p class=\"post-updated\">Actualizado el 14 de diciembre de 2026</p>\n  <figure class=\"post-hero\"><img src=\"/dr-ivan-del-castillo/assets/blog-fractura-vertebral-caida-osteoporosis.svg\" alt=\"Ilustración de una vértebra fracturada\" width=\"640\" height=\"400\" fetchpriority=\"high\"></figure></section>\n  <article class=\"wrap prose\"><section><h2>¿Cómo distinguir un golpe de una fractura?</h2><p>La osteoporosis debilita el hueso: una caída leve o un esfuerzo pueden fracturar una vértebra. El dolor orienta, pero la exploración y las imágenes confirman la lesión.</p><div class=\"article-table compare-table\" role=\"region\" aria-label=\"Diferencias entre un dolor muscular y una posible fractura vertebral\" tabindex=\"0\"><table><caption>Dolor muscular frente a posible fractura vertebral</caption><thead><tr><th scope=\"col\">Pista</th><th scope=\"col\">Dolor muscular</th><th scope=\"col\">Posible fractura por fragilidad</th></tr></thead><tbody><tr><th scope=\"row\">Cómo empezó</th><td>Tras un esfuerzo o mala postura</td><td>Tras caída leve o esfuerzo</td></tr><tr><th scope=\"row\">Dónde duele</th><td>Zona amplia, a los lados de la columna</td><td>Un punto sobre la columna</td></tr><tr><th scope=\"row\">Quién tiene más riesgo</th><td>Cualquier persona</td><td>Osteoporosis o fragilidad ósea</td></tr><tr><th scope=\"row\">Estudios</th><td>Según la valoración</td><td>Imagen según la lesión; evaluar salud ósea</td></tr></tbody></table></div><p>La tabla no permite diagnosticarte. Si tienes osteoporosis y dolor nuevo tras una caída, pide valoración pronta.</p></section><section><h2>¿Qué pasa si hay una fractura?</h2><p>El tratamiento depende de la estabilidad, el dolor y los nervios. Algunas fracturas se atienden sin cirugía. También se revisa la osteoporosis y cómo prevenir nuevas caídas.</p></section><section><h2>¿Qué es la cifoplastia?</h2><p>La cifoplastia es un procedimiento para algunas fracturas vertebrales por compresión que causan dolor. Se introduce un globo en la vértebra para crear una cavidad; después se retira y se coloca cemento óseo, con guía por imágenes. Lo explican <a href=\"https://www.medlineplus.gov/spanish/ency/article/007511.htm\" target=\"_blank\" rel=\"noopener noreferrer\">MedlinePlus</a> y <a href=\"https://www.radiologyinfo.org/en/info/vertebro\" target=\"_blank\" rel=\"noopener noreferrer\">RadiologyInfo</a>; puede considerarse si persiste el dolor pese al manejo inicial, tras revisar la fractura y sus riesgos.</p><p>No toda fractura necesita cifoplastia y el procedimiento no sustituye el cuidado de la osteoporosis. Consulta las opciones para <a href=\"/dr-ivan-del-castillo/procedimientos/curvaturas-y-fracturas/\">curvaturas y fracturas</a> y la explicación de <a href=\"/dr-ivan-del-castillo/noticias/cementacion-vertebral/\">cementación vertebral</a>.</p></section><section><h2>¿Cuándo acudir a urgencias?</h2><p>Busca atención urgente si aparece debilidad nueva, pérdida de sensibilidad, cambios en el control de orina o evacuaciones, o dolor intenso después de un accidente.</p></section><section><h2>Lectura relacionada</h2><p><a href=\"/dr-ivan-del-castillo/blog/fracturas-columna-accidente/\">Fracturas de columna por accidente</a></p></section><section class=\"sources\"><h2><span class=\"h-ico\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5Z\"/><path d=\"M4 19a2 2 0 0 1 2-2h13\"/></svg></span>Fuentes y alcance</h2>\n      <p>Texto educativo original, revisado por el Dr. Iván del Castillo Vergara. No ofrece indicaciones personalizadas.</p>\n      <a href=\"https://www.orthoinfo.org/bodypart/back/osteoporosis-and-spinal-fractures/\" target=\"_blank\" rel=\"noopener noreferrer\">OrthoInfo, Osteoporosis y fracturas de columna</a>\n<a href=\"https://www.radiologyinfo.org/en/info/acs-low-back-pain\" target=\"_blank\" rel=\"noopener noreferrer\">RadiologyInfo, Cuándo considerar estudios de imagen</a>\n    </section><details class=\"medical-disclaimer\"><summary class=\"medical-disclaimer-title\" id=\"aviso-medico-titulo\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 2 20h20L12 3Z\"/><path d=\"M12 10v4M12 17h.01\"/></svg>Aviso médico<span class=\"medical-disclaimer-toggle\" aria-hidden=\"true\"></span></summary><div class=\"medical-disclaimer-body\"><p>La información de este artículo es educativa y no sustituye una consulta, un diagnóstico ni un tratamiento médico. Cada caso es distinto: no inicies, suspendas ni cambies un tratamiento sin hablarlo con tu médico.</p><p>Si tienes debilidad que avanza, pérdida del control de la orina o las evacuaciones, falta de sensibilidad en la zona genital o un dolor intenso tras un accidente, acude a urgencias o llama al 911.</p></div></details><aside class=\"post-cta\"><span class=\"post-cta-ico\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 3v5a4 4 0 0 0 8 0V3\"/><path d=\"M9 12v2.5a5.5 5.5 0 0 0 11 0V12\"/><circle cx=\"20\" cy=\"10\" r=\"2\"/></svg></span><div><p class=\"post-cta-title\">¿Quieres revisar tu caso con el Dr. Iván?</p><p>Agenda una primera consulta para resolver tus dudas y definir los siguientes pasos.</p><a class=\"button\" href=\"/dr-ivan-del-castillo/primera-consulta/\" data-section=\"solicitar-cita\"><svg class=\"ico\" viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15\" rx=\"2\"/><path d=\"M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4\"/></svg>Solicitar primera consulta</a></div></aside><a href=\"/dr-ivan-del-castillo/blog/\">Volver al blog</a></article>\n</main>"
+      },
+      "4_enlaces": {
+        "salientes": [
+          {
+            "destino": "https://www.medlineplus.gov/spanish/ency/article/007511.htm",
+            "anchor": "MedlinePlus",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "https://www.radiologyinfo.org/en/info/vertebro",
+            "anchor": "RadiologyInfo",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "/procedimientos/curvaturas-y-fracturas/",
+            "anchor": "curvaturas y fracturas",
+            "tipo": "interno"
+          },
+          {
+            "destino": "/noticias/cementacion-vertebral/",
+            "anchor": "cementación vertebral",
+            "tipo": "interno"
+          },
+          {
+            "destino": "/blog/fracturas-columna-accidente/",
+            "anchor": "Fracturas de columna por accidente",
+            "tipo": "interno"
+          },
+          {
+            "destino": "https://www.orthoinfo.org/bodypart/back/osteoporosis-and-spinal-fractures/",
+            "anchor": "OrthoInfo, Osteoporosis y fracturas de columna",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "https://www.radiologyinfo.org/en/info/acs-low-back-pain",
+            "anchor": "RadiologyInfo, Cuándo considerar estudios de imagen",
+            "tipo": "fuente"
+          },
+          {
+            "destino": "/primera-consulta/",
+            "anchor": "Solicitar primera consulta",
+            "tipo": "interno"
+          },
+          {
+            "destino": "/blog/",
+            "anchor": "Volver al blog",
+            "tipo": "interno"
+          }
+        ],
+        "entrantes": []
+      },
+      "5_schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#website",
+            "name": "Dr. Iván del Castillo",
+            "url": "https://anniefilio.github.io/dr-ivan-del-castillo/",
+            "inLanguage": "es-MX"
+          },
+          {
+            "@type": [
+              "BlogPosting",
+              "MedicalWebPage"
+            ],
+            "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/blog/fractura-vertebral-caida-osteoporosis/#page",
+            "url": "https://anniefilio.github.io/dr-ivan-del-castillo/blog/fractura-vertebral-caida-osteoporosis/",
+            "name": "Caída de espalda: consecuencias | Dr. Iván del Castillo",
+            "description": "Consecuencias de una caída de espalda: cuándo sospechar una fractura por osteoporosis, qué es la cifoplastia y por qué no todas las fracturas la necesitan.",
+            "inLanguage": "es-MX",
+            "isPartOf": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#website"
+            },
+            "headline": "Caída de espalda: consecuencias y cuándo puede ser una fractura",
+            "citation": [
+              "https://www.medlineplus.gov/spanish/ency/article/007511.htm",
+              "https://www.radiologyinfo.org/en/info/vertebro",
+              "https://www.orthoinfo.org/bodypart/back/osteoporosis-and-spinal-fractures/",
+              "https://www.radiologyinfo.org/en/info/acs-low-back-pain"
+            ],
+            "datePublished": "2026-11-10",
+            "dateModified": "2026-12-14",
+            "image": "https://anniefilio.github.io/dr-ivan-del-castillo/assets/blog-fractura-vertebral-caida-osteoporosis.svg",
+            "reviewedBy": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#doctor"
+            },
+            "author": {
+              "@type": "Organization",
+              "name": "Redacción editorial del sitio",
+              "url": "https://anniefilio.github.io/dr-ivan-del-castillo/"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#doctor",
+            "name": "Iván del Castillo Vergara",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Ortopedista y traumatólogo con alta especialidad en columna vertebral",
+            "url": "https://anniefilio.github.io/dr-ivan-del-castillo/perfil-profesional/",
+            "image": "https://anniefilio.github.io/dr-ivan-del-castillo/assets/retrato.webp",
+            "knowsAbout": [
+              "Ortopedia",
+              "Traumatología",
+              "Columna vertebral",
+              "Segunda opinión de columna"
+            ],
+            "memberOf": {
+              "@type": "Organization",
+              "name": "EUROSPINE",
+              "url": "https://www.eurospine.org/"
+            },
+            "workLocation": {
+              "@id": "https://anniefilio.github.io/dr-ivan-del-castillo/#consultorio"
+            },
+            "sameAs": [
+              "https://www.doctoralia.com.mx/perfil/ivan-del-castillo-vergara",
+              "https://www.instagram.com/dr.ivandelcastillo/",
+              "https://www.facebook.com/profile.php?id=100064074638006"
+            ]
+          }
+        ]
+      },
+      "6_recursos": {
+        "imagen_existente": "/dr-ivan-del-castillo/assets/blog-fractura-vertebral-caida-osteoporosis.svg",
+        "alt": "Ilustración de una vértebra fracturada",
+        "width": 640,
+        "height": 400,
+        "nota": "Se conserva la ilustración del tema, sin nuevos assets ni imágenes médicas generadas."
+      },
+      "7_validacion": {
+        "revision_medica": "Actualización autorizada para publicar por Annie; revisión posterior del Dr. en la herramienta privada. Sin atribuir una nueva fecha de aprobación.",
+        "pendiente": "Publicar y comprobar el HTML público; sin cambios de indexación.",
+        "geo_score": "No asignado: no se inventa una evaluación antes de comprobar el resultado.",
+        "auditoria_local": {
+          "url": "https://drcolumnavertebral.com/blog/fractura-vertebral-caida-osteoporosis/",
+          "status": 200,
+          "tipo": "Artículo",
+          "main_class": "blog-post-page phase-a-blog",
+          "title": "Caída de espalda: consecuencias | Dr. Iván del Castillo",
+          "description": "Consecuencias de una caída de espalda: cuándo sospechar una fractura por osteoporosis, qué es la cifoplastia y por qué no todas las fracturas la necesitan.",
+          "h1": "Caída de espalda: consecuencias y cuándo puede ser una fractura",
+          "canonical": "https://drcolumnavertebral.com/blog/fractura-vertebral-caida-osteoporosis/",
+          "robots": "max-image-preview:large",
+          "x_robots": "",
+          "schema": [
+            "BlogPosting",
+            "MedicalWebPage",
+            "Organization",
+            "Person",
+            "WebSite"
+          ],
+          "schema_ids": [
+            "https://drcolumnavertebral.com/#doctor",
+            "https://drcolumnavertebral.com/#website",
+            "https://drcolumnavertebral.com/blog/fractura-vertebral-caida-osteoporosis/#page"
+          ],
+          "palabras": 467,
+          "enlaces_internos": 65,
+          "tablas": 1,
+          "tablas_con_caption_o_thead": 1,
+          "th_scope": 7,
+          "revisado": true,
+          "aviso_medico": true,
+          "cta": true,
+          "faq": false,
+          "fuentes": true,
+          "fecha_visible": true,
+          "respuesta_directa_palabras": 43,
+          "citabilidad": 61,
+          "secciones": 6,
+          "h2": [
+            "¿Cómo distinguir un golpe de una fractura?",
+            "¿Qué pasa si hay una fractura?",
+            "¿Qué es la cifoplastia?",
+            "¿Cuándo acudir a urgencias?",
+            "Lectura relacionada",
+            "Fuentes y alcance"
+          ],
+          "problemas": []
+        },
+        "movil_375x812": {
+          "alto": 2313,
+          "pantallas": 2.85,
+          "ancho": 375,
+          "desborde": false
+        },
+        "escritorio_1440": {
+          "ancho": 1440,
+          "desborde": false,
+          "imagen_cargada": true
+        },
+        "geo_score_interno_preliminar": {
+          "total": 88,
+          "maximo": 100,
+          "no_es_metrica_de_google": true,
+          "criterios": {
+            "intencion_keywords": 9,
+            "precision_medica": 13,
+            "eeat": 12,
+            "on_page": 10,
+            "geo_citabilidad": 13,
+            "tablas": 10,
+            "enlaces": 9,
+            "schema": 8,
+            "tecnico": 4
+          },
+          "limites": "Fuentes y render local comprobados; falta revisión médica posterior y verificación pública/validadores externos. Sin nuevo acceso a datos de Search Console."
+        }
+      },
+      "8_publicacion": {
+        "estado": "Preparado",
+        "cluster": "Blog existente, sin URL nueva",
+        "seguimiento": "Comparar a las 4 semanas desde la publicación con la base de este documento; no se solicitan cambios de indexación durante la validación."
+      }
+    }
+  ],
+  "publicacion": {
+    "estado": "Comprobado en vista previa; falta publicación",
+    "paginas_antes_y_despues": 163,
+    "fase_b_sin_cambios": true,
+    "indexacion": "No se cambian robots, canonical, sitemap, redirecciones ni se solicita indexación.",
+    "revision_4_semanas_prevista": "2027-01-11 si se publica el 2026-12-14; fecha por confirmar al cierre."
+  },
+  "ajustes_de_enlaces": [
+    {
+      "origen": "cirujano-hernia-discal-cdmx/index.html",
+      "antes": "¿una hernia discal siempre necesita cirugía?",
+      "destino": "/dr-ivan-del-castillo/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?"
+    },
+    {
+      "origen": "columna/hernia-de-disco-ciatica-y-radiculopatia/index.html",
+      "antes": "Hernia discal, ciática y radiculopatía",
+      "destino": "/dr-ivan-del-castillo/blog/hernia-de-disco/",
+      "anchor": "Protrusión y extrusión discal"
+    },
+    {
+      "origen": "columna/hernia-de-disco-ciatica-y-radiculopatia/index.html",
+      "antes": "¿Una hernia discal siempre necesita cirugía?",
+      "destino": "/dr-ivan-del-castillo/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?"
+    },
+    {
+      "origen": "blog/cirugia-minima-invasion-recuperacion/index.html",
+      "antes": "Cirugía de mínima invasión: preguntas antes de elegir",
+      "destino": "/dr-ivan-del-castillo/blog/minima-invasion/",
+      "anchor": "Cirugía endoscópica de columna: qué es y en qué se diferencia"
+    },
+    {
+      "origen": "blog/quedar-paralitico-hernia-cirugia-columna/index.html",
+      "antes": "Hernia discal",
+      "destino": "/dr-ivan-del-castillo/blog/hernia-de-disco/",
+      "anchor": "Protrusión y extrusión discal"
+    },
+    {
+      "origen": "blog/resonancia-o-radiografia-dolor-lumbar/index.html",
+      "antes": "Hernia discal y opciones de atención",
+      "destino": "/dr-ivan-del-castillo/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?"
+    },
+    {
+      "origen": "blog/que-es-la-ciatica-sintomas/index.html",
+      "antes": "¿Una hernia discal siempre necesita cirugía?",
+      "destino": "/dr-ivan-del-castillo/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?"
+    },
+    {
+      "origen": "blog/discos-intervertebrales/index.html",
+      "antes": "¿Una hernia discal siempre necesita cirugía?",
+      "destino": "/dr-ivan-del-castillo/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?"
+    },
+    {
+      "origen": "blog/dolor-espalda-lado-izquierdo-o-derecho/index.html",
+      "antes": "hernia discal",
+      "destino": "/dr-ivan-del-castillo/blog/hernia-de-disco/",
+      "anchor": "protrusión y extrusión discal"
+    },
+    {
+      "origen": "blog/ciatica-que-no-se-quita/index.html",
+      "antes": "hernia discal",
+      "destino": "/dr-ivan-del-castillo/blog/hernia-de-disco/",
+      "anchor": "protrusión y extrusión discal"
+    },
+    {
+      "origen": "blog/bloqueos-en-la-columna-son-peligrosos/index.html",
+      "antes": "¿una hernia discal siempre necesita cirugía?",
+      "destino": "/dr-ivan-del-castillo/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?"
+    },
+    {
+      "origen": "blog/sintomas-hernia-discal-lumbar-y-cervical/index.html",
+      "antes": "¿Una hernia discal siempre necesita cirugía?",
+      "destino": "/dr-ivan-del-castillo/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?"
+    },
+    {
+      "origen": "blog/dolor-cuello-mano-dormida/index.html",
+      "antes": "Hernia discal y opciones de atención",
+      "destino": "/dr-ivan-del-castillo/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?"
+    },
+    {
+      "origen": "blog/como-evitar-desgaste-discos/index.html",
+      "antes": "¿Una hernia discal siempre necesita cirugía?",
+      "destino": "/dr-ivan-del-castillo/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?"
+    },
+    {
+      "origen": "blog/que-pasa-si-no-me-opero-hernia/index.html",
+      "antes": "Hernia discal",
+      "destino": "/dr-ivan-del-castillo/blog/hernia-de-disco/",
+      "anchor": "Protrusión y extrusión discal"
+    },
+    {
+      "origen": "blog/ejercicios-para-hernia-discal/index.html",
+      "antes": "¿Una hernia discal siempre necesita cirugía?",
+      "destino": "/dr-ivan-del-castillo/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?"
+    },
+    {
+      "origen": "blog/cirugia-lumbar-hernia-l4-l5/index.html",
+      "antes": "¿Una hernia discal siempre necesita cirugía?",
+      "destino": "/dr-ivan-del-castillo/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?"
+    },
+    {
+      "origen": "blog/cirugia-lumbar-hernia-l4-l5/index.html",
+      "antes": "Cirugía de mínima invasión: preguntas antes de elegir",
+      "destino": "/dr-ivan-del-castillo/blog/minima-invasion/",
+      "anchor": "Cirugía endoscópica de columna: qué es y en qué se diferencia"
+    },
+    {
+      "origen": "blog/precio-cirugia-lumbar-inr/index.html",
+      "antes": "¿Una hernia discal siempre necesita cirugía?",
+      "destino": "/dr-ivan-del-castillo/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?"
+    },
+    {
+      "origen": "procedimientos/discectomia/index.html",
+      "antes": "Cuándo se considera operar una hernia discal",
+      "destino": "/dr-ivan-del-castillo/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?"
+    }
+  ]
+}

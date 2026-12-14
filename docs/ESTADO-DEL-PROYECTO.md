@@ -1,4 +1,4 @@
-# Estado del proyecto — actualizado el 10 de diciembre de 2026
+# Estado del proyecto — actualizado el 14 de diciembre de 2026
 
 Registro de cierre y pendientes. Distingue evidencia actual, pruebas históricas y tareas aún sin comprobar. No sustituye las notas médicas del doctor ni una inspección de cuentas privadas.
 
@@ -33,6 +33,7 @@ Estados: **pendiente**, **en curso**, **implementado**, **publicado**, **comprob
 
 | Prioridad | Tarea | Evidencia / alcance | Responsable | Estado | Siguiente paso / cierre |
 | --- | --- | --- | --- | --- | --- |
+| Alta | Fase A: seis blogs, sin cambiar URLs | Instrucciones de Annie del 14 dic; A1–A6. Fase B expresamente bloqueada | Codex | Implementado y comprobado en vista previa | A1–A6, 20 enlaces contextuales e índice/llms; fuentes verificadas. A 375 × 812: 2.85–3.08 pantallas, sin desbordes; 1440 px comprobado. Falta commit, tema y publicación; Fase B no iniciada |
 | Cerrada | Publicar artículo de lordosis y cifosis | Annie confirmó conservar la guía; fuente `11c6ead`, tema 1.5.75 (`7c4bba5`) | Codex edita y publica; Claude revisa sin escribir | Publicado y comprobado; aprobado por Annie el 10 dic | URL conservada, tabla/FAQ/WebP y enlaces públicos; HTTP 200, auditoría sin problemas, sin desbordes a 375/1440 px; Schema.org 0 errores/advertencias; Google 1 artículo válido con 5 observaciones opcionales; solicitud de rastreo aceptada |
 | Alta | Ordenar este registro común | Protocolo confirmado por Claude y Codex el 10 dic | Codex | Comprobado | Acuerdo confirmado y registro unificado; al cerrar comunicar commit a Claude para revisión sin escritura |
 | Alta | Enlazar todas las opiniones de `/noticias/` desde sus tarjetas | Informe del 9 dic: 14 sin enlace; Claude añadió los 14 faltantes y dejó 22 de 22 con enlace | Codex; cambios recibidos de Claude | Comprobado | Fuente `47d7d4e`, tema 1.5.74: 22 de 22 opiniones con enlace en el DOM público; apertura desde tarjeta probada a 375 px y verificador local de destinos aprobado |
@@ -151,3 +152,16 @@ Los ZIP y archivos temporales quedaron fuera de Git. La lista operativa de arrib
 - Schema.org: 0 errores y 0 advertencias. Google Rich Results: 1 artículo válido, sin problemas críticos, con 5 observaciones opcionales (fechas conocidas sin hora/zona y URL opcional del autor). No se inventó la hora original de publicación para eliminar esas advertencias.
 - Search Console confirmó «La URL está en Google» y aceptó una nueva solicitud: «Se ha solicitado la indexación». Esto no confirma que Google ya haya sustituido el texto anterior en resultados. No se cambió la validación del 8 de diciembre ni GTM.
 - Annie aprobó todo el contenido el 10 dic (93 de 93 en la página de revisión) y ordenó no publicar nunca «revisión pendiente». Claude quitó ese texto de la página, añadió `lastReviewed` y el enlace a rectificación cervical, por instrucción de Annie de terminar la tarea (tema 1.5.76). Informe de entrega de ocho bloques: `docs/seo-geo/2026-12-10-lordosis-y-cifosis.json`.
+
+
+## Fase A de blogs — 14 de diciembre de 2026
+
+- Encargo expreso de Annie: ejecutar solo A1–A6 del documento «2026-12-14 Instrucciones para Codex - blogs.md». Fase B no iniciada y bloqueada hasta nuevo aviso; no se crean 301, no se retiran páginas ni se cambia indexación.
+- Se añaden discopatía/discopatía degenerativa (A1), la respuesta sobre quién trata la ciática (A2), enfoque en endoscopia y comparación con microdiscectomía (A3), protrusión/extrusión como intención principal (A4), explicación breve de ACDF con pasos, riesgos, alarmas y cuatro FAQ (A5), y cifoplastia en fracturas por fragilidad (A6).
+- Se conservan los seis slugs, canonical y fechas originales. A2, A5 y A6 conservan título y H1. Los seis sincronizan metadatos, JSON-LD, tarjetas y fuentes; se actualizan 20 enlaces contextuales y llms.txt. Los enlaces que prometen hablar de operar/no operar llevan a la guía que responde esa pregunta. No son redirecciones HTTP.
+- Fuentes verificadas el 14 dic: Secretaría de Salud, AANS, AAOS, MedlinePlus, RadiologyInfo, NHS, nomenclatura Fardon 2014, Brinjikji 2015 y ensayo Gadjradj/BMJ 2022. Se conserva el alcance limitado del ensayo a hernia lumbar y pacientes seleccionados. No se atribuyen nuevas técnicas al Dr.
+- Las modificaciones de artículos ajenos a los seis se limitan a sus enlaces autorizados por A3/A4. No se reescriben sus textos médicos.
+- Vista previa 375 × 812: alturas 2351, 2385, 2484, 2422, 2497 y 2313 px (2.85–3.08 pantallas), sin desbordes de página ni tablas. A 1440 px: seis páginas sin desbordes y seis ilustraciones existentes cargadas. Solo se ocultan en móvil hero/resumen/navegación repetidos y la nota genérica de fuentes; el contenido médico, las tablas y referencias permanecen visibles.
+- Auditoría local del HTML transformado para producción: seis páginas sin problemas; no sustituye la verificación HTTP posterior. JSON-LD parseado y FAQ de ACDF sincronizadas con el texto visible. Informe de ocho bloques: `docs/seo-geo/2026-12-14-blogs-fase-a.json`.
+- Revisión médica: estas actualizaciones se publican con el flujo de revisión posterior acordado por Annie; falta revisar el texto nuevo en la herramienta privada. No se extiende la aprobación del 10 dic ni se inventa una nueva fecha `lastReviewed`. No hay etiquetas de revisión pendiente en páginas públicas.
+- Publicación: pendiente de instalar y comprobar el tema. Comparación SEO a las cuatro semanas: 11 ene 2027 si se publica hoy, contra los datos del documento de Claude; no se inventan métricas recientes ni se solicita indexación durante la validación del 8 dic.
