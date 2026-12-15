@@ -33,7 +33,7 @@ Estados: **pendiente**, **en curso**, **implementado**, **publicado**, **comprob
 
 | Prioridad | Tarea | Evidencia / alcance | Responsable | Estado | Siguiente paso / cierre |
 | --- | --- | --- | --- | --- | --- |
-| Alta | Fase A: seis blogs, sin cambiar URLs | Instrucciones de Annie del 14 dic; A1–A6. Fase B expresamente bloqueada | Codex | Implementado y comprobado en vista previa | A1–A6, 20 enlaces contextuales e índice/llms; fuentes verificadas. A 375 × 812: 2.85–3.08 pantallas, sin desbordes; 1440 px comprobado. Correcciones del 15 dic en f4167e4; tema 1.5.86 (a7b4c32) subido a GitHub y verificado con 163 páginas. A1/A6: tablas y FAQ originales recuperadas, 3.27 pantallas a 375 × 812 sin desbordes. Annie inicia sesión antes de instalar; Fase B no iniciada |
+| Cerrada | Fase A: seis blogs, sin cambiar URLs | Instrucciones del 14 dic y corrección de Annie del 15 dic; fuente f4167e4, tema 1.5.86 (a7b4c32) | Codex | Publicado y comprobado el 15 dic | 0 páginas nuevas y 163 actualizadas; seis auditorías públicas sin problemas; tablas y FAQ restauradas; 19 enlaces contextuales publicados verificados; sitemap 160 sin retiradas. Claude puede revisar; comparar el 12 ene 2027. Fase B no iniciada |
 | Cerrada | Publicar artículo de lordosis y cifosis | Annie confirmó conservar la guía; fuente `11c6ead`, tema 1.5.75 (`7c4bba5`) | Codex edita y publica; Claude revisa sin escribir | Publicado y comprobado; aprobado por Annie el 10 dic | URL conservada, tabla/FAQ/WebP y enlaces públicos; HTTP 200, auditoría sin problemas, sin desbordes a 375/1440 px; Schema.org 0 errores/advertencias; Google 1 artículo válido con 5 observaciones opcionales; solicitud de rastreo aceptada |
 | Alta | Ordenar este registro común | Protocolo confirmado por Claude y Codex el 10 dic | Codex | Comprobado | Acuerdo confirmado y registro unificado; al cerrar comunicar commit a Claude para revisión sin escritura |
 | Alta | Enlazar todas las opiniones de `/noticias/` desde sus tarjetas | Informe del 9 dic: 14 sin enlace; Claude añadió los 14 faltantes y dejó 22 de 22 con enlace | Codex; cambios recibidos de Claude | Comprobado | Fuente `47d7d4e`, tema 1.5.74: 22 de 22 opiniones con enlace en el DOM público; apertura desde tarjeta probada a 375 px y verificador local de destinos aprobado |
@@ -194,3 +194,29 @@ Los ZIP y archivos temporales quedaron fuera de Git. La lista operativa de arrib
 - ZIP fuera de Git: 2,607,832 bytes. SHA256 `17bf60959a2fb17fb0fdc1367eccde04421e2d72551e32fdc811599f83a8885e`.
 - Sustituye al tema preparado 1.5.85; no instalar aquella versión. WordPress aún no se ha actualizado ni sincronizado. Annie debe iniciar sesión para continuar con 1.5.86 y sincronizar las 163 páginas de `f4167e4`. La medición de cuatro semanas se contará desde la publicación real.
 - Fase B intacta. No se cambiaron URLs, redirecciones, indexación, GTM, cookies ni agenda en esta corrección.
+
+
+## Fase A publicada y comprobada — 15 de diciembre de 2026
+
+Este cierre sustituye los estados «pendiente de acceso» de las entregas preparadas anteriores. Annie inició sesión en GoDaddy y Codex completó solo la Fase A.
+
+| Comprobación | Resultado |
+| --- | --- |
+| Fuente y tema | Contenido `f4167e4b05c40b62a3583480936372fc79dd72e3`; tema 1.5.86, `a7b4c32`, ambos en GitHub antes de instalar |
+| Instalación | WordPress mostró instalado 1.5.84 y subido 1.5.86, y después «El tema se ha actualizado con éxito» |
+| Importación | «Páginas creadas: 0. Páginas actualizadas: 163» para fuente `f4167e4` |
+| Caché | Limpieza solicitada en GoDaddy → Tools → Limpiar caché; las seis páginas se recargaron y se comprobó el contenido actual |
+| HTTP y auditoría | Seis URLs en 200, canonical propio, indexables, fechas originales conservadas, cero problemas en la auditoría del proyecto |
+| Restauraciones | Tabla completa de fractura idéntica a `45bb186`, con «Con el movimiento», cortisona, mayores de 50 y sin golpe claro; cuatro FAQ originales; cifoplastia conservada. Tabla de hallazgos de resonancia restaurada y título/H1/OG/JSON-LD/tarjeta de discopatía iguales |
+| Móvil 375 × 812 | Alturas observadas: 2657, 2385, 2347, 2422, 2497 y 2656 px; unas 2.89–3.27 pantallas. Seis páginas y sus tablas sin desbordes; preguntas y filas restauradas visibles |
+| Escritorio 1440 | Seis páginas sin desbordes, con ilustraciones cargadas |
+| Enlaces | 18 destinos internos de los artículos en 200 y 19 enlaces contextuales entrantes publicados comprobados; tarjetas de los seis artículos y llms.txt actualizados |
+| Sitemap | 160 URLs: conserva las seis páginas y las tres retirables de Fase B; Gracias y Cancelar siguen excluidas |
+| Schema.org | Seis artículos: 0 errores y 0 advertencias; ACDF conserva además sus FAQ válidas |
+| Google Rich Results | Seis URLs con un artículo válido por página y sin errores críticos. Hay observaciones opcionales; en discopatía se inspeccionaron las cinco: fechas sin hora/zona y URL opcional del autor. No se inventaron horas de publicación |
+
+- La matriz inicial de 20 sustituciones incluía una cabecera de la vista previa local fuera de `<main>`. WordPress utiliza la cabecera común de Inicio, por lo que esa sustitución no forma parte de la publicación. Son 19 enlaces contextuales públicos comprobados; no se considera un enlace pendiente ni se cambia la cabecera del sitio.
+- Fase B no iniciada: no se crearon redirecciones ni se retiraron páginas; no se cambió robots ni se solicitaron nuevas indexaciones. La prueba de resultados enriquecidos es una comprobación de lectura, no una solicitud de indexación ni una garantía de posicionamiento.
+- Revisión médica del texto nuevo: permanece en el flujo privado posterior acordado por Annie; no se marca como aprobada por pasar pruebas técnicas. Claude puede revisar el resultado publicado sin escribir ni publicar.
+- Fecha real de esta actualización: 15 dic 2026. Comparar impresiones, clics y posición el **12 ene 2027**, cuatro semanas después, con los datos base del documento del 14 dic. No se creó un recordatorio automático.
+- Evidencia: `docs/seo-geo/2026-12-15-fase-a-publicada.json` y entrega actualizada `docs/seo-geo/2026-12-14-blogs-fase-a.json`. GTM, cookies y agenda permanecen fuera de este cambio.

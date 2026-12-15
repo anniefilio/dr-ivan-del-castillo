@@ -1,0 +1,560 @@
+{
+  "fecha": "2026-12-15",
+  "fuente": "f4167e4",
+  "tema": "1.5.86",
+  "sincronizacion": {
+    "creadas": 0,
+    "actualizadas": 163
+  },
+  "auditoria": [
+    {
+      "url": "https://drcolumnavertebral.com/blog/degeneracion-discal/",
+      "status": 200,
+      "tipo": "Artículo",
+      "main_class": "blog-post-page phase-a-blog phase-a-restored",
+      "title": "Discopatía o disco desgastado: qué significa",
+      "description": "Discopatía y disco desgastado: qué significan en una resonancia, qué cambia si hay dolor y cuándo buscar una valoración por degeneración del disco.",
+      "h1": "Discopatía o disco desgastado: qué significa",
+      "canonical": "https://drcolumnavertebral.com/blog/degeneracion-discal/",
+      "robots": "max-image-preview:large",
+      "x_robots": "",
+      "schema": [
+        "BlogPosting",
+        "MedicalWebPage",
+        "Organization",
+        "Person",
+        "WebSite"
+      ],
+      "schema_ids": [
+        "https://drcolumnavertebral.com/#doctor",
+        "https://drcolumnavertebral.com/#website",
+        "https://drcolumnavertebral.com/blog/degeneracion-discal/#page"
+      ],
+      "palabras": 587,
+      "enlaces_internos": 64,
+      "tablas": 2,
+      "tablas_con_caption_o_thead": 2,
+      "th_scope": 15,
+      "revisado": true,
+      "aviso_medico": true,
+      "cta": true,
+      "faq": false,
+      "fuentes": true,
+      "fecha_visible": true,
+      "respuesta_directa_palabras": 54,
+      "citabilidad": 66,
+      "secciones": 7,
+      "h2": [
+        "¿Qué es la discopatía?",
+        "¿Disco desgastado significa enfermedad?",
+        "¿Qué significa en mi resonancia?",
+        "¿Cuándo pedir una valoración?",
+        "¿Cuándo acudir a urgencias?",
+        "Fuentes y alcance"
+      ],
+      "problemas": []
+    },
+    {
+      "url": "https://drcolumnavertebral.com/blog/ortopedista-traumatologo-cirujano-de-columna/",
+      "status": 200,
+      "tipo": "Artículo",
+      "main_class": "blog-post-page phase-a-blog",
+      "title": "Ortopedista, traumatólogo o cirujano | Dr. Iván del Castillo",
+      "description": "Diferencias entre ortopedista, traumatólogo y cirujano de columna en México: qué atiende cada uno y qué médico puede valorar la ciática o el dolor de espalda.",
+      "h1": "¿Ortopedista, traumatólogo o cirujano de columna? Quién es quién",
+      "canonical": "https://drcolumnavertebral.com/blog/ortopedista-traumatologo-cirujano-de-columna/",
+      "robots": "max-image-preview:large",
+      "x_robots": "",
+      "schema": [
+        "BlogPosting",
+        "MedicalWebPage",
+        "Organization",
+        "Person",
+        "WebSite"
+      ],
+      "schema_ids": [
+        "https://drcolumnavertebral.com/#doctor",
+        "https://drcolumnavertebral.com/#website",
+        "https://drcolumnavertebral.com/blog/ortopedista-traumatologo-cirujano-de-columna/#page"
+      ],
+      "palabras": 461,
+      "enlaces_internos": 66,
+      "tablas": 1,
+      "tablas_con_caption_o_thead": 1,
+      "th_scope": 6,
+      "revisado": true,
+      "aviso_medico": true,
+      "cta": true,
+      "faq": true,
+      "fuentes": true,
+      "fecha_visible": true,
+      "respuesta_directa_palabras": 27,
+      "citabilidad": 61,
+      "secciones": 7,
+      "h2": [
+        "¿Ortopedista y traumatólogo son lo mismo?",
+        "¿Y el cirujano de columna?",
+        "¿Qué médico trata la ciática?",
+        "¿Cuándo buscar atención urgente?",
+        "Preguntas frecuentes",
+        "Lecturas relacionadas",
+        "Fuentes y alcance"
+      ],
+      "problemas": []
+    },
+    {
+      "url": "https://drcolumnavertebral.com/blog/minima-invasion/",
+      "status": 200,
+      "tipo": "Artículo",
+      "main_class": "blog-post-page phase-a-blog",
+      "title": "Cirugía endoscópica de columna | Dr. Iván del Castillo",
+      "description": "Qué es la cirugía endoscópica de columna y cómo se compara con la microdiscectomía para una hernia lumbar. Conoce sus límites, riesgos y preguntas clave.",
+      "h1": "¿Qué es la cirugía endoscópica de columna?",
+      "canonical": "https://drcolumnavertebral.com/blog/minima-invasion/",
+      "robots": "max-image-preview:large",
+      "x_robots": "",
+      "schema": [
+        "BlogPosting",
+        "MedicalWebPage",
+        "Organization",
+        "Person",
+        "WebSite"
+      ],
+      "schema_ids": [
+        "https://drcolumnavertebral.com/#doctor",
+        "https://drcolumnavertebral.com/#website",
+        "https://drcolumnavertebral.com/blog/minima-invasion/#page"
+      ],
+      "palabras": 496,
+      "enlaces_internos": 63,
+      "tablas": 1,
+      "tablas_con_caption_o_thead": 1,
+      "th_scope": 6,
+      "revisado": true,
+      "aviso_medico": true,
+      "cta": true,
+      "faq": false,
+      "fuentes": true,
+      "fecha_visible": true,
+      "respuesta_directa_palabras": 56,
+      "citabilidad": 63,
+      "secciones": 7,
+      "h2": [
+        "¿En qué se diferencia de la microdiscectomía?",
+        "¿Cuándo puede considerarse?",
+        "¿Toda mínima invasión es endoscopia?",
+        "¿Qué riesgos y límites debo conocer?",
+        "¿Cuándo no esperar una consulta programada?",
+        "Fuentes y alcance"
+      ],
+      "problemas": []
+    },
+    {
+      "url": "https://drcolumnavertebral.com/blog/hernia-de-disco/",
+      "status": 200,
+      "tipo": "Artículo",
+      "main_class": "blog-post-page phase-a-blog",
+      "title": "Protrusión y extrusión discal | Dr. Iván del Castillo",
+      "description": "Diferencias entre protrusión y extrusión discal en una resonancia: qué describen, cómo se relacionan con los síntomas y por qué no deciden por sí solas operar.",
+      "h1": "Protrusión y extrusión discal: diferencias",
+      "canonical": "https://drcolumnavertebral.com/blog/hernia-de-disco/",
+      "robots": "max-image-preview:large",
+      "x_robots": "",
+      "schema": [
+        "BlogPosting",
+        "MedicalWebPage",
+        "Organization",
+        "Person",
+        "WebSite"
+      ],
+      "schema_ids": [
+        "https://drcolumnavertebral.com/#doctor",
+        "https://drcolumnavertebral.com/#website",
+        "https://drcolumnavertebral.com/blog/hernia-de-disco/#page"
+      ],
+      "palabras": 507,
+      "enlaces_internos": 64,
+      "tablas": 2,
+      "tablas_con_caption_o_thead": 2,
+      "th_scope": 12,
+      "revisado": true,
+      "aviso_medico": true,
+      "cta": true,
+      "faq": false,
+      "fuentes": true,
+      "fecha_visible": true,
+      "respuesta_directa_palabras": 47,
+      "citabilidad": 55,
+      "secciones": 6,
+      "h2": [
+        "¿Cuál es la diferencia entre protrusión y extrusión?",
+        "¿Protrusión o extrusión significa cirugía?",
+        "¿Qué cambia si el disco es cervical o lumbar?",
+        "¿Qué síntomas requieren atención urgente?",
+        "Fuentes y alcance"
+      ],
+      "problemas": []
+    },
+    {
+      "url": "https://drcolumnavertebral.com/blog/fusion-cervical-anterior/",
+      "status": 200,
+      "tipo": "Artículo",
+      "main_class": "blog-post-page phase-a-blog",
+      "title": "Fusión cervical anterior (ACDF) | Dr. Iván del Castillo",
+      "description": "Qué es la fusión cervical anterior o ACDF, cuándo se considera, sus pasos y riesgos del acceso por el cuello y señales que requieren atención urgente.",
+      "h1": "Fusión cervical anterior: ¿qué es una ACDF?",
+      "canonical": "https://drcolumnavertebral.com/blog/fusion-cervical-anterior/",
+      "robots": "max-image-preview:large",
+      "x_robots": "",
+      "schema": [
+        "Answer",
+        "BlogPosting",
+        "FAQPage",
+        "MedicalWebPage",
+        "Organization",
+        "Person",
+        "Question",
+        "WebSite"
+      ],
+      "schema_ids": [
+        "https://drcolumnavertebral.com/#doctor",
+        "https://drcolumnavertebral.com/#website",
+        "https://drcolumnavertebral.com/blog/fusion-cervical-anterior/#faq",
+        "https://drcolumnavertebral.com/blog/fusion-cervical-anterior/#page"
+      ],
+      "palabras": 514,
+      "enlaces_internos": 65,
+      "tablas": 1,
+      "tablas_con_caption_o_thead": 1,
+      "th_scope": 5,
+      "revisado": true,
+      "aviso_medico": true,
+      "cta": true,
+      "faq": true,
+      "fuentes": true,
+      "fecha_visible": true,
+      "respuesta_directa_palabras": 47,
+      "citabilidad": 67,
+      "secciones": 7,
+      "h2": [
+        "¿Cuándo se considera una ACDF?",
+        "¿Cómo se hace, paso a paso?",
+        "¿Qué riesgos tiene el abordaje anterior?",
+        "¿Cuándo acudir a urgencias después de operarme?",
+        "Preguntas frecuentes",
+        "¿Dónde consultar recuperación y alternativas?",
+        "Fuentes y alcance"
+      ],
+      "problemas": []
+    },
+    {
+      "url": "https://drcolumnavertebral.com/blog/fractura-vertebral-caida-osteoporosis/",
+      "status": 200,
+      "tipo": "Artículo",
+      "main_class": "blog-post-page phase-a-blog phase-a-restored",
+      "title": "Caída de espalda: consecuencias | Dr. Iván del Castillo",
+      "description": "Consecuencias de una caída de espalda: cuándo sospechar una fractura por osteoporosis, qué es la cifoplastia y por qué no todas las fracturas la necesitan.",
+      "h1": "Caída de espalda: consecuencias y cuándo puede ser una fractura",
+      "canonical": "https://drcolumnavertebral.com/blog/fractura-vertebral-caida-osteoporosis/",
+      "robots": "max-image-preview:large",
+      "x_robots": "",
+      "schema": [
+        "BlogPosting",
+        "MedicalWebPage",
+        "Organization",
+        "Person",
+        "WebSite"
+      ],
+      "schema_ids": [
+        "https://drcolumnavertebral.com/#doctor",
+        "https://drcolumnavertebral.com/#website",
+        "https://drcolumnavertebral.com/blog/fractura-vertebral-caida-osteoporosis/#page"
+      ],
+      "palabras": 604,
+      "enlaces_internos": 65,
+      "tablas": 1,
+      "tablas_con_caption_o_thead": 1,
+      "th_scope": 8,
+      "revisado": true,
+      "aviso_medico": true,
+      "cta": true,
+      "faq": true,
+      "fuentes": true,
+      "fecha_visible": true,
+      "respuesta_directa_palabras": 43,
+      "citabilidad": 59,
+      "secciones": 7,
+      "h2": [
+        "¿Cómo distinguir un golpe de una fractura?",
+        "¿Qué pasa si hay una fractura?",
+        "¿Qué es la cifoplastia?",
+        "¿Cuándo acudir a urgencias?",
+        "Preguntas frecuentes",
+        "Lectura relacionada",
+        "Fuentes y alcance"
+      ],
+      "problemas": []
+    }
+  ],
+  "enlaces_internos_comprobados": [
+    {
+      "url": "https://drcolumnavertebral.com/",
+      "http": 200,
+      "destino": "https://drcolumnavertebral.com/"
+    },
+    {
+      "url": "https://drcolumnavertebral.com/blog/",
+      "http": 200,
+      "destino": "https://drcolumnavertebral.com/blog/"
+    },
+    {
+      "url": "https://drcolumnavertebral.com/blog/cuando-ir-con-cirujano-de-columna/",
+      "http": 200,
+      "destino": "https://drcolumnavertebral.com/blog/cuando-ir-con-cirujano-de-columna/"
+    },
+    {
+      "url": "https://drcolumnavertebral.com/blog/fracturas-columna-accidente/",
+      "http": 200,
+      "destino": "https://drcolumnavertebral.com/blog/fracturas-columna-accidente/"
+    },
+    {
+      "url": "https://drcolumnavertebral.com/blog/fusion-cervical-o-protesis/",
+      "http": 200,
+      "destino": "https://drcolumnavertebral.com/blog/fusion-cervical-o-protesis/"
+    },
+    {
+      "url": "https://drcolumnavertebral.com/blog/hernia-de-disco/",
+      "http": 200,
+      "destino": "https://drcolumnavertebral.com/blog/hernia-de-disco/"
+    },
+    {
+      "url": "https://drcolumnavertebral.com/blog/protesis-disco-cervical/",
+      "http": 200,
+      "destino": "https://drcolumnavertebral.com/blog/protesis-disco-cervical/"
+    },
+    {
+      "url": "https://drcolumnavertebral.com/blog/que-hace-un-traumatologo/",
+      "http": 200,
+      "destino": "https://drcolumnavertebral.com/blog/que-hace-un-traumatologo/"
+    },
+    {
+      "url": "https://drcolumnavertebral.com/blog/que-pasa-si-no-me-opero-hernia/",
+      "http": 200,
+      "destino": "https://drcolumnavertebral.com/blog/que-pasa-si-no-me-opero-hernia/"
+    },
+    {
+      "url": "https://drcolumnavertebral.com/blog/recuperacion-fusion-cervical/",
+      "http": 200,
+      "destino": "https://drcolumnavertebral.com/blog/recuperacion-fusion-cervical/"
+    },
+    {
+      "url": "https://drcolumnavertebral.com/cirujano-hernia-discal-cdmx/",
+      "http": 200,
+      "destino": "https://drcolumnavertebral.com/cirujano-hernia-discal-cdmx/"
+    },
+    {
+      "url": "https://drcolumnavertebral.com/columna/degeneracion-discal/",
+      "http": 200,
+      "destino": "https://drcolumnavertebral.com/columna/degeneracion-discal/"
+    },
+    {
+      "url": "https://drcolumnavertebral.com/especialista-ciatica-cdmx/",
+      "http": 200,
+      "destino": "https://drcolumnavertebral.com/especialista-ciatica-cdmx/"
+    },
+    {
+      "url": "https://drcolumnavertebral.com/noticias/cementacion-vertebral/",
+      "http": 200,
+      "destino": "https://drcolumnavertebral.com/noticias/cementacion-vertebral/"
+    },
+    {
+      "url": "https://drcolumnavertebral.com/perfil-profesional/",
+      "http": 200,
+      "destino": "https://drcolumnavertebral.com/perfil-profesional/"
+    },
+    {
+      "url": "https://drcolumnavertebral.com/primera-consulta/",
+      "http": 200,
+      "destino": "https://drcolumnavertebral.com/primera-consulta/"
+    },
+    {
+      "url": "https://drcolumnavertebral.com/procedimientos/curvaturas-y-fracturas/",
+      "http": 200,
+      "destino": "https://drcolumnavertebral.com/procedimientos/curvaturas-y-fracturas/"
+    },
+    {
+      "url": "https://drcolumnavertebral.com/procedimientos/minima-invasion/",
+      "http": 200,
+      "destino": "https://drcolumnavertebral.com/procedimientos/minima-invasion/"
+    }
+  ],
+  "sitemap": {
+    "total": 160,
+    "seis_blogs_presentes": true,
+    "fase_b_sin_retiradas": true,
+    "operativas_excluidas": true
+  },
+  "tarjetas_y_llms": true,
+  "enlaces_contextuales_entrantes": [
+    {
+      "origen": "https://drcolumnavertebral.com/cirujano-hernia-discal-cdmx/",
+      "destino": "https://drcolumnavertebral.com/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?",
+      "comprobado": true
+    },
+    {
+      "origen": "https://drcolumnavertebral.com/columna/hernia-de-disco-ciatica-y-radiculopatia/",
+      "destino": "https://drcolumnavertebral.com/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?",
+      "comprobado": true
+    },
+    {
+      "origen": "https://drcolumnavertebral.com/blog/cirugia-minima-invasion-recuperacion/",
+      "destino": "https://drcolumnavertebral.com/blog/minima-invasion/",
+      "anchor": "Cirugía endoscópica de columna: qué es y en qué se diferencia",
+      "comprobado": true
+    },
+    {
+      "origen": "https://drcolumnavertebral.com/blog/quedar-paralitico-hernia-cirugia-columna/",
+      "destino": "https://drcolumnavertebral.com/blog/hernia-de-disco/",
+      "anchor": "Protrusión y extrusión discal",
+      "comprobado": true
+    },
+    {
+      "origen": "https://drcolumnavertebral.com/blog/resonancia-o-radiografia-dolor-lumbar/",
+      "destino": "https://drcolumnavertebral.com/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?",
+      "comprobado": true
+    },
+    {
+      "origen": "https://drcolumnavertebral.com/blog/que-es-la-ciatica-sintomas/",
+      "destino": "https://drcolumnavertebral.com/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?",
+      "comprobado": true
+    },
+    {
+      "origen": "https://drcolumnavertebral.com/blog/discos-intervertebrales/",
+      "destino": "https://drcolumnavertebral.com/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?",
+      "comprobado": true
+    },
+    {
+      "origen": "https://drcolumnavertebral.com/blog/dolor-espalda-lado-izquierdo-o-derecho/",
+      "destino": "https://drcolumnavertebral.com/blog/hernia-de-disco/",
+      "anchor": "protrusión y extrusión discal",
+      "comprobado": true
+    },
+    {
+      "origen": "https://drcolumnavertebral.com/blog/ciatica-que-no-se-quita/",
+      "destino": "https://drcolumnavertebral.com/blog/hernia-de-disco/",
+      "anchor": "protrusión y extrusión discal",
+      "comprobado": true
+    },
+    {
+      "origen": "https://drcolumnavertebral.com/blog/bloqueos-en-la-columna-son-peligrosos/",
+      "destino": "https://drcolumnavertebral.com/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?",
+      "comprobado": true
+    },
+    {
+      "origen": "https://drcolumnavertebral.com/blog/sintomas-hernia-discal-lumbar-y-cervical/",
+      "destino": "https://drcolumnavertebral.com/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?",
+      "comprobado": true
+    },
+    {
+      "origen": "https://drcolumnavertebral.com/blog/dolor-cuello-mano-dormida/",
+      "destino": "https://drcolumnavertebral.com/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?",
+      "comprobado": true
+    },
+    {
+      "origen": "https://drcolumnavertebral.com/blog/como-evitar-desgaste-discos/",
+      "destino": "https://drcolumnavertebral.com/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?",
+      "comprobado": true
+    },
+    {
+      "origen": "https://drcolumnavertebral.com/blog/que-pasa-si-no-me-opero-hernia/",
+      "destino": "https://drcolumnavertebral.com/blog/hernia-de-disco/",
+      "anchor": "Protrusión y extrusión discal",
+      "comprobado": true
+    },
+    {
+      "origen": "https://drcolumnavertebral.com/blog/ejercicios-para-hernia-discal/",
+      "destino": "https://drcolumnavertebral.com/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?",
+      "comprobado": true
+    },
+    {
+      "origen": "https://drcolumnavertebral.com/blog/cirugia-lumbar-hernia-l4-l5/",
+      "destino": "https://drcolumnavertebral.com/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?",
+      "comprobado": true
+    },
+    {
+      "origen": "https://drcolumnavertebral.com/blog/cirugia-lumbar-hernia-l4-l5/",
+      "destino": "https://drcolumnavertebral.com/blog/minima-invasion/",
+      "anchor": "Cirugía endoscópica de columna: qué es y en qué se diferencia",
+      "comprobado": true
+    },
+    {
+      "origen": "https://drcolumnavertebral.com/blog/precio-cirugia-lumbar-inr/",
+      "destino": "https://drcolumnavertebral.com/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?",
+      "comprobado": true
+    },
+    {
+      "origen": "https://drcolumnavertebral.com/procedimientos/discectomia/",
+      "destino": "https://drcolumnavertebral.com/blog/que-pasa-si-no-me-opero-hernia/",
+      "anchor": "¿Qué pasa si no me opero una hernia discal?",
+      "comprobado": true
+    }
+  ],
+  "nota_enlaces_cabecera": "La matriz inicial contenía 20 sustituciones en archivos HTML: 19 son enlaces contextuales publicados. La restante está en una cabecera local de columna/hernia-de-disco-ciatica-y-radiculopatia/index.html, fuera de <main>; el empaquetador usa una cabecera común tomada de Inicio y no la importa. No se cuenta como cambio público ni como enlace faltante.",
+  "medidas_publicas_375x812": [
+    {
+      "slug": "/blog/degeneracion-discal/",
+      "alto": 2657,
+      "pantallas": 3.27,
+      "sin_desbordes": true
+    },
+    {
+      "slug": "/blog/ortopedista-traumatologo-cirujano-de-columna/",
+      "alto": 2385,
+      "pantallas": 2.94,
+      "sin_desbordes": true
+    },
+    {
+      "slug": "/blog/minima-invasion/",
+      "alto": 2347,
+      "pantallas": 2.89,
+      "sin_desbordes": true
+    },
+    {
+      "slug": "/blog/hernia-de-disco/",
+      "alto": 2422,
+      "pantallas": 2.98,
+      "sin_desbordes": true
+    },
+    {
+      "slug": "/blog/fusion-cervical-anterior/",
+      "alto": 2497,
+      "pantallas": 3.08,
+      "sin_desbordes": true
+    },
+    {
+      "slug": "/blog/fractura-vertebral-caida-osteoporosis/",
+      "alto": 2656,
+      "pantallas": 3.27,
+      "sin_desbordes": true
+    }
+  ],
+  "validadores_externos": {
+    "schema_org": "Seis artículos, cero errores y cero advertencias. ACDF incluye además FAQPage válido.",
+    "google_rich_results": "Seis artículos, un artículo válido por URL, cero errores críticos; observaciones opcionales.",
+    "detalle_discopatia": "Cinco observaciones opcionales: formato/hora/zona de datePublished y dateModified (4) y URL de autor (1). No se inventaron horas originales."
+  },
+  "seguimiento_4_semanas": "2027-01-12",
+  "indexacion": "URLs y canonical conservados; no se solicitaron indexaciones ni se realizaron redirecciones/retiradas de Fase B."
+}

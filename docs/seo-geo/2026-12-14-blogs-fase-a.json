@@ -154,7 +154,7 @@
       },
       "7_validacion": {
         "revision_medica": "Actualización autorizada para publicar por Annie; revisión posterior del Dr. en la herramienta privada. Sin atribuir una nueva fecha de aprobación.",
-        "pendiente": "Publicar y comprobar el HTML público; sin cambios de indexación.",
+        "pendiente": "Revisión médica posterior en la herramienta privada y medición SEO a cuatro semanas. La publicación y comprobación técnica están terminadas.",
         "geo_score": "No asignado: no se inventa una evaluación antes de comprobar el resultado.",
         "auditoria_local": {
           "url": "https://drcolumnavertebral.com/blog/degeneracion-discal/",
@@ -232,12 +232,86 @@
           },
           "limites": "Fuentes y render local comprobados; falta revisión médica posterior y verificación pública/validadores externos. Sin nuevo acceso a datos de Search Console."
         },
-        "correccion_2026_12_15": "Tablas comparadas byte por byte con 45bb186; cuatro FAQ originales recuperadas en fracturas; cifoplastia intacta; título de discopatía sincronizado por petición expresa."
+        "correccion_2026_12_15": "Tablas comparadas byte por byte con 45bb186; cuatro FAQ originales recuperadas en fracturas; cifoplastia intacta; título de discopatía sincronizado por petición expresa.",
+        "publicada_2026_12_15": {
+          "http": 200,
+          "auditoria": {
+            "url": "https://drcolumnavertebral.com/blog/degeneracion-discal/",
+            "status": 200,
+            "tipo": "Artículo",
+            "main_class": "blog-post-page phase-a-blog phase-a-restored",
+            "title": "Discopatía o disco desgastado: qué significa",
+            "description": "Discopatía y disco desgastado: qué significan en una resonancia, qué cambia si hay dolor y cuándo buscar una valoración por degeneración del disco.",
+            "h1": "Discopatía o disco desgastado: qué significa",
+            "canonical": "https://drcolumnavertebral.com/blog/degeneracion-discal/",
+            "robots": "max-image-preview:large",
+            "x_robots": "",
+            "schema": [
+              "BlogPosting",
+              "MedicalWebPage",
+              "Organization",
+              "Person",
+              "WebSite"
+            ],
+            "schema_ids": [
+              "https://drcolumnavertebral.com/#doctor",
+              "https://drcolumnavertebral.com/#website",
+              "https://drcolumnavertebral.com/blog/degeneracion-discal/#page"
+            ],
+            "palabras": 587,
+            "enlaces_internos": 64,
+            "tablas": 2,
+            "tablas_con_caption_o_thead": 2,
+            "th_scope": 15,
+            "revisado": true,
+            "aviso_medico": true,
+            "cta": true,
+            "faq": false,
+            "fuentes": true,
+            "fecha_visible": true,
+            "respuesta_directa_palabras": 54,
+            "citabilidad": 66,
+            "secciones": 7,
+            "h2": [
+              "¿Qué es la discopatía?",
+              "¿Disco desgastado significa enfermedad?",
+              "¿Qué significa en mi resonancia?",
+              "¿Cuándo pedir una valoración?",
+              "¿Cuándo acudir a urgencias?",
+              "Fuentes y alcance"
+            ],
+            "problemas": []
+          },
+          "movil_375x812": {
+            "ancho": 375,
+            "alto": 2657,
+            "pantallas": 3.27,
+            "sin_desbordes": true,
+            "tablas_sin_desborde": true
+          },
+          "escritorio_1440": {
+            "ancho": 1440,
+            "sin_desbordes": true,
+            "imagen_cargada": true
+          },
+          "schema_org": {
+            "errores": 0,
+            "advertencias": 0
+          },
+          "google_rich_results": {
+            "articulos_validos": 1,
+            "errores_criticos": 0,
+            "advertencias": "Opcionales, no bloquean la validez. Detalladas en discopatía: cinco, sobre fechas sin hora/zona y URL del autor."
+          }
+        }
       },
       "8_publicacion": {
-        "estado": "Preparado",
+        "estado": "Publicado y comprobado",
         "cluster": "Blog existente, sin URL nueva",
-        "seguimiento": "Comparar a las 4 semanas desde la publicación con la base de este documento; no se solicitan cambios de indexación durante la validación."
+        "seguimiento": "Comparar a las 4 semanas desde la publicación con la base de este documento; no se solicitan cambios de indexación durante la validación.",
+        "fecha_publicacion_actualizacion": "2026-12-15",
+        "seguimiento_4_semanas": "2027-01-12",
+        "indexacion": "Sin solicitudes nuevas de indexación, sin cambios de robots, redirecciones o retiradas de URLs."
       }
     },
     {
@@ -398,7 +472,7 @@
       },
       "7_validacion": {
         "revision_medica": "Actualización autorizada para publicar por Annie; revisión posterior del Dr. en la herramienta privada. Sin atribuir una nueva fecha de aprobación.",
-        "pendiente": "Publicar y comprobar el HTML público; sin cambios de indexación.",
+        "pendiente": "Revisión médica posterior en la herramienta privada y medición SEO a cuatro semanas. La publicación y comprobación técnica están terminadas.",
         "geo_score": "No asignado: no se inventa una evaluación antes de comprobar el resultado.",
         "auditoria_local": {
           "url": "https://drcolumnavertebral.com/blog/ortopedista-traumatologo-cirujano-de-columna/",
@@ -475,12 +549,87 @@
             "tecnico": 4
           },
           "limites": "Fuentes y render local comprobados; falta revisión médica posterior y verificación pública/validadores externos. Sin nuevo acceso a datos de Search Console."
+        },
+        "publicada_2026_12_15": {
+          "http": 200,
+          "auditoria": {
+            "url": "https://drcolumnavertebral.com/blog/ortopedista-traumatologo-cirujano-de-columna/",
+            "status": 200,
+            "tipo": "Artículo",
+            "main_class": "blog-post-page phase-a-blog",
+            "title": "Ortopedista, traumatólogo o cirujano | Dr. Iván del Castillo",
+            "description": "Diferencias entre ortopedista, traumatólogo y cirujano de columna en México: qué atiende cada uno y qué médico puede valorar la ciática o el dolor de espalda.",
+            "h1": "¿Ortopedista, traumatólogo o cirujano de columna? Quién es quién",
+            "canonical": "https://drcolumnavertebral.com/blog/ortopedista-traumatologo-cirujano-de-columna/",
+            "robots": "max-image-preview:large",
+            "x_robots": "",
+            "schema": [
+              "BlogPosting",
+              "MedicalWebPage",
+              "Organization",
+              "Person",
+              "WebSite"
+            ],
+            "schema_ids": [
+              "https://drcolumnavertebral.com/#doctor",
+              "https://drcolumnavertebral.com/#website",
+              "https://drcolumnavertebral.com/blog/ortopedista-traumatologo-cirujano-de-columna/#page"
+            ],
+            "palabras": 461,
+            "enlaces_internos": 66,
+            "tablas": 1,
+            "tablas_con_caption_o_thead": 1,
+            "th_scope": 6,
+            "revisado": true,
+            "aviso_medico": true,
+            "cta": true,
+            "faq": true,
+            "fuentes": true,
+            "fecha_visible": true,
+            "respuesta_directa_palabras": 27,
+            "citabilidad": 61,
+            "secciones": 7,
+            "h2": [
+              "¿Ortopedista y traumatólogo son lo mismo?",
+              "¿Y el cirujano de columna?",
+              "¿Qué médico trata la ciática?",
+              "¿Cuándo buscar atención urgente?",
+              "Preguntas frecuentes",
+              "Lecturas relacionadas",
+              "Fuentes y alcance"
+            ],
+            "problemas": []
+          },
+          "movil_375x812": {
+            "ancho": 375,
+            "alto": 2385,
+            "pantallas": 2.94,
+            "sin_desbordes": true,
+            "tablas_sin_desborde": true
+          },
+          "escritorio_1440": {
+            "ancho": 1440,
+            "sin_desbordes": true,
+            "imagen_cargada": true
+          },
+          "schema_org": {
+            "errores": 0,
+            "advertencias": 0
+          },
+          "google_rich_results": {
+            "articulos_validos": 1,
+            "errores_criticos": 0,
+            "advertencias": "Opcionales, no bloquean la validez. Detalladas en discopatía: cinco, sobre fechas sin hora/zona y URL del autor."
+          }
         }
       },
       "8_publicacion": {
-        "estado": "Preparado",
+        "estado": "Publicado y comprobado",
         "cluster": "Blog existente, sin URL nueva",
-        "seguimiento": "Comparar a las 4 semanas desde la publicación con la base de este documento; no se solicitan cambios de indexación durante la validación."
+        "seguimiento": "Comparar a las 4 semanas desde la publicación con la base de este documento; no se solicitan cambios de indexación durante la validación.",
+        "fecha_publicacion_actualizacion": "2026-12-15",
+        "seguimiento_4_semanas": "2027-01-12",
+        "indexacion": "Sin solicitudes nuevas de indexación, sin cambios de robots, redirecciones o retiradas de URLs."
       }
     },
     {
@@ -638,7 +787,7 @@
       },
       "7_validacion": {
         "revision_medica": "Actualización autorizada para publicar por Annie; revisión posterior del Dr. en la herramienta privada. Sin atribuir una nueva fecha de aprobación.",
-        "pendiente": "Publicar y comprobar el HTML público; sin cambios de indexación.",
+        "pendiente": "Revisión médica posterior en la herramienta privada y medición SEO a cuatro semanas. La publicación y comprobación técnica están terminadas.",
         "geo_score": "No asignado: no se inventa una evaluación antes de comprobar el resultado.",
         "auditoria_local": {
           "url": "https://drcolumnavertebral.com/blog/minima-invasion/",
@@ -714,12 +863,86 @@
             "tecnico": 4
           },
           "limites": "Fuentes y render local comprobados; falta revisión médica posterior y verificación pública/validadores externos. Sin nuevo acceso a datos de Search Console."
+        },
+        "publicada_2026_12_15": {
+          "http": 200,
+          "auditoria": {
+            "url": "https://drcolumnavertebral.com/blog/minima-invasion/",
+            "status": 200,
+            "tipo": "Artículo",
+            "main_class": "blog-post-page phase-a-blog",
+            "title": "Cirugía endoscópica de columna | Dr. Iván del Castillo",
+            "description": "Qué es la cirugía endoscópica de columna y cómo se compara con la microdiscectomía para una hernia lumbar. Conoce sus límites, riesgos y preguntas clave.",
+            "h1": "¿Qué es la cirugía endoscópica de columna?",
+            "canonical": "https://drcolumnavertebral.com/blog/minima-invasion/",
+            "robots": "max-image-preview:large",
+            "x_robots": "",
+            "schema": [
+              "BlogPosting",
+              "MedicalWebPage",
+              "Organization",
+              "Person",
+              "WebSite"
+            ],
+            "schema_ids": [
+              "https://drcolumnavertebral.com/#doctor",
+              "https://drcolumnavertebral.com/#website",
+              "https://drcolumnavertebral.com/blog/minima-invasion/#page"
+            ],
+            "palabras": 496,
+            "enlaces_internos": 63,
+            "tablas": 1,
+            "tablas_con_caption_o_thead": 1,
+            "th_scope": 6,
+            "revisado": true,
+            "aviso_medico": true,
+            "cta": true,
+            "faq": false,
+            "fuentes": true,
+            "fecha_visible": true,
+            "respuesta_directa_palabras": 56,
+            "citabilidad": 63,
+            "secciones": 7,
+            "h2": [
+              "¿En qué se diferencia de la microdiscectomía?",
+              "¿Cuándo puede considerarse?",
+              "¿Toda mínima invasión es endoscopia?",
+              "¿Qué riesgos y límites debo conocer?",
+              "¿Cuándo no esperar una consulta programada?",
+              "Fuentes y alcance"
+            ],
+            "problemas": []
+          },
+          "movil_375x812": {
+            "ancho": 375,
+            "alto": 2347,
+            "pantallas": 2.89,
+            "sin_desbordes": true,
+            "tablas_sin_desborde": true
+          },
+          "escritorio_1440": {
+            "ancho": 1440,
+            "sin_desbordes": true,
+            "imagen_cargada": true
+          },
+          "schema_org": {
+            "errores": 0,
+            "advertencias": 0
+          },
+          "google_rich_results": {
+            "articulos_validos": 1,
+            "errores_criticos": 0,
+            "advertencias": "Opcionales, no bloquean la validez. Detalladas en discopatía: cinco, sobre fechas sin hora/zona y URL del autor."
+          }
         }
       },
       "8_publicacion": {
-        "estado": "Preparado",
+        "estado": "Publicado y comprobado",
         "cluster": "Blog existente, sin URL nueva",
-        "seguimiento": "Comparar a las 4 semanas desde la publicación con la base de este documento; no se solicitan cambios de indexación durante la validación."
+        "seguimiento": "Comparar a las 4 semanas desde la publicación con la base de este documento; no se solicitan cambios de indexación durante la validación.",
+        "fecha_publicacion_actualizacion": "2026-12-15",
+        "seguimiento_4_semanas": "2027-01-12",
+        "indexacion": "Sin solicitudes nuevas de indexación, sin cambios de robots, redirecciones o retiradas de URLs."
       }
     },
     {
@@ -906,7 +1129,7 @@
       },
       "7_validacion": {
         "revision_medica": "Actualización autorizada para publicar por Annie; revisión posterior del Dr. en la herramienta privada. Sin atribuir una nueva fecha de aprobación.",
-        "pendiente": "Publicar y comprobar el HTML público; sin cambios de indexación.",
+        "pendiente": "Revisión médica posterior en la herramienta privada y medición SEO a cuatro semanas. La publicación y comprobación técnica están terminadas.",
         "geo_score": "No asignado: no se inventa una evaluación antes de comprobar el resultado.",
         "auditoria_local": {
           "url": "https://drcolumnavertebral.com/blog/hernia-de-disco/",
@@ -981,12 +1204,85 @@
             "tecnico": 4
           },
           "limites": "Fuentes y render local comprobados; falta revisión médica posterior y verificación pública/validadores externos. Sin nuevo acceso a datos de Search Console."
+        },
+        "publicada_2026_12_15": {
+          "http": 200,
+          "auditoria": {
+            "url": "https://drcolumnavertebral.com/blog/hernia-de-disco/",
+            "status": 200,
+            "tipo": "Artículo",
+            "main_class": "blog-post-page phase-a-blog",
+            "title": "Protrusión y extrusión discal | Dr. Iván del Castillo",
+            "description": "Diferencias entre protrusión y extrusión discal en una resonancia: qué describen, cómo se relacionan con los síntomas y por qué no deciden por sí solas operar.",
+            "h1": "Protrusión y extrusión discal: diferencias",
+            "canonical": "https://drcolumnavertebral.com/blog/hernia-de-disco/",
+            "robots": "max-image-preview:large",
+            "x_robots": "",
+            "schema": [
+              "BlogPosting",
+              "MedicalWebPage",
+              "Organization",
+              "Person",
+              "WebSite"
+            ],
+            "schema_ids": [
+              "https://drcolumnavertebral.com/#doctor",
+              "https://drcolumnavertebral.com/#website",
+              "https://drcolumnavertebral.com/blog/hernia-de-disco/#page"
+            ],
+            "palabras": 507,
+            "enlaces_internos": 64,
+            "tablas": 2,
+            "tablas_con_caption_o_thead": 2,
+            "th_scope": 12,
+            "revisado": true,
+            "aviso_medico": true,
+            "cta": true,
+            "faq": false,
+            "fuentes": true,
+            "fecha_visible": true,
+            "respuesta_directa_palabras": 47,
+            "citabilidad": 55,
+            "secciones": 6,
+            "h2": [
+              "¿Cuál es la diferencia entre protrusión y extrusión?",
+              "¿Protrusión o extrusión significa cirugía?",
+              "¿Qué cambia si el disco es cervical o lumbar?",
+              "¿Qué síntomas requieren atención urgente?",
+              "Fuentes y alcance"
+            ],
+            "problemas": []
+          },
+          "movil_375x812": {
+            "ancho": 375,
+            "alto": 2422,
+            "pantallas": 2.98,
+            "sin_desbordes": true,
+            "tablas_sin_desborde": true
+          },
+          "escritorio_1440": {
+            "ancho": 1440,
+            "sin_desbordes": true,
+            "imagen_cargada": true
+          },
+          "schema_org": {
+            "errores": 0,
+            "advertencias": 0
+          },
+          "google_rich_results": {
+            "articulos_validos": 1,
+            "errores_criticos": 0,
+            "advertencias": "Opcionales, no bloquean la validez. Detalladas en discopatía: cinco, sobre fechas sin hora/zona y URL del autor."
+          }
         }
       },
       "8_publicacion": {
-        "estado": "Preparado",
+        "estado": "Publicado y comprobado",
         "cluster": "Blog existente, sin URL nueva",
-        "seguimiento": "Comparar a las 4 semanas desde la publicación con la base de este documento; no se solicitan cambios de indexación durante la validación."
+        "seguimiento": "Comparar a las 4 semanas desde la publicación con la base de este documento; no se solicitan cambios de indexación durante la validación.",
+        "fecha_publicacion_actualizacion": "2026-12-15",
+        "seguimiento_4_semanas": "2027-01-12",
+        "indexacion": "Sin solicitudes nuevas de indexación, sin cambios de robots, redirecciones o retiradas de URLs."
       }
     },
     {
@@ -1179,7 +1475,7 @@
       },
       "7_validacion": {
         "revision_medica": "Actualización autorizada para publicar por Annie; revisión posterior del Dr. en la herramienta privada. Sin atribuir una nueva fecha de aprobación.",
-        "pendiente": "Publicar y comprobar el HTML público; sin cambios de indexación.",
+        "pendiente": "Revisión médica posterior en la herramienta privada y medición SEO a cuatro semanas. La publicación y comprobación técnica están terminadas.",
         "geo_score": "No asignado: no se inventa una evaluación antes de comprobar el resultado.",
         "auditoria_local": {
           "url": "https://drcolumnavertebral.com/blog/fusion-cervical-anterior/",
@@ -1260,12 +1556,91 @@
             "tecnico": 4
           },
           "limites": "Fuentes y render local comprobados; falta revisión médica posterior y verificación pública/validadores externos. Sin nuevo acceso a datos de Search Console."
+        },
+        "publicada_2026_12_15": {
+          "http": 200,
+          "auditoria": {
+            "url": "https://drcolumnavertebral.com/blog/fusion-cervical-anterior/",
+            "status": 200,
+            "tipo": "Artículo",
+            "main_class": "blog-post-page phase-a-blog",
+            "title": "Fusión cervical anterior (ACDF) | Dr. Iván del Castillo",
+            "description": "Qué es la fusión cervical anterior o ACDF, cuándo se considera, sus pasos y riesgos del acceso por el cuello y señales que requieren atención urgente.",
+            "h1": "Fusión cervical anterior: ¿qué es una ACDF?",
+            "canonical": "https://drcolumnavertebral.com/blog/fusion-cervical-anterior/",
+            "robots": "max-image-preview:large",
+            "x_robots": "",
+            "schema": [
+              "Answer",
+              "BlogPosting",
+              "FAQPage",
+              "MedicalWebPage",
+              "Organization",
+              "Person",
+              "Question",
+              "WebSite"
+            ],
+            "schema_ids": [
+              "https://drcolumnavertebral.com/#doctor",
+              "https://drcolumnavertebral.com/#website",
+              "https://drcolumnavertebral.com/blog/fusion-cervical-anterior/#faq",
+              "https://drcolumnavertebral.com/blog/fusion-cervical-anterior/#page"
+            ],
+            "palabras": 514,
+            "enlaces_internos": 65,
+            "tablas": 1,
+            "tablas_con_caption_o_thead": 1,
+            "th_scope": 5,
+            "revisado": true,
+            "aviso_medico": true,
+            "cta": true,
+            "faq": true,
+            "fuentes": true,
+            "fecha_visible": true,
+            "respuesta_directa_palabras": 47,
+            "citabilidad": 67,
+            "secciones": 7,
+            "h2": [
+              "¿Cuándo se considera una ACDF?",
+              "¿Cómo se hace, paso a paso?",
+              "¿Qué riesgos tiene el abordaje anterior?",
+              "¿Cuándo acudir a urgencias después de operarme?",
+              "Preguntas frecuentes",
+              "¿Dónde consultar recuperación y alternativas?",
+              "Fuentes y alcance"
+            ],
+            "problemas": []
+          },
+          "movil_375x812": {
+            "ancho": 375,
+            "alto": 2497,
+            "pantallas": 3.08,
+            "sin_desbordes": true,
+            "tablas_sin_desborde": true
+          },
+          "escritorio_1440": {
+            "ancho": 1440,
+            "sin_desbordes": true,
+            "imagen_cargada": true
+          },
+          "schema_org": {
+            "errores": 0,
+            "advertencias": 0
+          },
+          "google_rich_results": {
+            "articulos_validos": 1,
+            "errores_criticos": 0,
+            "advertencias": "Opcionales, no bloquean la validez. Detalladas en discopatía: cinco, sobre fechas sin hora/zona y URL del autor."
+          }
         }
       },
       "8_publicacion": {
-        "estado": "Preparado",
+        "estado": "Publicado y comprobado",
         "cluster": "Blog existente, sin URL nueva",
-        "seguimiento": "Comparar a las 4 semanas desde la publicación con la base de este documento; no se solicitan cambios de indexación durante la validación."
+        "seguimiento": "Comparar a las 4 semanas desde la publicación con la base de este documento; no se solicitan cambios de indexación durante la validación.",
+        "fecha_publicacion_actualizacion": "2026-12-15",
+        "seguimiento_4_semanas": "2027-01-12",
+        "indexacion": "Sin solicitudes nuevas de indexación, sin cambios de robots, redirecciones o retiradas de URLs."
       }
     },
     {
@@ -1424,7 +1799,7 @@
       },
       "7_validacion": {
         "revision_medica": "Actualización autorizada para publicar por Annie; revisión posterior del Dr. en la herramienta privada. Sin atribuir una nueva fecha de aprobación.",
-        "pendiente": "Publicar y comprobar el HTML público; sin cambios de indexación.",
+        "pendiente": "Revisión médica posterior en la herramienta privada y medición SEO a cuatro semanas. La publicación y comprobación técnica están terminadas.",
         "geo_score": "No asignado: no se inventa una evaluación antes de comprobar el resultado.",
         "auditoria_local": {
           "url": "https://drcolumnavertebral.com/blog/fractura-vertebral-caida-osteoporosis/",
@@ -1503,27 +1878,114 @@
           },
           "limites": "Fuentes y render local comprobados; falta revisión médica posterior y verificación pública/validadores externos. Sin nuevo acceso a datos de Search Console."
         },
-        "correccion_2026_12_15": "Tablas comparadas byte por byte con 45bb186; cuatro FAQ originales recuperadas en fracturas; cifoplastia intacta; título de discopatía sincronizado por petición expresa."
+        "correccion_2026_12_15": "Tablas comparadas byte por byte con 45bb186; cuatro FAQ originales recuperadas en fracturas; cifoplastia intacta; título de discopatía sincronizado por petición expresa.",
+        "publicada_2026_12_15": {
+          "http": 200,
+          "auditoria": {
+            "url": "https://drcolumnavertebral.com/blog/fractura-vertebral-caida-osteoporosis/",
+            "status": 200,
+            "tipo": "Artículo",
+            "main_class": "blog-post-page phase-a-blog phase-a-restored",
+            "title": "Caída de espalda: consecuencias | Dr. Iván del Castillo",
+            "description": "Consecuencias de una caída de espalda: cuándo sospechar una fractura por osteoporosis, qué es la cifoplastia y por qué no todas las fracturas la necesitan.",
+            "h1": "Caída de espalda: consecuencias y cuándo puede ser una fractura",
+            "canonical": "https://drcolumnavertebral.com/blog/fractura-vertebral-caida-osteoporosis/",
+            "robots": "max-image-preview:large",
+            "x_robots": "",
+            "schema": [
+              "BlogPosting",
+              "MedicalWebPage",
+              "Organization",
+              "Person",
+              "WebSite"
+            ],
+            "schema_ids": [
+              "https://drcolumnavertebral.com/#doctor",
+              "https://drcolumnavertebral.com/#website",
+              "https://drcolumnavertebral.com/blog/fractura-vertebral-caida-osteoporosis/#page"
+            ],
+            "palabras": 604,
+            "enlaces_internos": 65,
+            "tablas": 1,
+            "tablas_con_caption_o_thead": 1,
+            "th_scope": 8,
+            "revisado": true,
+            "aviso_medico": true,
+            "cta": true,
+            "faq": true,
+            "fuentes": true,
+            "fecha_visible": true,
+            "respuesta_directa_palabras": 43,
+            "citabilidad": 59,
+            "secciones": 7,
+            "h2": [
+              "¿Cómo distinguir un golpe de una fractura?",
+              "¿Qué pasa si hay una fractura?",
+              "¿Qué es la cifoplastia?",
+              "¿Cuándo acudir a urgencias?",
+              "Preguntas frecuentes",
+              "Lectura relacionada",
+              "Fuentes y alcance"
+            ],
+            "problemas": []
+          },
+          "movil_375x812": {
+            "ancho": 375,
+            "alto": 2656,
+            "pantallas": 3.27,
+            "sin_desbordes": true,
+            "tablas_sin_desborde": true
+          },
+          "escritorio_1440": {
+            "ancho": 1440,
+            "sin_desbordes": true,
+            "imagen_cargada": true
+          },
+          "schema_org": {
+            "errores": 0,
+            "advertencias": 0
+          },
+          "google_rich_results": {
+            "articulos_validos": 1,
+            "errores_criticos": 0,
+            "advertencias": "Opcionales, no bloquean la validez. Detalladas en discopatía: cinco, sobre fechas sin hora/zona y URL del autor."
+          }
+        }
       },
       "8_publicacion": {
-        "estado": "Preparado",
+        "estado": "Publicado y comprobado",
         "cluster": "Blog existente, sin URL nueva",
-        "seguimiento": "Comparar a las 4 semanas desde la publicación con la base de este documento; no se solicitan cambios de indexación durante la validación."
+        "seguimiento": "Comparar a las 4 semanas desde la publicación con la base de este documento; no se solicitan cambios de indexación durante la validación.",
+        "fecha_publicacion_actualizacion": "2026-12-15",
+        "seguimiento_4_semanas": "2027-01-12",
+        "indexacion": "Sin solicitudes nuevas de indexación, sin cambios de robots, redirecciones o retiradas de URLs."
       }
     }
   ],
   "publicacion": {
-    "estado": "Listo para instalar tras acceso de Annie; todavía sin publicar WordPress",
+    "estado": "Publicado y comprobado en producción",
     "paginas_antes_y_despues": 163,
     "fase_b_sin_cambios": true,
     "indexacion": "No se cambian robots, canonical, sitemap, redirecciones ni se solicita indexación.",
-    "revision_4_semanas_prevista": "Calcular desde la publicación real; todavía no se han instalado los cambios.",
+    "revision_4_semanas_prevista": "2027-01-12",
     "fuente_commit": "f4167e4b05c40b62a3583480936372fc79dd72e3",
     "tema_version": "1.5.86",
     "tema_commit": "a7b4c32",
     "tema_zip_sha256": "17bf60959a2fb17fb0fdc1367eccde04421e2d72551e32fdc811599f83a8885e",
     "verificador_tema": "OK: 163 páginas, enlaces locales, recursos y regresión; payload de dos blogs restaurados comprobado.",
-    "fecha_publicacion": null
+    "fecha_publicacion": "2026-12-15",
+    "sincronizacion": {
+      "creadas": 0,
+      "actualizadas": 163
+    },
+    "limpieza_cache": "Solicitada en GoDaddy → Tools → Limpiar caché; contenido nuevo comprobado en producción.",
+    "auditoria_publica": {
+      "paginas": 6,
+      "problemas": 0,
+      "enlaces_salientes": 18,
+      "enlaces_contextuales_entrantes": 19,
+      "sitemap": 160
+    }
   },
   "ajustes_de_enlaces": [
     {
@@ -1650,7 +2112,7 @@
   "correccion_2026_12_15": {
     "solicitante": "Annie",
     "referencia_original": "45bb186",
-    "estado": "Guardada en GitHub; tema reconstruido y verificado; publicación pendiente",
+    "estado": "Publicada y comprobada; tablas/FAQ originales y cifoplastia íntegra verificadas en producción",
     "tablas_y_preguntas": "Texto original íntegro; no se ocultan filas ni preguntas en móvil",
     "titulo_discopatia": "Discopatía o disco desgastado: qué significa",
     "nota_titulo": "El título exacto solicitado por Annie se mantiene sin sufijo de marca en título/H1/Open Graph/Twitter/JSON-LD/tarjeta.",
@@ -1658,5 +2120,6 @@
     "fuente_commit": "f4167e4b05c40b62a3583480936372fc79dd72e3",
     "tema_version": "1.5.86",
     "tema_commit": "a7b4c32"
-  }
+  },
+  "nota_enlaces_cabecera": "La matriz inicial contenía 20 sustituciones en archivos HTML: 19 son enlaces contextuales publicados. La restante está en una cabecera local de columna/hernia-de-disco-ciatica-y-radiculopatia/index.html, fuera de <main>; el empaquetador usa una cabecera común tomada de Inicio y no la importa. No se cuenta como cambio público ni como enlace faltante."
 }
