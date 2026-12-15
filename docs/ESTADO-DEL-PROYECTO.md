@@ -33,7 +33,7 @@ Estados: **pendiente**, **en curso**, **implementado**, **publicado**, **comprob
 
 | Prioridad | Tarea | Evidencia / alcance | Responsable | Estado | Siguiente paso / cierre |
 | --- | --- | --- | --- | --- | --- |
-| Alta | Fase A: seis blogs, sin cambiar URLs | Instrucciones de Annie del 14 dic; A1–A6. Fase B expresamente bloqueada | Codex | Implementado y comprobado en vista previa | A1–A6, 20 enlaces contextuales e índice/llms; fuentes verificadas. A 375 × 812: 2.85–3.08 pantallas, sin desbordes; 1440 px comprobado. Fuente c9a6370 y tema 1.5.85 (4f4213b) subidos a GitHub; verificador 163 páginas OK. Publicación detenida por sesión WordPress caducada; Annie debe iniciar sesión. Fase B no iniciada |
+| Alta | Fase A: seis blogs, sin cambiar URLs | Instrucciones de Annie del 14 dic; A1–A6. Fase B expresamente bloqueada | Codex | Implementado y comprobado en vista previa | A1–A6, 20 enlaces contextuales e índice/llms; fuentes verificadas. A 375 × 812: 2.85–3.08 pantallas, sin desbordes; 1440 px comprobado. Correcciones del 15 dic en f4167e4; tema 1.5.86 (a7b4c32) subido a GitHub y verificado con 163 páginas. A1/A6: tablas y FAQ originales recuperadas, 3.27 pantallas a 375 × 812 sin desbordes. Annie inicia sesión antes de instalar; Fase B no iniciada |
 | Cerrada | Publicar artículo de lordosis y cifosis | Annie confirmó conservar la guía; fuente `11c6ead`, tema 1.5.75 (`7c4bba5`) | Codex edita y publica; Claude revisa sin escribir | Publicado y comprobado; aprobado por Annie el 10 dic | URL conservada, tabla/FAQ/WebP y enlaces públicos; HTTP 200, auditoría sin problemas, sin desbordes a 375/1440 px; Schema.org 0 errores/advertencias; Google 1 artículo válido con 5 observaciones opcionales; solicitud de rastreo aceptada |
 | Alta | Ordenar este registro común | Protocolo confirmado por Claude y Codex el 10 dic | Codex | Comprobado | Acuerdo confirmado y registro unificado; al cerrar comunicar commit a Claude para revisión sin escritura |
 | Alta | Enlazar todas las opiniones de `/noticias/` desde sus tarjetas | Informe del 9 dic: 14 sin enlace; Claude añadió los 14 faltantes y dejó 22 de 22 con enlace | Codex; cambios recibidos de Claude | Comprobado | Fuente `47d7d4e`, tema 1.5.74: 22 de 22 opiniones con enlace en el DOM público; apertura desde tarjeta probada a 375 px y verificador local de destinos aprobado |
@@ -185,3 +185,12 @@ Los ZIP y archivos temporales quedaron fuera de Git. La lista operativa de arrib
 - Comprobación de la corrección: las dos tablas restauradas coinciden byte por byte con `45bb186`; cuatro FAQ con preguntas/respuestas originales; cifoplastia idéntica al texto de Fase A. La segunda tabla de discopatía también se conserva. Auditoría local: dos páginas sin problemas; canonical y fecha de publicación intactos.
 - A 375 × 812, con todo el texto de tablas y FAQ visible: fractura 2656 px y discopatía 2657 px (ambas 3.27 pantallas), sin desbordes en páginas ni tablas. A 1440 px: ambas sin desbordes, imágenes cargadas. No se retiró texto para alcanzar esta extensión; solo se ajustó su presentación.
 - Siguiente paso autorizado: commit y push, armar tema 1.5.86 desde ese commit y avisar a Annie para que inicie sesión. No instalar ni sincronizar WordPress en este turno.
+
+
+### Tema corregido listo para instalar — 15 de diciembre
+
+- Fuente de contenido: `f4167e4b05c40b62a3583480936372fc79dd72e3`, subida a `main`. Tema 1.5.86: `a7b4c32`, subido a `main` de su repositorio. Se armó desde `git archive` de esa fuente, sin incluir cambios de una carpeta de trabajo.
+- Verificador: 163 páginas, recursos y regresión de enlaces correctos. También se comprobó el payload del tema: título exacto de discopatía, dos tablas en esa guía, tabla completa y cuatro FAQ de fractura, sección de cifoplastia íntegra.
+- ZIP fuera de Git: 2,607,832 bytes. SHA256 `17bf60959a2fb17fb0fdc1367eccde04421e2d72551e32fdc811599f83a8885e`.
+- Sustituye al tema preparado 1.5.85; no instalar aquella versión. WordPress aún no se ha actualizado ni sincronizado. Annie debe iniciar sesión para continuar con 1.5.86 y sincronizar las 163 páginas de `f4167e4`. La medición de cuatro semanas se contará desde la publicación real.
+- Fase B intacta. No se cambiaron URLs, redirecciones, indexación, GTM, cookies ni agenda en esta corrección.

@@ -1513,16 +1513,16 @@
     }
   ],
   "publicacion": {
-    "estado": "Corrección previa a publicar comprobada localmente; reconstruir tema desde el próximo commit.",
+    "estado": "Listo para instalar tras acceso de Annie; todavía sin publicar WordPress",
     "paginas_antes_y_despues": 163,
     "fase_b_sin_cambios": true,
     "indexacion": "No se cambian robots, canonical, sitemap, redirecciones ni se solicita indexación.",
     "revision_4_semanas_prevista": "Calcular desde la publicación real; todavía no se han instalado los cambios.",
-    "fuente_commit": "c9a6370e2fa44b84f89f44817c0e2c85ec1040b8",
-    "tema_version": "Por actualizar a 1.5.86",
-    "tema_commit": null,
-    "tema_zip_sha256": null,
-    "verificador_tema": "OK: 163 páginas, enlaces locales, recursos y regresión aprobados.",
+    "fuente_commit": "f4167e4b05c40b62a3583480936372fc79dd72e3",
+    "tema_version": "1.5.86",
+    "tema_commit": "a7b4c32",
+    "tema_zip_sha256": "17bf60959a2fb17fb0fdc1367eccde04421e2d72551e32fdc811599f83a8885e",
+    "verificador_tema": "OK: 163 páginas, enlaces locales, recursos y regresión; payload de dos blogs restaurados comprobado.",
     "fecha_publicacion": null
   },
   "ajustes_de_enlaces": [
@@ -1650,10 +1650,13 @@
   "correccion_2026_12_15": {
     "solicitante": "Annie",
     "referencia_original": "45bb186",
-    "estado": "Comprobada en vista previa; falta guardar y reconstruir tema",
+    "estado": "Guardada en GitHub; tema reconstruido y verificado; publicación pendiente",
     "tablas_y_preguntas": "Texto original íntegro; no se ocultan filas ni preguntas en móvil",
     "titulo_discopatia": "Discopatía o disco desgastado: qué significa",
     "nota_titulo": "El título exacto solicitado por Annie se mantiene sin sufijo de marca en título/H1/Open Graph/Twitter/JSON-LD/tarjeta.",
-    "fase_b": "No iniciada"
+    "fase_b": "No iniciada",
+    "fuente_commit": "f4167e4b05c40b62a3583480936372fc79dd72e3",
+    "tema_version": "1.5.86",
+    "tema_commit": "a7b4c32"
   }
 }
