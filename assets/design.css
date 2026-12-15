@@ -3089,3 +3089,22 @@ html.story-modal-open { overflow: hidden; }
 @media (max-width: 620px) {
   .design-medunit main.phase-a-blog .sources > p { display: none; }
 }
+
+/* Restauraciones solicitadas el 15 dic: texto íntegro, presentación móvil compacta. */
+@media (max-width: 620px) {
+  .design-medunit main.phase-a-restored .wrap { margin-inline: 16px; }
+  .design-medunit main.phase-a-restored .page-head h1 { font-size: 24px; }
+  .design-medunit main.phase-a-restored .prose { font-size: 13.5px; line-height: 1.35; }
+  .design-medunit main.phase-a-restored .prose h2 { font-size: 17px; margin: 10px 0 5px; }
+  .design-medunit main.phase-a-restored .prose > section { padding-block: 3px; }
+  .design-medunit main.phase-a-restored .compare-table th,
+  .design-medunit main.phase-a-restored .compare-table td { padding: 4px; }
+  .design-medunit main.phase-a-restored .faq-restored h3 { display: inline; font-size: 13.5px; font-weight: 700; margin: 0; }
+  .design-medunit main.phase-a-restored .faq-restored h3::after { content: " "; }
+  .design-medunit main.phase-a-restored .faq-restored p { display: inline; margin: 0; }
+  .design-medunit main.phase-a-restored .faq-restored p::after { content: ""; display: block; margin-bottom: 7px; }
+}
+
+@media (max-width: 620px) {
+  .design-medunit main.phase-a-restored .compare-table table:has(thead th:nth-child(4)) thead th:first-child { width: 28%; }
+}

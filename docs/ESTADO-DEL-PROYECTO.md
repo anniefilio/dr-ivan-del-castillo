@@ -1,4 +1,4 @@
-# Estado del proyecto — actualizado el 14 de diciembre de 2026
+# Estado del proyecto — actualizado el 15 de diciembre de 2026
 
 Registro de cierre y pendientes. Distingue evidencia actual, pruebas históricas y tareas aún sin comprobar. No sustituye las notas médicas del doctor ni una inspección de cuentas privadas.
 
@@ -173,3 +173,15 @@ Los ZIP y archivos temporales quedaron fuera de Git. La lista operativa de arrib
 - Tema armado con `git archive HEAD` de `c9a6370`; verificador aprobó las 163 páginas, recursos y regresión de enlaces. ZIP generado fuera de Git: 2,607,106 bytes; SHA256 `13f7e450568529e309f5fc8d80e85754fb3ff07e5409eff3166fa8070a4a76b1`.
 - Al entrar en Temas, WordPress mostró «Tu sesión ha expirado». El acceso mediante GoDaddy también requiere iniciar sesión. No se introdujeron contraseñas ni se aceptaron términos. No se ha instalado el ZIP ni sincronizado el importador; no dar la Fase A por publicada ni comprobada en producción.
 - Al retomar: iniciar sesión, instalar 1.5.85, sincronizar las 163 páginas de `c9a6370`, limpiar caché y comprobar las seis rutas en escritorio/móvil, HTML, canonical, fechas, schema, enlaces y sitemap. Registrar la fecha real y comparar a las cuatro semanas. Fase B permanece bloqueada.
+
+
+## Corrección solicitada por Annie antes de publicar — 15 de diciembre de 2026
+
+- Responsable: Codex. Corrección implementada y comprobada en vista previa; sin iniciar Fase B ni publicar WordPress.
+- Fractura vertebral: restaurar de `45bb186` la tabla completa, incluida «Con el movimiento», las menciones originales de mayores de 50, cortisona y sin golpe claro, y las cuatro FAQ. Se conserva íntegra la sección nueva de cifoplastia.
+- Discopatía: H1, título, JSON-LD, Open Graph, Twitter y tarjeta idénticos: «Discopatía o disco desgastado: qué significa». Restaurar la tabla de hallazgos frecuentes de resonancia, conservando también la otra tabla de comparación ya preparada.
+- Fechas originales y canonical conservados; `dateModified` 15 dic. Medición móvil y reconstrucción desde commit pendientes. El tema 1.5.85 queda sustituido por el que se prepare con esta corrección y no debe instalarse.
+
+- Comprobación de la corrección: las dos tablas restauradas coinciden byte por byte con `45bb186`; cuatro FAQ con preguntas/respuestas originales; cifoplastia idéntica al texto de Fase A. La segunda tabla de discopatía también se conserva. Auditoría local: dos páginas sin problemas; canonical y fecha de publicación intactos.
+- A 375 × 812, con todo el texto de tablas y FAQ visible: fractura 2656 px y discopatía 2657 px (ambas 3.27 pantallas), sin desbordes en páginas ni tablas. A 1440 px: ambas sin desbordes, imágenes cargadas. No se retiró texto para alcanzar esta extensión; solo se ajustó su presentación.
+- Siguiente paso autorizado: commit y push, armar tema 1.5.86 desde ese commit y avisar a Annie para que inicie sesión. No instalar ni sincronizar WordPress en este turno.
