@@ -33,7 +33,7 @@ Estados: **pendiente**, **en curso**, **implementado**, **publicado**, **comprob
 
 | Prioridad | Tarea | Evidencia / alcance | Responsable | Estado | Siguiente paso / cierre |
 | --- | --- | --- | --- | --- | --- |
-| Alta | Fase A: seis blogs, sin cambiar URLs | Instrucciones de Annie del 14 dic; A1–A6. Fase B expresamente bloqueada | Codex | Implementado y comprobado en vista previa | A1–A6, 20 enlaces contextuales e índice/llms; fuentes verificadas. A 375 × 812: 2.85–3.08 pantallas, sin desbordes; 1440 px comprobado. Falta commit, tema y publicación; Fase B no iniciada |
+| Alta | Fase A: seis blogs, sin cambiar URLs | Instrucciones de Annie del 14 dic; A1–A6. Fase B expresamente bloqueada | Codex | Implementado y comprobado en vista previa | A1–A6, 20 enlaces contextuales e índice/llms; fuentes verificadas. A 375 × 812: 2.85–3.08 pantallas, sin desbordes; 1440 px comprobado. Fuente c9a6370 y tema 1.5.85 (4f4213b) subidos a GitHub; verificador 163 páginas OK. Publicación detenida por sesión WordPress caducada; Annie debe iniciar sesión. Fase B no iniciada |
 | Cerrada | Publicar artículo de lordosis y cifosis | Annie confirmó conservar la guía; fuente `11c6ead`, tema 1.5.75 (`7c4bba5`) | Codex edita y publica; Claude revisa sin escribir | Publicado y comprobado; aprobado por Annie el 10 dic | URL conservada, tabla/FAQ/WebP y enlaces públicos; HTTP 200, auditoría sin problemas, sin desbordes a 375/1440 px; Schema.org 0 errores/advertencias; Google 1 artículo válido con 5 observaciones opcionales; solicitud de rastreo aceptada |
 | Alta | Ordenar este registro común | Protocolo confirmado por Claude y Codex el 10 dic | Codex | Comprobado | Acuerdo confirmado y registro unificado; al cerrar comunicar commit a Claude para revisión sin escritura |
 | Alta | Enlazar todas las opiniones de `/noticias/` desde sus tarjetas | Informe del 9 dic: 14 sin enlace; Claude añadió los 14 faltantes y dejó 22 de 22 con enlace | Codex; cambios recibidos de Claude | Comprobado | Fuente `47d7d4e`, tema 1.5.74: 22 de 22 opiniones con enlace en el DOM público; apertura desde tarjeta probada a 375 px y verificador local de destinos aprobado |
@@ -165,3 +165,11 @@ Los ZIP y archivos temporales quedaron fuera de Git. La lista operativa de arrib
 - Auditoría local del HTML transformado para producción: seis páginas sin problemas; no sustituye la verificación HTTP posterior. JSON-LD parseado y FAQ de ACDF sincronizadas con el texto visible. Informe de ocho bloques: `docs/seo-geo/2026-12-14-blogs-fase-a.json`.
 - Revisión médica: estas actualizaciones se publican con el flujo de revisión posterior acordado por Annie; falta revisar el texto nuevo en la herramienta privada. No se extiende la aprobación del 10 dic ni se inventa una nueva fecha `lastReviewed`. No hay etiquetas de revisión pendiente en páginas públicas.
 - Publicación: pendiente de instalar y comprobar el tema. Comparación SEO a las cuatro semanas: 11 ene 2027 si se publica hoy, contra los datos del documento de Claude; no se inventan métricas recientes ni se solicita indexación durante la validación del 8 dic.
+
+
+### Entrega preparada de Fase A; publicación aún pendiente
+
+- Fuente `c9a6370e2fa44b84f89f44817c0e2c85ec1040b8` y tema 1.5.85 en `4f4213b`, ambos subidos a `main` antes de intentar instalar.
+- Tema armado con `git archive HEAD` de `c9a6370`; verificador aprobó las 163 páginas, recursos y regresión de enlaces. ZIP generado fuera de Git: 2,607,106 bytes; SHA256 `13f7e450568529e309f5fc8d80e85754fb3ff07e5409eff3166fa8070a4a76b1`.
+- Al entrar en Temas, WordPress mostró «Tu sesión ha expirado». El acceso mediante GoDaddy también requiere iniciar sesión. No se introdujeron contraseñas ni se aceptaron términos. No se ha instalado el ZIP ni sincronizado el importador; no dar la Fase A por publicada ni comprobada en producción.
+- Al retomar: iniciar sesión, instalar 1.5.85, sincronizar las 163 páginas de `c9a6370`, limpiar caché y comprobar las seis rutas en escritorio/móvil, HTML, canonical, fechas, schema, enlaces y sitemap. Registrar la fecha real y comparar a las cuatro semanas. Fase B permanece bloqueada.

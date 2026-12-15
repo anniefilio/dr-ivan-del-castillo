@@ -1508,11 +1508,17 @@
     }
   ],
   "publicacion": {
-    "estado": "Comprobado en vista previa; falta publicación",
+    "estado": "Pendiente: sesión WordPress caducada; requiere acceso de Annie para instalar y sincronizar.",
     "paginas_antes_y_despues": 163,
     "fase_b_sin_cambios": true,
     "indexacion": "No se cambian robots, canonical, sitemap, redirecciones ni se solicita indexación.",
-    "revision_4_semanas_prevista": "2027-01-11 si se publica el 2026-12-14; fecha por confirmar al cierre."
+    "revision_4_semanas_prevista": "Calcular desde la publicación real; todavía no se han instalado los cambios.",
+    "fuente_commit": "c9a6370e2fa44b84f89f44817c0e2c85ec1040b8",
+    "tema_version": "1.5.85",
+    "tema_commit": "4f4213b",
+    "tema_zip_sha256": "13f7e450568529e309f5fc8d80e85754fb3ff07e5409eff3166fa8070a4a76b1",
+    "verificador_tema": "OK: 163 páginas, enlaces locales, recursos y regresión aprobados.",
+    "fecha_publicacion": null
   },
   "ajustes_de_enlaces": [
     {
