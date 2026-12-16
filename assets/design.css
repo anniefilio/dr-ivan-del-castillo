@@ -1771,8 +1771,14 @@ html{scroll-padding-top:112px}
 
 /* The booking form sits inside the dark hero band: keep the card's text dark and readable. */
 .design-medunit .hero .visit-access { color: #fff; padding-block: 8px 18px; }
-.design-medunit .hero .visit-access .visit-calendar { color: #fff; border-color: #ffffff80; }
-.design-medunit .hero .visit-access .visit-calendar .ico { color: #a9c4d4; }
+.design-medunit .hero .visit-access .visit-calendar {
+  color: #123451; background: #F8F8F5; border: 2px solid #F8F8F5;
+  border-radius: 8px; padding: 10px 18px; min-height: 48px; font-weight: 700;
+  text-decoration: none; transition: background-color .15s, border-color .15s;
+}
+.design-medunit .hero .visit-access .visit-calendar:hover { background: #E8F0F4; border-color: #E8F0F4; }
+.design-medunit .hero .visit-access .visit-calendar:focus-visible { outline: 2px solid #F8F8F5; outline-offset: 3px; }
+.design-medunit .hero .visit-access .visit-calendar .ico { color: inherit; }
 .design-medunit .hero .visit-form { color: var(--ink); box-shadow: 0 14px 34px #0b14302e; }
 .design-medunit .hero .visit-form label,
 .design-medunit .hero .visit-form .field-label { color: var(--ink); }
