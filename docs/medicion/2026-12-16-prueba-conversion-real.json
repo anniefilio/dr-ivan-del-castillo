@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-16",
+  "container": "GTM-MQMHWNXK",
+  "published_source": "3f0580c24de3571d620e6cc5091e1972be0c526c",
+  "visual_theme_commit": "401c3ab",
+  "visual_theme_version": "1.5.88",
+  "visual_publication": "pending: Chrome native control timed out; requires WordPress session in in-app browser",
+  "actual_test": {
+    "synthetic_booking": true,
+    "test_name": "PRUEBA WEB GTM Cancelar",
+    "server_confirmed_and_redirected": true,
+    "event": "appointment_confirmed",
+    "tag_assistant_event": 26,
+    "ads_tag": "cita agendada",
+    "ads_destination": "AW-862102643",
+    "tag_status": "Completada",
+    "activation_count_after_booking": 1,
+    "activation_count_after_cancellation_and_thanks_reload": 1,
+    "hit_observed": "Cita agendada - Gracias",
+    "cancellation_status_observed": "Gracias por avisarnos. Puedes elegir una nueva fecha cuando lo necesites.",
+    "test_cancelled": true
+  },
+  "other_public_tags_observed": [
+    "Google Ads RMT",
+    "Google Ads AW-7927664848"
+  ],
+  "account_mapping": "The general tag AW-7927664848 and conversion destination AW-862102643 differ; account/campaign mapping has not been verified. No changes made to GTM.",
+  "scope": "Observed in fresh anonymous Tag Assistant session; proves existing conversion trigger and hit, not campaign attribution. No fake conversion event was injected."
+}

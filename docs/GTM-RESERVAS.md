@@ -55,3 +55,10 @@ Se conservaron el ID y la etiqueta de conversión de Ads y los controles de cons
 Esta prueba comprueba el disparador y su deduplicación. No equivale a una conversión atribuida a una campaña: no se simuló un clic de anuncio ni se envió un identificador publicitario falso.
 
 Los eventos `appointment_click`, `phone_click` y `whatsapp_click` son interacciones de contacto; no tratarlos como prueba de cita confirmada. La atribución a un anuncio requiere tráfico y elegibilidad reales: comprobar el disparador no garantiza que los informes publicitarios atribuyan una conversión.
+
+
+## Repetición real de la prueba: 16 de diciembre de 2026
+
+Ante una captura con «No se ha encontrado ninguna etiqueta de Google», se abrió una sesión nueva de Tag Assistant en Gracias. Detectó GTM y GA4. Una visita directa no activó «cita agendada». Después se creó una única reserva sintética autorizada: la confirmación del servidor redirigió a Gracias, se recibió `appointment_confirmed` (mensaje 26), la etiqueta de Ads se activó una vez y quedó «Completada». En «Hits enviados» apareció «Cita agendada - Gracias», AW-862102643. La cita se canceló; navegar y recargar Gracias no duplicó esa activación.
+
+La etiqueta general añadida al contenedor como «Google Ads AW-7927664848» corresponde a otro destino y se activa al inicializar, no es la conversión «cita agendada». Debe verificarse a qué destino pertenecen las campañas actuales antes de modificar la etiqueta. No se cambiaron IDs, disparadores ni versiones de GTM durante esta prueba. Informe: `docs/medicion/2026-12-16-prueba-conversion-real.json`.
