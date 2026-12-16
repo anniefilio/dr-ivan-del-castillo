@@ -3114,3 +3114,48 @@ html.story-modal-open { overflow: hidden; }
 @media (max-width: 620px) {
   .design-medunit main.phase-a-restored .compare-table table:has(thead th:nth-child(4)) thead th:first-child { width: 28%; }
 }
+
+/* Inicio más corto en celular (regla de Annie de los 3 scrolls). */
+.design-medunit.is-home .hero-slider .home-mobile-booking .button { width: auto; min-height: 44px; padding: 0 22px; font-size: 15px; }
+@media (max-width: 780px) {
+  .design-medunit.is-home .hero-slider .home-mobile-booking { display: flex; justify-content: flex-start; margin-top: 14px; }
+  .design-medunit.is-home .hero-slider .home-mobile-booking .button { flex: 0 0 auto; width: auto; }
+  .design-medunit.is-home .visit-form-intro, .design-medunit.is-home .visit-inline-form { display: none; }
+  .design-medunit.is-home .visit-form { padding: 14px; font-size: 13.5px; line-height: 1.45; }
+  .design-medunit.is-home .visit-form > p { margin: 0; font-size: 13px; line-height: 1.4; }
+  .design-medunit.is-home .visit-facts { margin-bottom: 8px; gap: 4px; }
+  .design-medunit.is-home .visit-facts li { font-size: 13.5px; line-height: 1.4; }
+  .design-medunit.is-home .orientation-cards { gap: 10px; }
+  .design-medunit.is-home .card.orientation-card { display: grid; grid-template-columns: 108px minmax(0, 1fr); border-radius: 14px; }
+  .design-medunit.is-home .orientation-visual { width: 100%; height: 100%; min-height: 0; aspect-ratio: auto; }
+  .design-medunit.is-home .orientation-visual .mv-stage, .design-medunit.is-home .orientation-visual img { width: 100%; height: 100%; object-fit: cover; }
+  .design-medunit.is-home .orientation-content { padding: 12px 14px; }
+  .design-medunit.is-home .orientation-card h3 { margin: 0 0 4px; font-size: 18px; }
+  .design-medunit.is-home .orientation-card p { margin: 0; font-size: 13.5px; line-height: 1.4; }
+  .design-medunit.is-home .orientation-card b { display: none; }
+  .design-medunit.is-home .local-links { margin-top: 16px; padding: 0; }
+  .design-medunit.is-home ul.local-chips { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin: 8px 0 0; }
+  .design-medunit.is-home ul.local-chips::-webkit-scrollbar { display: none; }
+  .design-medunit.is-home ul.local-chips li { flex: 0 0 auto; }
+  .design-medunit.is-home ul.local-chips a { white-space: nowrap; }
+  .design-medunit.is-home .patient-stories-note { margin-top: 8px; font-size: 11.5px; line-height: 1.4; }
+  .design-medunit.is-home .hero-slider .herocopy { padding: 16px 0 14px; }
+  .design-medunit.is-home .hero-slider #hero-title { margin: 4px 0 8px; }
+  .design-medunit.is-home .hero-slider #hero-description { font-size: 15px; line-height: 1.45; }
+  .design-medunit.is-home .hero-slider .portrait.slider-photos { width: 184px; margin-bottom: 8px; }
+  .design-medunit.is-home .visit-access.visit-compact { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0 10px; }
+  .design-medunit.is-home .visit-access.visit-compact > h2 { margin: 0; font-size: 16px; white-space: nowrap; }
+  .design-medunit.is-home .visit-access.visit-compact > .visit-form { grid-column: 1 / -1; }
+  .design-medunit.is-home .hero .visit-access .visit-calendar { min-height: 44px; margin: 0; padding: 8px 12px; font-size: 13.5px; }
+  .design-medunit.is-home .patient-stories-heading { margin-bottom: 10px; }
+  .design-medunit.is-home .patient-stories-heading p { display: none; }
+  .design-medunit.is-home .page-cta { margin-block: 12px; }
+  .design-medunit.is-home .patient-reviews { margin-block: 4px 8px; }
+  .design-medunit.is-home .patient-stories { padding-bottom: 10px; }
+  .design-medunit.is-home .orientation-content { padding-block: 9px; }
+  .design-medunit.is-home .page-cta .post-cta { padding: 14px; }
+  .design-medunit.is-home .page-cta .post-cta-ico { display: none; }
+  .design-medunit.is-home .page-cta .post-cta .post-cta-title { font-size: 19px; line-height: 1.25; }
+  .design-medunit.is-home .page-cta .post-cta p:not(.post-cta-title) { font-size: 14px; line-height: 1.4; }
+  .design-medunit.is-home .page-cta .post-cta > div { row-gap: 8px; }
+}

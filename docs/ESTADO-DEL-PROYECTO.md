@@ -256,3 +256,10 @@ Este cierre sustituye los estados «pendiente de acceso» de las entregas prepar
 - AW-7927664848 (etiquetas «Google Ads RMT» y «Google Ads AW-7927664848») no aparece en las páginas revisadas de esa cuenta; su origen sigue sin identificar. Annie decide si las pausa en GTM.
 - Para decidir por Annie: `appointment_click` es conversión principal en el mismo objetivo «Reservas de cita», por lo que un clic en «Agendar» cuenta junto a las citas confirmadas. Se sugiere pasarla a secundaria. Claude no cambió nada en Ads ni en GTM.
 - Pendiente detectado: Inicio mide 5.47 pantallas a 375 × 812, por encima de la regla de los 3 scrolls.
+
+
+## Inicio en 3 pantallas en celular (16 de diciembre, Claude)
+
+- Annie aprobó el borrador. Inicio baja de 5.47 a 3.00 pantallas a 375 × 812 (hasta 780 px de ancho); en computadora no cambia. Solo CSS.
+- En celular se oculta el formulario de WhatsApp de Inicio (quedan los dos botones de agenda, Llamar y el botón flotante de WhatsApp), la frase de los videos y «Más info» de las tarjetas. El botón «Solicitar primera consulta» toma el ancho de su texto.
+- Publicación: tema 1.5.89.
