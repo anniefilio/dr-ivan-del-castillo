@@ -246,3 +246,13 @@ Este cierre sustituye los estados «pendiente de acceso» de las entregas prepar
 - Hallazgo adicional: el contenedor público incluye ahora etiquetas «Google Ads RMT» y «Google Ads AW-7927664848». La etiqueta general AW-7927664848 se activa al inicializar; la conversión «cita agendada» sigue enviándose a AW-862102643. Se debe comprobar cuál corresponde a las campañas actuales antes de cambiar IDs o crear conversiones. No es una comprobación de atribución publicitaria.
 - El nuevo contraste está en GitHub: fuente `3f0580c2`, tema 1.5.88 `401c3ab`, ZIP 2,606,051 bytes SHA256 `09d22a766aba5d422cef6524988e3796bb88ab0add4c0728842780ddac2763a4`. La publicación visual sigue pendiente: el control nativo de Chrome devuelve tiempos de espera. Se abrió el acceso a GoDaddy en el navegador integrado como alternativa; requiere inicio de sesión de Annie. No se presenta el color nuevo como publicado.
 - Evidencia: `docs/medicion/2026-12-16-prueba-conversion-real.json`. Ambos repositorios quedan guardados; no se inicia Fase B.
+
+
+## Tema 1.5.88 publicado y cuenta de Ads identificada (16 de diciembre, Claude)
+
+- Annie pidió a Claude terminar lo que Codex dejó al agotar su límite de uso. Sustituye los estados «publicación visual pendiente» anteriores.
+- Publicado: fuente `3f0580c2`, tema 1.5.88 (`401c3ab`), mismo ZIP preparado por Codex (SHA256 coincide). WordPress pasó de 1.5.87 a 1.5.88: 0 páginas creadas, 163 actualizadas, caché vaciada. El botón «Ver horarios disponibles» se comprobó en Inicio a 375 y 1280 px: fondo #F8F8F5, texto #123451, 48 px de alto, enlace a /agendar-cita/, sin desbordes.
+- Google Ads, solo lectura: la cuenta con campañas activas es «Dr Ivan Castillo» y usa **AW-862102643**. Ahí está la conversión «Cita agendada - Gracias» (principal, recuento «Una», ventana de 90 días), así que la etiqueta «cita agendada» envía al destino correcto. Aún muestra «Esperando conversiones» con 0 en los 30 días hasta el 15 dic.
+- AW-7927664848 (etiquetas «Google Ads RMT» y «Google Ads AW-7927664848») no aparece en las páginas revisadas de esa cuenta; su origen sigue sin identificar. Annie decide si las pausa en GTM.
+- Para decidir por Annie: `appointment_click` es conversión principal en el mismo objetivo «Reservas de cita», por lo que un clic en «Agendar» cuenta junto a las citas confirmadas. Se sugiere pasarla a secundaria. Claude no cambió nada en Ads ni en GTM.
+- Pendiente detectado: Inicio mide 5.47 pantallas a 375 × 812, por encima de la regla de los 3 scrolls.
