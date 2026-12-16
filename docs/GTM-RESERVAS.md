@@ -9,6 +9,12 @@ La marca temporal de reserva solo se crea después de verificar la respuesta del
 El enlace del pie «Cookies y medición» abre el aviso de privacidad actualizado. Las herramientas pueden utilizar cookies; retirar el banner no significa eliminar las cookies de Google o Microsoft. Las notas que siguen describen el comportamiento histórico y no la configuración vigente.
 
 
+## Comprobación de la publicación automática (16 de diciembre)
+
+Plugin 1.0.6 y tema 1.5.87 instalados desde `bc35679`; tema guardado como `d8d2fff`. Las 163 páginas públicas usan el cargador v6. En el navegador se observaron GTM-MQMHWNXK, GA4 G-F9YPDKJ64X y Clarity sin interacción previa, en inicio y ambas Gracias. No hay banner ni desbordes a 375 px. Los archivos publicados del cargador, la reserva y la confirmación coinciden con GitHub. Pasan 16 pruebas Node de medición, reservas y protección de cancelaciones.
+
+No se generó una reserva ni se emitió un evento falso para probar conversiones en este turno. La carga comprobada no demuestra atribución a una campaña. Informe: `docs/medicion/2026-12-16-automatica-publicada.json`.
+
 ## Hallazgo del 9 de diciembre de 2026
 
 Se inspeccionó en Google Tag Manager la versión pública 7 (3 de diciembre). La etiqueta Google Ads «cita agendada» usa el activador «cita agendada - página de gracias»: vista de página con `Page Path` igual a `/agendar-cita/gracias/`. Ese disparador también cuenta visitas directas y recargas; no demuestra una reserva.

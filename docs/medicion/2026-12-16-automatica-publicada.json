@@ -1,0 +1,1567 @@
+{
+  "date": "2026-12-16",
+  "pages_checked": 163,
+  "pages_ok": 163,
+  "failures": [],
+  "scripts": [
+    {
+      "url": "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6",
+      "status": 200,
+      "container_present": true,
+      "container_ids": [
+        "GTM-MQMHWNXK"
+      ]
+    }
+  ],
+  "thanks": [
+    {
+      "route": "agendar-cita/gracias",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "primera-consulta/gracias",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    }
+  ],
+  "results": [
+    {
+      "route": "",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "agendar-cita",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "atencion",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "cancelar-cita",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "cirujano-de-columna-cdmx",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "cirujano-hernia-discal-cdmx",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "columna",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "contacto",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "criterios-editoriales",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "datos-personales",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "doctor",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "especialista-ciatica-cdmx",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "especialista-en-columna-hospital-angeles-metropolitano",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "especialista-estenosis-lumbar-cdmx",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "espondilolistesis-tratamiento-cdmx",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "mejor-cirujano-de-columna-cdmx",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "mielopatia-cervical-tratamiento-cdmx",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "perfil-profesional",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "primera-consulta",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "privacidad",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "procedimientos",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "segunda-opinion",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "terminos",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "uso-aceptable",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "videos",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "agendar-cita/gracias",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "atencion/casos-complejos-y-segunda-opinion",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "atencion/deformidades-y-alineacion",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "atencion/desgaste-y-canal-estrecho",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "atencion/dolor-mecanico-y-muscular",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "atencion/fracturas-y-traumatismos",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "atencion/hernias-y-nervios",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/bloqueos-en-la-columna-son-peligrosos",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/ciatica-en-el-embarazo",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/ciatica-que-no-se-quita",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/ciatica-u-otro-dolor-de-pierna",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/cirugia-columna-barras-tornillos",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/cirugia-columna-cervical",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/cirugia-estenosis-lumbar-descompresion",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/cirugia-lumbar-hernia-l4-l5",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/cirugia-minima-invasion-recuperacion",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/como-dormir-con-ciatica",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/como-evitar-desgaste-discos",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/como-saber-si-necesito-cirugia-de-columna",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/como-saber-si-tengo-escoliosis",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/cuando-ir-con-cirujano-de-columna",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/cuanto-dura-la-ciatica",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/curvas-normales-de-la-columna",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/degeneracion-discal",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/discos-intervertebrales",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/dolor-cuello-mano-dormida",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/dolor-de-cabeza-en-la-nuca",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/dolor-de-cuello-al-despertar",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/dolor-de-cuello-y-cabeza",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/dolor-de-cuello-y-nuca",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/dolor-despues-de-cirugia-de-columna",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/dolor-en-medio-de-la-espalda",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/dolor-espalda-baja-que-ayuda",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/dolor-espalda-ciatica",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/dolor-espalda-lado-izquierdo-o-derecho",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/dolor-espalda-menopausia-osteoporosis",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/dolor-espalda-senales-de-alarma",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/dolor-lumbar-descanso-o-movimiento",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/ejercicios-escoliosis-metodo-schroth",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/ejercicios-para-el-cuello",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/ejercicios-para-hernia-discal",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/ejercicios-para-la-ciatica",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/ejercicios-para-la-lumbalgia",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/es-bueno-caminar-estenosis-lumbar",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/escoliosis-grave-cuando-se-opera",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/escoliosis-y-esclerosis-es-lo-mismo",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/escoliosis",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/espondilolistesis-ejercicios-que-evitar",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/espondilolistesis",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/estenosis-cervical",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/estenosis-lumbar-tratamiento",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/estenosis-lumbar",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/fisioterapeuta-ortopedista-o-cirujano",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/fractura-vertebral-caida-osteoporosis",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/fracturas-columna-accidente",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/fusion-cervical-anterior",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/fusion-cervical-o-protesis",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/hernia-de-disco",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/hernia-discal-cervical",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/huesos-de-la-columna-vertebral",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/infeccion-coagulos-despues-cirugia-columna",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/lumbalgia-que-es-y-como-se-cura",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/mielomalacia-cervical",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/mielopatia-cervical-c5-c6",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/mielopatia-cervical-cirugia",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/mielopatia-cervical-tiene-cura",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/mielopatia-cervical",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/mielopatia-diagnostico",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/mielopatia-sintomas",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/mielopatia",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/minima-invasion",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/nervios-de-la-columna-vertebral",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/ortopedista-traumatologo-cirujano-de-columna",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/precio-cirugia-lumbar-inr",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/preparar-segunda-opinion",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/primera-consulta",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/protesis-disco-cervical",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/que-es-la-ciatica-sintomas",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/que-hace-un-traumatologo",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/que-pasa-si-no-me-opero-hernia",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/quedar-paralitico-hernia-cirugia-columna",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/rectificacion-columna-cervical",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/recuperacion-fusion-cervical",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/regreso-a-casa-cirugia-columna",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/resonancia-o-radiografia-dolor-lumbar",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/riesgos-cirugia-de-columna",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/riesgos-cirugia-lumbar-y-cervical",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/secuelas-cirugia-columna-lumbar",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/sintomas-estenosis-lumbar",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/sintomas-hernia-discal-lumbar-y-cervical",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "blog/tipos-de-escoliosis",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "columna/degeneracion-discal",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "columna/dolor-cervical-y-lumbar",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "columna/dolor-despues-de-cirugia",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "columna/escoliosis-y-otras-deformidades",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "columna/espondilolistesis-e-inestabilidad",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "columna/estenosis-cervical-y-lumbar",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "columna/fracturas-y-traumatismos",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "columna/hernia-de-disco-ciatica-y-radiculopatia",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "columna/mielopatia-y-compresion-nerviosa",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/calidad-osea-cervical",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/cementacion-vertebral",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/complicaciones-cervical",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/discos-fracturas",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/doble-compresion",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/edad-cervical",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/escoliosis-nf1",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/fijacion-cervical",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/fractura-odontoides",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/fusion-deformidad",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/glp1-columna",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/ia-resonancias",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/implantes-cervicales",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/infecciones-columna",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/infiltracion-espera",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/navegacion-lumbar",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/opioides-aclaraciones",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/opioides-lumbar",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/opioides-mielopatia",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/plasma-rico-plaquetas",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/tabaquismo-cirugia-lumbar",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "noticias/vancomicina-lumbar",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "primera-consulta/gracias",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "procedimientos/alif-xlif",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "procedimientos/cirugia-de-revision",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "procedimientos/cuando-considerar-cirugia",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "procedimientos/curvaturas-y-fracturas",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "procedimientos/descompresion",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "procedimientos/discectomia",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "procedimientos/fusion-vertebral",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "procedimientos/minima-invasion",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "procedimientos/olif",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "procedimientos/recuperacion",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "doctor/equipo/dr-jose-augusto-ruiz-gurria",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "doctor/equipo/dra-carmen-maria-chavez-pina",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    },
+    {
+      "route": "doctor/equipo/dra-jimena-guerra-villarreal",
+      "status": 200,
+      "consent_loaders": [
+        "https://drcolumnavertebral.com/wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6"
+      ],
+      "direct_gtm": [],
+      "ok": true
+    }
+  ],
+  "source_commit": "bc35679ffaec420f50a7cbac517760a79df11ccc",
+  "theme_commit": "d8d2fff",
+  "theme_version": "1.5.87",
+  "plugin_version": "1.0.6",
+  "asset_checks": {
+    "assets": [
+      {
+        "asset": "wp-content/plugins/ivan-consent/assets/cookie-consent.js?v=6",
+        "matches_github": true,
+        "sha256": "949875719e9f8f606f62b8b1fc605dca2d6b2d8ee19006533620ae8b92fcd1d0"
+      },
+      {
+        "asset": "wp-content/themes/dr-ivan-del-castillo/assets/booking.js",
+        "matches_github": true,
+        "sha256": "b63736f7436aa99e744f1e9d94dffd779f77f8cbeac56c452832c31473b77232"
+      },
+      {
+        "asset": "wp-content/themes/dr-ivan-del-castillo/assets/booking-confirmation.js",
+        "matches_github": true,
+        "sha256": "6390d193bc781f4b5658c6472596727b3f7d121513ac1ff0407314fa42c4bec2"
+      }
+    ],
+    "privacy_automatic": true,
+    "privacy_no_prompt": true,
+    "privacy_footer": true
+  },
+  "browser": {
+    "gtm": "GTM-MQMHWNXK",
+    "analytics": "G-F9YPDKJ64X",
+    "clarity": "zg7219747v",
+    "automatic_load_observed": [
+      "/",
+      "/agendar-cita/gracias/",
+      "/primera-consulta/gracias/"
+    ],
+    "cookie_banner_present": false,
+    "mobile_checks": [
+      {
+        "route": "primera-consulta/gracias",
+        "viewport_width": 375,
+        "scroll_width": 375
+      },
+      {
+        "route": "agendar-cita/gracias",
+        "viewport_width": 375,
+        "scroll_width": 375
+      }
+    ],
+    "desktop_home": {
+      "viewport_width": 1440,
+      "scroll_width": 1440
+    },
+    "thanks_noindex_preserved": true,
+    "new_test_bookings": 0
+  },
+  "node_tests": {
+    "passed": 16,
+    "failed": 0
+  },
+  "limitations": [
+    "Se comprobó carga de bibliotecas; no equivale a atribución publicitaria ni prueba de una reserva nueva."
+  ]
+}
