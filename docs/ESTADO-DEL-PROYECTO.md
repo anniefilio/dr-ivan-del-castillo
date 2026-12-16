@@ -43,7 +43,7 @@ Estados: **pendiente**, **en curso**, **implementado**, **publicado**, **comprob
 | Media | Igualar horario en perfiles externos | Annie confirmó lunes a viernes 11:00–20:00; Facebook figuraba 10:00 | Annie: perfiles externos; Codex: sitio y schema | Pendiente fuera del sitio | Verificar Facebook, Google y Doctoralia; registrar cada perfil comprobado |
 | Media | Decidir retirada de `priceRange` de portada | Recomendación del informe del 9 dic | Annie decide; ejecución por asignar | Pendiente | Confirmar decisión antes de cambiar schema |
 | Alta | Cruzar consultas con páginas en Search Console | Los 28 días del 10 dic preceden casi por completo a las landings del 9 dic | Codex, propuesto para lectura | Pendiente | Identificar URLs por consulta, país y dispositivo antes de recomendar cambios; comparar del 29 al 31 dic, sin promesa de posición |
-| Alta | Investigar caída de mielopatía | Caída del 98% comunicada en el plan; cambios de estructura el 8 dic | Codex, propuesto para lectura | Pendiente | Revisar cifras absolutas, periodos iguales, indexación y consultas por URL y por conjunto; no fusionar páginas sin diagnóstico |
+| Alta | Investigar caída de mielopatía | Search Console, leído el 16 dic: caída temporal del 1 al 7 dic, anterior a los cambios del 8 dic; impresiones ya recuperadas en conjunto. Detalle al final | Claude, solo lectura, por encargo de Annie | Comprobado | No fusionar ni cambiar títulos por esta caída; volver a medir el 12 ene 2027, con atención a la guía de cirugía |
 | Media | Valorar mejora de `/columna/` | Índice breve de padecimientos; landing local ya publicada | Por asignar, con aprobación de Annie | Pendiente | Mantener función de índice y enlazar landing/agenda; no duplicar el título de `/cirujano-de-columna-cdmx/` |
 | Media | Revisar intención de «ortopedista cdmx» | Existe un blog comparativo; su existencia no demuestra que cubra la intención local | Por asignar | Pendiente, segunda fase | Revisar consulta y página antes de decidir qué URL reforzar |
 | Media | Contrastar restantes hallazgos SEO y rendimiento | Informe del 9 dic citado por Claude: 64 títulos, 22 descripciones, carga de Doctoralia en agenda, INP 350 ms, schema `@graph`, encabezados de seguridad, seguros y perfiles | Por asignar | Pendiente de revalidar | Separar mediciones históricas de fallos actuales; verificar presencia real del componente antes de modificar; revisión propuesta 8 ene 2027 |
@@ -263,3 +263,32 @@ Este cierre sustituye los estados «pendiente de acceso» de las entregas prepar
 - Annie aprobó el borrador. Inicio baja de 5.47 a 3.00 pantallas a 375 × 812 (hasta 780 px de ancho); en computadora no cambia. Solo CSS.
 - En celular se oculta el formulario de WhatsApp de Inicio (quedan los dos botones de agenda, Llamar y el botón flotante de WhatsApp), la frase de los videos y «Más info» de las tarjetas. El botón «Solicitar primera consulta» toma el ancho de su texto.
 - Publicación: tema 1.5.89.
+
+
+## Diagnóstico de mielopatía — 16 de diciembre de 2026
+
+Lectura de Search Console hecha por Claude en el Chrome de Annie, por encargo suyo. No se cambió el sitio, la indexación ni Search Console. Filtro: búsqueda web, páginas cuya URL contiene «miel», todos los países y dispositivos. Los datos más recientes pueden ajustarse.
+
+| Semana | Impresiones | Clics | Posición media |
+| --- | --- | --- | --- |
+| 24–30 nov | 1,370 (aprox.) | 5 | 18.7 |
+| 1–7 dic | 282 | 1 | 42.7 |
+| 8–14 dic | 1,240 (aprox.) | 6 | 16.7 |
+
+| Página | 24–30 nov | 1–7 dic | 8–14 dic |
+| --- | --- | --- | --- |
+| `/blog/mielopatia/` | 514 | 34 | 363 |
+| `/blog/mielomalacia-cervical/` | 457 | 29 | 237 |
+| `/blog/mielopatia-cervical/` | 149 | 169 | 141 |
+| `/blog/mielopatia-cervical-cirugia/` | 151 | 25 | 4 |
+| `/blog/mielopatia-sintomas/` | 87 | 8 | 83 |
+| `/columna/mielopatia-y-compresion-nerviosa/` | 8 | 17 | 15 |
+| `/blog/mielopatia-cervical-c5-c6/` (nueva) | sin datos | sin datos | 187 |
+| `/blog/mielopatia-cervical-tiene-cura/` (nueva) | sin datos | sin datos | 165 |
+
+- La caída semanal fue de cerca del 79 %, no del 98 %: esa cifra no se reprodujo con estos periodos.
+- Los cambios de títulos del 8 dic no la causaron: ya había ocurrido. La causa de la bajada no queda demostrada. El sitio llevaba pocas semanas en el informe de indexación y las posiciones oscilaban.
+- La recuperación coincide con los cambios, pero también con una subida de todo el sitio (791 impresiones el 8 dic; 3,301 el 14 dic). No se atribuye a los cambios.
+- La recuperación del conjunto depende en parte de dos páginas nuevas (352 impresiones). Sin las páginas nuevas, las anteriores siguen cerca de un 36 % por debajo de la semana del 24 nov.
+- `/blog/mielopatia-cervical-cirugia/` no se recuperó, pero Google la tiene indexada. Antes salía sobre todo por «grados», «tiene cura» y «C5-C6», que ahora tienen página propia; bajó el 2 dic, antes de que existieran. Ahora sale poco y alrededor de la posición 10.
+- Decisión de Annie del 16 dic: no crear copias `.md` de las páginas; se conserva solo `llms.txt`.
