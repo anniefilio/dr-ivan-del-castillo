@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Iván — Cookies y privacidad
- * Description: Publicación conjunta de textos legales y Consent Mode v2 básico; Analytics exclusivamente desde GTM.
- * Version: 1.0.5
+ * Description: Medición automática desde GTM y publicación conjunta de textos legales, sin aviso de cookies.
+ * Version: 1.0.6
  * Requires PHP: 7.4
  */
 if (!defined('ABSPATH')) { exit; }
@@ -13,10 +13,10 @@ register_activation_hook(__FILE__, function () {
     }
 });
 
-// Runs only AFTER this plugin is active: the banner is available before any new
-// legal text can be served. Both texts are delivered in this one release.
+// Runs only AFTER this plugin is active: the automatic loader is available before the
+// updated privacy text is served. Both are delivered in this release.
 add_action('init', function () {
-    if (get_option('ivanc_release_version') === '1.0.0') { return; }
+    if (get_option('ivanc_release_version') === '1.0.6') { return; }
     $records = json_decode(file_get_contents(__DIR__ . '/legal.json'), true);
     if (!is_array($records) || count($records) !== 2) { return; }
     $published = new DateTimeImmutable('now', new DateTimeZone('America/Mexico_City'));
@@ -44,14 +44,13 @@ add_action('init', function () {
         update_post_meta($result, '_ivan_schema', wp_slash('<script type="application/ld+json">' . wp_json_encode($schema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . '</script>'));
     }
     update_option('ivanc_release_date', $iso, false);
-    update_option('ivanc_release_version', '1.0.0', false);
+    update_option('ivanc_release_version', '1.0.6', false);
 });
 
 add_action('wp_head', function () {
     $base = plugin_dir_url(__FILE__) . 'assets/';
-    echo '<link rel="stylesheet" href="' . esc_url($base . 'cookie-consent.css?v=5') . '">';
-    // Synchronous: establishes denied defaults before any Google library.
-    echo '<script src="' . esc_url($base . 'cookie-consent.js?v=5') . '"></script>';
+    // Synchronous: establishes automatic measurement before any Google library.
+    echo '<script src="' . esc_url($base . 'cookie-consent.js?v=6') . '"></script>';
 }, -100);
 
 add_action('template_redirect', function () {
@@ -61,9 +60,8 @@ add_action('template_redirect', function () {
         // This makes the release safe even when the existing theme is updated.
         $html = preg_replace('~<script\\b[^>]*src=["\']https://www\\.googletagmanager\\.com/gtm\\.js\\?id=GTM-MQMHWNXK["\'][^>]*>\\s*</script>~i', '', $html);
         $html = preg_replace('~(*UCP)<script>\\s*window\\.dataLayer\\s*=\\s*window\\.dataLayer\\s*\\|\\|\\s*\\[\\];\\s*function\\s+gtag\\(\\)\\{dataLayer\\.push\\(arguments\\);\\}\\s*gtag\\(["\']js["\'],\\s*new Date\\(\\)\\);\\s*</script>~u', '', $html);
-        if (strpos($html, 'data-cookie-preferences') === false) {
-            $html = preg_replace('~(<nav class="foot-legal"[^>]*>.*?)(</nav>)~s', '$1<a href="#preferencias-cookies" data-cookie-preferences>Preferencias de cookies</a>$2', $html, 1);
-        }
+        // Cached theme footers may still link to the retired preferences dialog.
+        $html = preg_replace('~<a\b[^>]*data-cookie-preferences[^>]*>Preferencias de cookies</a>~i', '<a href="' . esc_url(home_url('/privacidad/#cookies')) . '">Cookies y medición</a>', $html);
         return $html;
     });
 }, 0);

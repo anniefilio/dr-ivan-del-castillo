@@ -1,4 +1,4 @@
-# Estado del proyecto — actualizado el 15 de diciembre de 2026
+# Estado del proyecto — actualizado el 16 de diciembre de 2026
 
 Registro de cierre y pendientes. Distingue evidencia actual, pruebas históricas y tareas aún sin comprobar. No sustituye las notas médicas del doctor ni una inspección de cuentas privadas.
 
@@ -220,3 +220,11 @@ Este cierre sustituye los estados «pendiente de acceso» de las entregas prepar
 - Revisión médica del texto nuevo: permanece en el flujo privado posterior acordado por Annie; no se marca como aprobada por pasar pruebas técnicas. Claude puede revisar el resultado publicado sin escribir ni publicar.
 - Fecha real de esta actualización: 15 dic 2026. Comparar impresiones, clics y posición el **12 ene 2027**, cuatro semanas después, con los datos base del documento del 14 dic. No se creó un recordatorio automático.
 - Evidencia: `docs/seo-geo/2026-12-15-fase-a-publicada.json` y entrega actualizada `docs/seo-geo/2026-12-14-blogs-fase-a.json`. GTM, cookies y agenda permanecen fuera de este cambio.
+
+
+## Medición automática solicitada por Annie (16 de diciembre)
+
+- Petición expresa: quitar el aviso y que GTM y Google Analytics lean el sitio automáticamente. Sustituye el acuerdo previo de esperar aceptación, sin habilitar publicidad personalizada.
+- Cargador único de GTM-MQMHWNXK en el dominio público, sin banner ni registro ficticio de consentimiento. Ambas páginas de gracias quedan cubiertas. Los enlaces antiguos de preferencias se sustituyen por «Cookies y medición» y el aviso de privacidad describe la carga automática.
+- Se elimina la dependencia de la antigua cookie para medir reservas confirmadas. Se mantienen la validación del servidor, la marca temporal sin datos personales y la deduplicación de `appointment_confirmed`.
+- Estado: implementado y 16 pruebas Node aprobadas (carga automática, sin banner, datos mínimos, confirmación única, errores y cancelación). Pendiente de publicar plugin 1.0.6 y tema 1.5.87 y comprobar en producción. Fase B sin iniciar.

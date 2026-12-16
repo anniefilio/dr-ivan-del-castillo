@@ -38,13 +38,13 @@ test('only a verified response matching the selected slot redirects once',async(
 test('conflict, network errors, malformed success or wrong slot never redirect',async()=>{
  for(const options of [{networkError:true},{status:409},{status:503},{status:422},{payload:{status:'pending'}},{payload:{status:'confirmed',reference:'x',slotId:'other',start:'2026-11-30T18:00:00Z'}}]){const app=await setup(options);assert.equal(app.requests.filter(r=>r.options.method==='POST').length,1);assert.equal(app.redirects.length,0);assert.equal(app.storage.has('ivan_booking_confirmation_v1'),false);}
 });
-test('consent required and redirect restricted to same-origin thank-you path',async()=>{
+test('form privacy acceptance required and redirect restricted to same-origin thank-you path',async()=>{
  assert.equal((await setup({privacy:false})).requests.filter(r=>r.options.method==='POST').length,0);
  for(const thanks of ['https://evil.invalid/agendar-cita/gracias/','/otra/','/agendar-cita/gracias/?email=test@example.invalid','/agendar-cita/gracias/#x'])assert.equal((await setup({thanks})).redirects.length,0);
 });
 
-test('a confirmed booking still redirects without storing optional measurement when cookies are rejected',async()=>{
+test('a confirmed booking redirects and measures without depending on an old cookie choice',async()=>{
  const app=await setup({analytics:'denied'});
  assert.deepEqual(app.redirects,['https://drcolumnavertebral.com/agendar-cita/gracias/']);
- assert.equal(app.storage.has('ivan_booking_confirmation_v1'),false);
+ assert.equal(app.storage.has('ivan_booking_confirmation_v1'),true);
 });

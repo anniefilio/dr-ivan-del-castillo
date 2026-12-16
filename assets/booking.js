@@ -201,11 +201,7 @@
     } catch { /* The invitation also contains the private cancellation link. */ }
    }
    try {
-    const item = document.cookie.split(';').map(value => value.trim()).find(value => value.startsWith('ivan_cookie_consent_v1='));
-    const consent = item ? JSON.parse(decodeURIComponent(item.slice('ivan_cookie_consent_v1='.length))) : null;
-    if (consent?.version === 2 && consent.analytics === 'granted' && Number.isFinite(consent.expires) && consent.expires > Date.now()) {
-     window.sessionStorage.setItem('ivan_booking_confirmation_v1', JSON.stringify({ version: 1, expires: Date.now() + 30 * 60 * 1000 }));
-    }
+    window.sessionStorage.setItem('ivan_booking_confirmation_v1', JSON.stringify({ version: 1, expires: Date.now() + 30 * 60 * 1000 }));
    } catch { /* Confirmation works even when optional measurement storage is blocked. */ }
    if (thanksTarget) window.location.assign(thanksTarget);
   } catch {

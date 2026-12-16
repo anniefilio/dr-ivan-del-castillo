@@ -1,4 +1,4 @@
-/* Measure a verified booking once, after consent. Contains no contact or appointment details. */
+/* Measure a verified booking once, without a cookie prompt. Contains no contact or appointment details. */
 (function () {
  'use strict';
  if (!/^(www\.)?drcolumnavertebral\.com$/.test(window.location.hostname)) return;
@@ -13,10 +13,7 @@
     window.sessionStorage.removeItem(KEY);
     return;
    }
-   const item = document.cookie.split(';').map(value => value.trim()).find(value => value.startsWith('ivan_cookie_consent_v1='));
-   const consent = item ? JSON.parse(decodeURIComponent(item.slice('ivan_cookie_consent_v1='.length))) : null;
-   if (!consent || consent.version !== 2 || consent.analytics !== 'granted' || !Number.isFinite(consent.expires) || consent.expires <= now) return;
-   // Consume before sending so reload, Back and repeated consent clicks cannot count again.
+   // Consume before sending so reload, Back and repeated page events cannot count again.
    window.sessionStorage.removeItem(KEY);
    emitted = true;
    window.dataLayer = window.dataLayer || [];
@@ -24,7 +21,7 @@
   } catch { /* Optional measurement never blocks confirmation or cancellation. */ }
  }
  measure();
- // The banner writes the decision before its click bubbles to document.
+ // Repeated page events cannot consume the same confirmation twice.
  document.addEventListener('click', measure);
  window.addEventListener('storage', measure);
  window.addEventListener('pageshow', measure);

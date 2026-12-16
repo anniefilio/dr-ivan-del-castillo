@@ -25,31 +25,22 @@ test('direct, malformed and expired visits never become bookings', () => {
   assert.equal(b.window.dataLayer.length, 0);
  }
 });
-test('verified receipt and accepted consent send only the event name, once across reload', () => {
+test('verified receipt sends only the event name, once across reload', () => {
  const b = browser({ receipt: valid() });
  assert.equal(JSON.stringify(b.window.dataLayer), JSON.stringify([{ event: 'appointment_confirmed' }]));
  assert.equal(b.store.has(KEY), false);
  b.events.click(); b.events.pageshow(); b.events.storage(); b.run();
  assert.equal(b.window.dataLayer.length, 1);
 });
-test('rejecting or not choosing sends nothing; accepting later can send the pending confirmation', () => {
+test('automatic measurement does not depend on an old acceptance or rejection cookie', () => {
  for (const consent of ['denied', null]) {
   const b = browser({ receipt: valid(), consent });
-  assert.equal(b.window.dataLayer.length, 0);
-  assert.equal(b.store.has(KEY), true);
-  b.document.cookie = 'ivan_cookie_consent_v1=' + encodeURIComponent(JSON.stringify({ version: 2, analytics: 'granted', expires: now + 86400000 }));
-  b.events.click(); b.events.click();
+  assert.equal(b.window.dataLayer.length, 1);
+  assert.equal(b.store.has(KEY), false);
+  b.events.click(); b.events.pageshow();
   assert.equal(b.window.dataLayer.length, 1);
  }
 });
 test('preview host and blocked storage never produce production conversions', () => {
  for (const options of [{ hostname: 'anniefilio.github.io' }, { blocked: true }]) assert.equal(browser({ receipt: valid(), ...options }).window.dataLayer.length, 0);
-});
-test('old, expired and malformed consent cannot grant measurement', () => {
- for (const consent of [{ version: 1, analytics: 'granted', expires: now + 10000 }, { version: 2, analytics: 'granted', expires: 1 }, { version: 2, analytics: 'granted' }]) {
-  const b = browser({ receipt: valid(), consent: null });
-  b.document.cookie = 'ivan_cookie_consent_v1=' + encodeURIComponent(JSON.stringify(consent));
-  b.events.click();
-  assert.equal(b.window.dataLayer.length, 0);
- }
 });

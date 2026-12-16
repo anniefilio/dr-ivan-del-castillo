@@ -1,5 +1,14 @@
 # Medir reservas confirmadas
 
+## Configuración vigente: medición automática (16 de diciembre de 2026)
+
+Por instrucción expresa de Annie, GTM-MQMHWNXK carga automáticamente en todas las páginas del dominio público, incluidas ambas páginas de gracias. Se retira el aviso y la espera de aceptación. Analytics y medición publicitaria están habilitados; la personalización publicitaria permanece deshabilitada. No se fabrica ni guarda una aceptación del visitante. Se retira el registro antiguo de elección.
+
+La marca temporal de reserva solo se crea después de verificar la respuesta del servidor. `appointment_confirmed` se emite una vez desde `/agendar-cita/gracias/`, sin depender de cookies de aceptación. Visitas directas, recargas, marcas caducadas y respuestas fallidas no producen conversiones. No se envían datos del paciente en el evento. El activador existente de GTM versión 8 se conserva; el cambio de este turno está en el cargador y en el sitio, sin crear conversiones nuevas.
+
+El enlace del pie «Cookies y medición» abre el aviso de privacidad actualizado. Las herramientas pueden utilizar cookies; retirar el banner no significa eliminar las cookies de Google o Microsoft. Las notas que siguen describen el comportamiento histórico y no la configuración vigente.
+
+
 ## Hallazgo del 9 de diciembre de 2026
 
 Se inspeccionó en Google Tag Manager la versión pública 7 (3 de diciembre). La etiqueta Google Ads «cita agendada» usa el activador «cita agendada - página de gracias»: vista de página con `Page Path` igual a `/agendar-cita/gracias/`. Ese disparador también cuenta visitas directas y recargas; no demuestra una reserva.
