@@ -293,3 +293,12 @@ Lectura de Search Console hecha por Claude en el Chrome de Annie, por encargo su
 - La recuperación del conjunto depende en parte de dos páginas nuevas (352 impresiones). Sin las páginas nuevas, las anteriores siguen cerca de un 36 % por debajo de la semana del 24 nov.
 - `/blog/mielopatia-cervical-cirugia/` no se recuperó, pero Google la tiene indexada. Antes salía sobre todo por «grados», «tiene cura» y «C5-C6», que ahora tienen página propia; bajó el 2 dic, antes de que existieran. Ahora sale poco y alrededor de la posición 10.
 - Decisión de Annie del 16 dic: no crear copias `.md` de las páginas; se conserva solo `llms.txt`.
+
+
+## Dos opiniones académicas nuevas (17 de diciembre, Claude)
+
+- A petición de Annie se retoman las opiniones (las últimas eran del 19 nov). Se eligieron en PubMed dos artículos con peso científico y útiles para pacientes, leídos completos en PubMed Central:
+  - «Bloqueo de raíz nerviosa en la espalda baja: el alivio dura, en promedio, unas dos semanas»: Tanaka y col., *Spine Surgery and Related Research*, número de noviembre de 2026, DOI 10.22603/ssrr.2026-0029. Página `noticias/bloqueo-raiz-nerviosa/`.
+  - «Estenosis lumbar y vejiga: los problemas para orinar son frecuentes y no siempre son una urgencia»: Bhangu y col., *North American Spine Society Journal*, en línea el 19 nov 2026, DOI 10.1016/j.xnsj.2026.100966. Página `noticias/vejiga-estenosis-lumbar/`.
+- Opinión sin tablas, medicamentos ni costos; «Revisado por el Dr. Iván del Castillo Vergara»; JSON-LD `MedicalWebPage` con `reviewedBy`, sin `BreadcrumbList`. 24 opiniones en total, todas con página propia.
+- Vista previa a 375 × 812: 2.75 y 2.82 pantallas, sin desbordes; lista de Académico sin desbordes en celular y computadora. El sitio pasa de 163 a 165 páginas.
