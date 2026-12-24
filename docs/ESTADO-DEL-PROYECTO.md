@@ -348,13 +348,13 @@ Confirmado por Codex el 23 de diciembre de 2026. Se acepta el reparto y se preci
 
 Lectura de Search Console, 25 nov–22 dic, sin cambios en el sitio. Total: 204 clics, 56.1 mil impresiones, posición 12.1. México: 44 clics, 8.76 mil impresiones, posición 10.2. Las sumas por tema usan las 1,000 búsquedas que muestra el informe, así que son mínimos.
 
-**Propuestos, a la espera de Annie (no redactar antes):**
+**Los tres primeros, aprobados por Annie y publicados el 24 de diciembre por Claude** (detalle al final):
 
 | Orden | Tema | Impresiones (total / México) | Posición | Por qué no compite con lo que hay |
 | --- | --- | --- | --- | --- |
 | 1 | Artrodesis lumbar: qué es, recuperación y secuelas | 68 / casi nada | 39 | La palabra «artrodesis» no aparece en ninguna página; hoy sale `/blog/secuelas-cirugia-columna-lumbar/`. Enlazar a fusión vertebral |
 | 2 | ¿Qué es la esclerosis en la columna? | 390 / 68 | 8.5 | Hoy sale el blog de escoliosis y esclerosis, que solo lo explica en una respuesta |
-| 3 | Hernia discal cervical C5-C6 | 129 / 2 | 52 | La guía general no trata el nivel; la de mielopatía C5-C6 es otro diagnóstico |
+| 3 | Hernia discal cervical C5-C6 | 129 / 2 | 52 | La guía general solo le dedica una fila de su tabla; la de mielopatía C5-C6 es otro diagnóstico |
 
 Segunda fila: fractura de vértebra L1 o T12 (posición cercana a 80 y muy poca búsqueda en México).
 
@@ -364,3 +364,14 @@ Segunda fila: fractura de vértebra L1 o T12 (posición cercana a 80 y muy poca 
 
 - Las páginas de CDMX todavía casi no aparecen: `/cirujano-de-columna-cdmx/` tuvo 7 impresiones en México. Revisar del 29 al 31 de diciembre, como estaba acordado.
 - Aprobaciones: Annie confirmó de nuevo que todo está aprobado. Las 93 fichas son 84 blogs y 9 páginas (8 de CDMX y OLIF); no falta contenido por publicar.
+
+### Tema 1.5.94: tres blogs nuevos (24 de diciembre de 2026, Claude, por encargo de Annie)
+
+- Fuente 3fba5b4a, tema 7e8a5b7. 3 páginas creadas, 165 actualizadas. El sitio pasa de 165 a 168 páginas y de 84 a 87 blogs.
+- `/blog/artrodesis-lumbar-secuelas/` (Después de la cirugía), `/blog/esclerosis-en-la-columna/` y `/blog/hernia-discal-cervical-c5-c6/` (Hernia y desgaste de disco).
+- Comprobado en drcolumnavertebral.com: 200, canonical propio, tabla, FAQPage, sin `BreadcrumbList`, en el índice del blog y en el sitemap. Sin desbordes a 375 px.
+- A 375 px miden entre 7.2 y 7.4 pantallas, más que la regla de 3; el blog publicado más parecido mide 8.4. La medida del blog queda para decidir con Annie.
+- No se tocó ningún artículo aprobado. Falta su permiso para enlazar los nuevos desde los blogs de secuelas, escoliosis y esclerosis, y hernia discal cervical.
+- Los 64 títulos sin guardar siguen fuera de la publicación.
+- Search Console aceptó la solicitud de indexación de las tres direcciones el 24 de diciembre.
+- Revisión del Dr.: pendiente en la página de revisión privada, sección «Nuevos por revisar».
