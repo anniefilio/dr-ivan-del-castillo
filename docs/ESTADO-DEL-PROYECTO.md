@@ -343,3 +343,24 @@ Confirmado por Codex el 23 de diciembre de 2026. Se acepta el reparto y se preci
 - Doctoralia no ofrece «cirujano de columna» como especialidad: queda «Ortopedista», especialista en Cirugía de Columna.
 - Pendiente de Annie: consulta a $1,700 en servicios y a $1,900 en la información para reservar por teléfono; Doctoralia dice «No acepta aseguradoras» y el sitio menciona la red de GNP y Sofía con reembolso.
 - Top Doctors: no se envió ninguna solicitud. Pide currículum y pasa por selección; el costo no está publicado.
+
+## Búsquedas y blogs que vale la pena escribir (24 de diciembre de 2026, Claude)
+
+Lectura de Search Console, 25 nov–22 dic, sin cambios en el sitio. Total: 204 clics, 56.1 mil impresiones, posición 12.1. México: 44 clics, 8.76 mil impresiones, posición 10.2. Las sumas por tema usan las 1,000 búsquedas que muestra el informe, así que son mínimos.
+
+**Propuestos, a la espera de Annie (no redactar antes):**
+
+| Orden | Tema | Impresiones (total / México) | Posición | Por qué no compite con lo que hay |
+| --- | --- | --- | --- | --- |
+| 1 | Artrodesis lumbar: qué es, recuperación y secuelas | 68 / casi nada | 39 | La palabra «artrodesis» no aparece en ninguna página; hoy sale `/blog/secuelas-cirugia-columna-lumbar/`. Enlazar a fusión vertebral |
+| 2 | ¿Qué es la esclerosis en la columna? | 390 / 68 | 8.5 | Hoy sale el blog de escoliosis y esclerosis, que solo lo explica en una respuesta |
+| 3 | Hernia discal cervical C5-C6 | 129 / 2 | 52 | La guía general no trata el nivel; la de mielopatía C5-C6 es otro diagnóstico |
+
+Segunda fila: fractura de vértebra L1 o T12 (posición cercana a 80 y muy poca búsqueda en México).
+
+**Ajustar, no crear:** `/blog/espondilolistesis-ejercicios-que-evitar/` (usar «ejercicios prohibidos»: 115 impresiones, posición 11.8), `/blog/cirugia-columna-cervical/` («cirugía de cervicales», si es peligrosa), `/blog/cirugia-lumbar-hernia-l4-l5/` («operación» y cuándo operarse), `/blog/secuelas-cirugia-columna-lumbar/` («dolor de pierna después de cirugía lumbar»: 12 en México, posición 42).
+
+**No escribir:** más anatomía (vértebras, huesos, lordosis), presión alta y nuca (ya está respondido), costos.
+
+- Las páginas de CDMX todavía casi no aparecen: `/cirujano-de-columna-cdmx/` tuvo 7 impresiones en México. Revisar del 29 al 31 de diciembre, como estaba acordado.
+- Aprobaciones: Annie confirmó de nuevo que todo está aprobado. Las 93 fichas son 84 blogs y 9 páginas (8 de CDMX y OLIF); no falta contenido por publicar.
