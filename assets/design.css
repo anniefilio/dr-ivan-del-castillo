@@ -3183,6 +3183,6 @@ html.story-modal-open { overflow: hidden; }
 .design-medunit .consulta-local .prose .consulta-breve {display:block; font-size:15px; line-height:1.35; margin:8px 0}
 .design-medunit .consulta-local .prose section h2 .h-ico {display:none}
 .design-medunit .consulta-local .prose section {margin-block:8px}
-.design-medunit .consulta-local .page-head .post-meta li:not(:last-child) {display:none}
+.design-medunit .consulta-local .page-head .post-meta {display:none}
 .design-medunit .consulta-local .page-head .lead {font-size:16px;line-height:1.35;margin-block:6px}
 }
