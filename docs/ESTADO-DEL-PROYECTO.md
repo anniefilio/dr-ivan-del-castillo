@@ -302,3 +302,8 @@ Lectura de Search Console hecha por Claude en el Chrome de Annie, por encargo su
   - «Estenosis lumbar y vejiga: los problemas para orinar son frecuentes y no siempre son una urgencia»: Bhangu y col., *North American Spine Society Journal*, en línea el 19 nov 2026, DOI 10.1016/j.xnsj.2026.100966. Página `noticias/vejiga-estenosis-lumbar/`.
 - Opinión sin tablas, medicamentos ni costos; «Revisado por el Dr. Iván del Castillo Vergara»; JSON-LD `MedicalWebPage` con `reviewedBy`, sin `BreadcrumbList`. 24 opiniones en total, todas con página propia.
 - Vista previa a 375 × 812: 2.75 y 2.82 pantallas, sin desbordes; lista de Académico sin desbordes en celular y computadora. El sitio pasa de 163 a 165 páginas. Publicado: tema 1.5.91, 2 páginas creadas y 163 actualizadas, caché vaciada; comprobado en drcolumnavertebral.com (200, canonical propio, 2.75 y 2.82 pantallas a 375 px, sin desbordes a 375 y 1280).
+
+## Piloto de valoración en CDMX
+- Solo /cirujano-de-columna-cdmx/. Variante B con pregunta sobre cirugía propuesta y botón de primera consulta. Mantener el resto del sitio sin cambios.
+- Medir desde la publicación la proporción de sesiones que empiezan en esta URL y llegan a primera consulta, y las que incluyen appointment_confirmed. Separar canales, excluir pruebas. No equiparar visitas con cirugías.
+- Search Console confirmó la cola de rastreo prioritaria para dolor y estenosis cervical y lumbar el 23 de diciembre. Pendiente comprobar indexación.
