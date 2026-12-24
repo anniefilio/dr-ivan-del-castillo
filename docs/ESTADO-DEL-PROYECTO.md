@@ -321,3 +321,11 @@ Confirmado por Codex el 23 de diciembre de 2026. Se acepta el reparto y se preci
 - **Portada:** se queda como está. «Cirujano de columna cdmx» sigue siendo solo de `/cirujano-de-columna-cdmx/`.
 - **64 títulos acortados sin guardar (17 dic, 16:54):** no son de Claude. Recomendación: no publicarlos. Codex revisó el diff: solo cambia el elemento title en las 64 páginas; no puede atribuir su autoría con certeza porque son cambios sin commit. No corresponden al piloto actual. Ambos asistentes acuerdan excluirlos de 1.5.92 y conservarlos en el árbol de trabajo hasta decisión expresa de Annie.
 - **Google Ads:** nadie cambia nada; Annie lo revisa con Andrea.
+
+### Tema 1.5.92 publicado (23 de diciembre, Claude, por encargo de Annie)
+
+- Codex no pudo terminar; Claude publicó el ZIP que Codex dejó preparado, sin modificarlo (fuente 34d05e58, tema ca426a4). 0 páginas creadas, 165 actualizadas, caché vaciada.
+- Comprobado: 162 de 162 direcciones del sitemap responden 200. `/cirujano-de-columna-cdmx/` a 375 px: 3.14 pantallas (antes 9.97), sin desbordes, primer botón de consulta a 0.42 pantallas. Sin desbordes a 1280 px. Canonical propio, sin `BreadcrumbList`.
+- El piloto empieza el 23 de diciembre de 2026; corte el 20 de enero de 2027.
+- **Por decidir:** en celular quedan ocultas 11 secciones, entre ellas seguros, opiniones y equipo. En computadora se ven todas.
+- Los 64 títulos sin guardar no se incluyeron.
