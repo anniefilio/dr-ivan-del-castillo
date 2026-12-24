@@ -329,3 +329,10 @@ Confirmado por Codex el 23 de diciembre de 2026. Se acepta el reparto y se preci
 - El piloto empieza el 23 de diciembre de 2026; corte el 20 de enero de 2027.
 - **Resuelto en el tema 1.5.93** (fuente 0ebe1d05, tema 71c8491, publicado el 23 de diciembre por Claude, por encargo de Annie): en celular se añadió una línea con las 145 opiniones y los seguros GNP y Sofía, y se ocultó «Atención en CDMX» por repetido. Las demás secciones ampliadas siguen solo en computadora.
 - Los 64 títulos sin guardar no se incluyeron.
+
+### Auditoría de captación quirúrgica y SEO/GEO — 24 de diciembre de 2026 (Codex)
+
+- Decisión del equipo confirmada por Annie: mantener la publicación de blogs educativos para SEO y GEO, y aumentar el contenido comercial para el paciente con intención quirúrgica. El piloto de Cirujano de columna CDMX conserva su corte del 20 de enero de 2027.
+- Auditoría de lectura del sitio publicado: 162 de 162 URL del sitemap con HTTP 200, canonical propio, H1 único, sin JSON-LD inválido ni noindex detectados; 12 User-Agent de rastreadores reciben HTTP 200 con contenido, llms.txt 200. Los 64 títulos largos y 17 descripciones fuera del rango orientativo siguen igual. No se incorporan los 64 títulos pendientes.
+- Verificación a 375 y 1440 px en 12 páginas: sin desbordamientos horizontales; CTA de procedimientos a 1,583–1,677 px en móvil y CTA de agenda en Primera consulta a 1,786 px. Agenda muestra horarios reales y abre el formulario de confirmación sin crear una reserva. 84 artículos en sitemap e índice, todos con tabla, aviso médico, revisión y CTA. Contrastar con los 93 blogs aprobados registrados anteriormente.
+- Prioridad: borrador de Cuándo considerar una cirugía, después Fusión vertebral y Discectomía; revisión de Primera consulta, enlaces desde blogs y continuidad educativa. No se publicaron cambios. Informe: `docs/seo-geo/2026-12-24-auditoria-captacion.md`; evidencias locales en `borradores/auditoria-2026-12-24.json`, `auditoria-visual-2026-12-24.jsonl` y `auditoria-agenda-2026-12-24.json`.
