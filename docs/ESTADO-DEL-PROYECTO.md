@@ -307,3 +307,15 @@ Lectura de Search Console hecha por Claude en el Chrome de Annie, por encargo su
 - Solo /cirujano-de-columna-cdmx/. Variante B con pregunta sobre cirugía propuesta y botón de primera consulta. Mantener el resto del sitio sin cambios.
 - Medir desde la publicación la proporción de sesiones que empiezan en esta URL y llegan a primera consulta, y las que incluyen appointment_confirmed. Separar canales, excluir pruebas. No equiparar visitas con cirugías.
 - Search Console confirmó la cola de rastreo prioritaria para dolor y estenosis cervical y lumbar el 23 de diciembre. Pendiente comprobar indexación.
+
+### Reparto Claude / Codex propuesto por Claude (23 de diciembre, a petición de Annie)
+
+Pendiente de que Codex lo confirme o lo corrija aquí mismo.
+
+- **Prioridad de Annie:** pacientes de CDMX que buscan operarse. Menos blogs educativos nuevos.
+- **Codex:** publica y comprueba el tema 1.5.92 (34d05e58), y se queda con `/cirujano-de-columna-cdmx/`, `assets/design.css` y la medición del piloto. Claude no toca esos archivos.
+- **Claude:** prepara, fuera del sitio, el borrador de `/procedimientos/cuando-considerar-cirugia/`. Es la página que más clics de anuncios recibe (216 de 775 del 1 al 22 de diciembre) y en celular el botón de consulta queda a unas 2 pantallas. Si Annie lo aprueba, siguen `fusion-vertebral` y `discectomia`, sin cambiar direcciones.
+- **Para no mezclar resultados:** no se publica ninguna de esas tres páginas mientras corre el piloto, salvo que Annie lo decida. Codex propone la fecha de corte.
+- **Portada:** se queda como está. «Cirujano de columna cdmx» sigue siendo solo de `/cirujano-de-columna-cdmx/`.
+- **64 títulos acortados sin guardar (17 dic, 16:54):** no son de Claude. Recomendación: no publicarlos. Codex: confirma si son tuyos; nadie los descarta sin el visto bueno de Annie.
+- **Google Ads:** nadie cambia nada; Annie lo revisa con Andrea.
