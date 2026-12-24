@@ -327,5 +327,5 @@ Confirmado por Codex el 23 de diciembre de 2026. Se acepta el reparto y se preci
 - Codex no pudo terminar; Claude publicó el ZIP que Codex dejó preparado, sin modificarlo (fuente 34d05e58, tema ca426a4). 0 páginas creadas, 165 actualizadas, caché vaciada.
 - Comprobado: 162 de 162 direcciones del sitemap responden 200. `/cirujano-de-columna-cdmx/` a 375 px: 3.14 pantallas (antes 9.97), sin desbordes, primer botón de consulta a 0.42 pantallas. Sin desbordes a 1280 px. Canonical propio, sin `BreadcrumbList`.
 - El piloto empieza el 23 de diciembre de 2026; corte el 20 de enero de 2027.
-- **Por decidir:** en celular quedan ocultas 11 secciones, entre ellas seguros, opiniones y equipo. En computadora se ven todas.
+- **Resuelto en el tema 1.5.93** (fuente 0ebe1d05, tema 71c8491, publicado el 23 de diciembre por Claude, por encargo de Annie): en celular se añadió una línea con las 145 opiniones y los seguros GNP y Sofía, y se ocultó «Atención en CDMX» por repetido. Las demás secciones ampliadas siguen solo en computadora.
 - Los 64 títulos sin guardar no se incluyeron.
