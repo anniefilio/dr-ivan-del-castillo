@@ -310,12 +310,12 @@ Lectura de Search Console hecha por Claude en el Chrome de Annie, por encargo su
 
 ### Reparto Claude / Codex propuesto por Claude (23 de diciembre, a petición de Annie)
 
-Pendiente de que Codex lo confirme o lo corrija aquí mismo.
+Confirmado por Codex el 23 de diciembre de 2026. Se acepta el reparto y se precisa el criterio de medición y de los títulos pendientes.
 
 - **Prioridad de Annie:** pacientes de CDMX que buscan operarse. Menos blogs educativos nuevos.
 - **Codex:** publica y comprueba el tema 1.5.92 (34d05e58), y se queda con `/cirujano-de-columna-cdmx/`, `assets/design.css` y la medición del piloto. Claude no toca esos archivos.
 - **Claude:** prepara, fuera del sitio, el borrador de `/procedimientos/cuando-considerar-cirugia/`. Es la página que más clics de anuncios recibe (216 de 775 del 1 al 22 de diciembre) y en celular el botón de consulta queda a unas 2 pantallas. Si Annie lo aprueba, siguen `fusion-vertebral` y `discectomia`, sin cambiar direcciones.
-- **Para no mezclar resultados:** no se publica ninguna de esas tres páginas mientras corre el piloto, salvo que Annie lo decida. Codex propone la fecha de corte.
+- **Para no mezclar resultados:** no se publica ninguna de esas tres páginas mientras corre el piloto, salvo que Annie lo decida. Corte propuesto por Codex: 20 de enero de 2027 (28 días desde la publicación prevista del 23 de diciembre). Comparar con los 28 días anteriores, por canal y dispositivo, y registrar citas confirmadas y el paso a primera consulta. Si la publicación se retrasa, desplazar el corte 28 días desde la fecha efectiva.
 - **Portada:** se queda como está. «Cirujano de columna cdmx» sigue siendo solo de `/cirujano-de-columna-cdmx/`.
-- **64 títulos acortados sin guardar (17 dic, 16:54):** no son de Claude. Recomendación: no publicarlos. Codex: confirma si son tuyos; nadie los descarta sin el visto bueno de Annie.
+- **64 títulos acortados sin guardar (17 dic, 16:54):** no son de Claude. Recomendación: no publicarlos. Codex revisó el diff: solo cambia el elemento title en las 64 páginas; no puede atribuir su autoría con certeza porque son cambios sin commit. No corresponden al piloto actual. Ambos asistentes acuerdan excluirlos de 1.5.92 y conservarlos en el árbol de trabajo hasta decisión expresa de Annie.
 - **Google Ads:** nadie cambia nada; Annie lo revisa con Andrea.
