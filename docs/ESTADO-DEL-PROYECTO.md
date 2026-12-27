@@ -459,6 +459,13 @@ Medidas publicadas hoy a 375 × 812, sin sesión iniciada:
 - Publicado: `/primera-consulta/` con el doctor, sus cédulas y el calendario arriba; costo único de $1,700 MXN ahí y en Inicio; renovación de horarios de la agenda; índice compacto del blog.
 - Sobre la vista previa de Codex se corrigió la alineación de los cuatro recuadros en celular y se conservó la verificación Turnstile. Los estilos están en `assets/booking.css` (`.first-consultation`).
 - Producción, 375 × 812: `/primera-consulta/` mide 2,171 px (2.7 pantallas; antes 4.7) y la primera hora sale a 955 px (1.2; antes 1.7). Sin desbordes. Al elegir hora se abre el formulario y aparece la verificación. Blog: 87 artículos, 8 por página, búsqueda correcta. No se creó ninguna reserva: la renovación de horarios solo se probó con respuestas simuladas.
-- Hallazgo 1, sin cambiar: la agenda consulta los días uno por uno; hoy hace 7 consultas y la primera hora tarda de 3.4 a 4.2 s en aparecer. Conviene consultar varios días a la vez.
+- Hallazgo 1, **resuelto en la 1.5.99**: la agenda consultaba los días uno por uno; hoy hace 7 consultas y la primera hora tarda de 3.4 a 4.2 s en aparecer. Conviene consultar varios días a la vez.
 - Hallazgo 2, sin cambiar: las páginas se sirven con `max-age=2678400` (31 días). Quien ya visitó una página puede seguir viendo la versión anterior aunque se vacíe la caché del servidor.
 - Hay otra vista previa de Codex, «Valoración quirúrgica», sin publicar y fuera de este turno.
+
+## Tema 1.5.99 — agenda más rápida, 27 de diciembre de 2026 (Claude, a petición de Annie)
+
+- `assets/booking.js` pide 4 días a la vez (`PARALLEL_DAYS`) y muestra siempre el primero, en orden de fecha, que tenga horas. Antes iba día por día. Fuente 64da81c0; 168 páginas actualizadas y caché vaciada.
+- Producción: la primera hora aparece entre 1.1 y 1.8 s (cuatro cargas); antes, de 3.4 a 4.2 s. Mismo resultado: 5 de enero, 17, 18 y 19 h. Se abre el formulario, aparece la verificación y elegir otro día funciona. No se creó ninguna reserva.
+- El servicio admite 120 consultas de horarios por minuto entre todos los visitantes. Cada visita usa hoy hasta 10 (antes 7): alcanza para unas 12 visitas por minuto a la agenda. Si el tráfico crece mucho, conviene que el servicio responda varios días en una sola consulta.
+- Pruebas: 24 correctas, 5 nuevas en `tests/booking-search.test.cjs`.
