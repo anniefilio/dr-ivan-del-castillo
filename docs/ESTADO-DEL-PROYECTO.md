@@ -390,3 +390,11 @@ Segunda fila: fractura de vértebra L1 o T12 (posición cercana a 80 y muy poca 
 - Sin cambios: nombre, categorías (principal «Cirujano de columna»), horario, reservas y fotos. No agregar palabras clave al nombre.
 - Punto de partida: 15 reseñas (5.0); el 24 de diciembre salió cerca del lugar 28 en Maps al buscar «cirujano de columna» en Roma Sur, con la sesión de Annie. Volver a medir el 20 de enero de 2027.
 - Pendiente de Annie: pedir reseñas a todos los pacientes, fotos del consultorio y confirmar permiso de las dos imágenes con testimonios.
+
+### Tema 1.5.96: títulos cortos en Académico (27 de diciembre de 2026, Claude, por decisión de Annie)
+
+- Fuente b6f378e3, tema f76fabc. Annie autorizó publicar solo los 24 títulos de `noticias/` de los 64 que estaban sin guardar. Cambia el elemento `title`; H1 y texto siguen igual.
+- Se ajustaron dos para conservar la conclusión: tabaquismo («menos mejoría tras operarse») y plasma rico en plaquetas («no supera al control»).
+- Comprobado en drcolumnavertebral.com: 24 de 24 con 200, título nuevo, canonical propio, un H1 y sin `BreadcrumbList`.
+- Los otros 40 títulos siguen sin guardar en la carpeta y no se publican. No incluirlos en ningún commit.
+- Las páginas de `doctor/equipo/` son solo mención, según Annie: no son prioridad de SEO.
