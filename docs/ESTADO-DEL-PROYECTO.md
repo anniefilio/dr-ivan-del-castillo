@@ -398,3 +398,12 @@ Segunda fila: fractura de vértebra L1 o T12 (posición cercana a 80 y muy poca 
 - Comprobado en drcolumnavertebral.com: 24 de 24 con 200, título nuevo, canonical propio, un H1 y sin `BreadcrumbList`.
 - Los otros 40 títulos acortados se descartaron el 27 de diciembre por decisión de Annie. Se conservan los títulos publicados con «| Dr. Iván del Castillo» (o «| Equipo del Dr. Iván del Castillo»). Tema cerrado: ya no quedan títulos sin guardar.
 - Las páginas de `doctor/equipo/` son solo mención, según Annie: no son prioridad de SEO.
+
+
+## Índice compacto del blog — 27 de diciembre de 2026 (Codex)
+
+- Annie eligió la tercera propuesta, «Destacados y archivo»: dos guías destacadas y archivo de títulos con buscador, filtro por los 15 temas y paginación de 8 artículos. Sustituye el índice de 15 secciones de tarjetas.
+- Se conservan los 87 artículos, sus direcciones, el orden por temas y sus enlaces reales en el HTML. Las dos destacadas son Lordosis y cifosis y Dolor de espalda baja. Sin JavaScript el archivo completo sigue disponible. Cada artículo nuevo se añade a la lista y los recuentos y páginas se calculan automáticamente. Reglas actualizadas en AGENTS.md.
+- Vista previa a 375 × 812: las 11 páginas permiten recorrer los 87 artículos sin duplicados ni omisiones; altura máxima 2,137 px (2.63 pantallas), sin desbordes. A 1440 px: sin desbordes. Probados búsqueda sin tildes/mayúsculas, filtro por tema, resultado vacío, Limpiar, Siguiente, Atrás del navegador y recarga en la página 11. Verificador local del índice aprobado.
+- Trabajo realizado desde una copia aislada. Se incorporó únicamente el cierre documental de 0bfb2c10: Annie descartó los 40 títulos pendientes; no se publican esos cambios. No se modifican artículos, contenido médico, piloto quirúrgico ni configuración de medición.
+- Estado: implementado y comprobado en vista previa; pendiente de instalar el tema y verificar en producción.
