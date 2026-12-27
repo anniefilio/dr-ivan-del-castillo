@@ -371,7 +371,14 @@ Segunda fila: fractura de vértebra L1 o T12 (posición cercana a 80 y muy poca 
 - `/blog/artrodesis-lumbar-secuelas/` (Después de la cirugía), `/blog/esclerosis-en-la-columna/` y `/blog/hernia-discal-cervical-c5-c6/` (Hernia y desgaste de disco).
 - Comprobado en drcolumnavertebral.com: 200, canonical propio, tabla, FAQPage, sin `BreadcrumbList`, en el índice del blog y en el sitemap. Sin desbordes a 375 px.
 - A 375 px miden entre 7.2 y 7.4 pantallas, más que la regla de 3; el blog publicado más parecido mide 8.4. La medida del blog queda para decidir con Annie.
-- No se tocó ningún artículo aprobado. Falta su permiso para enlazar los nuevos desde los blogs de secuelas, escoliosis y esclerosis, y hernia discal cervical.
+- No se tocó ningún artículo aprobado en esta entrega. Los enlaces hacia los nuevos se añadieron el 27 de diciembre con permiso de Annie (tema 1.5.95).
 - Los 64 títulos sin guardar siguen fuera de la publicación.
 - Search Console aceptó la solicitud de indexación de las tres direcciones el 24 de diciembre.
 - Revisión del Dr.: pendiente en la página de revisión privada, sección «Nuevos por revisar».
+
+### Tema 1.5.95: enlaces hacia los tres blogs nuevos (27 de diciembre de 2026, Claude, con permiso de Annie)
+
+- Fuente 33c9d585, tema 85b4f70. 168 páginas actualizadas y caché vaciada.
+- Dos enlaces por blog, uno en el texto y otro en «Lecturas relacionadas»: secuelas de cirugía lumbar → artrodesis lumbar; escoliosis y esclerosis → esclerosis en la columna; hernia discal cervical → hernia C5-C6.
+- Comprobado en drcolumnavertebral.com: páginas y destinos con 200, misma pestaña, sin `BreadcrumbList` y sin desbordes a 375 y 1280 px.
+- Siguen por revisar los tres blogs del 24 de diciembre.
