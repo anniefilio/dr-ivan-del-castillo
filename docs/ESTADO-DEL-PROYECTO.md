@@ -461,7 +461,7 @@ Medidas publicadas hoy a 375 × 812, sin sesión iniciada:
 - Producción, 375 × 812: `/primera-consulta/` mide 2,171 px (2.7 pantallas; antes 4.7) y la primera hora sale a 955 px (1.2; antes 1.7). Sin desbordes. Al elegir hora se abre el formulario y aparece la verificación. Blog: 87 artículos, 8 por página, búsqueda correcta. No se creó ninguna reserva: la renovación de horarios solo se probó con respuestas simuladas.
 - Hallazgo 1, **resuelto en la 1.5.99**: la agenda consultaba los días uno por uno; hoy hace 7 consultas y la primera hora tarda de 3.4 a 4.2 s en aparecer. Conviene consultar varios días a la vez.
 - Hallazgo 2, sin cambiar: las páginas se sirven con `max-age=2678400` (31 días). Quien ya visitó una página puede seguir viendo la versión anterior aunque se vacíe la caché del servidor.
-- Hay otra vista previa de Codex, «Valoración quirúrgica», sin publicar y fuera de este turno.
+- La otra vista previa de Codex, «Valoración quirúrgica», se publicó el mismo día en el tema 1.5.101 (ver el final).
 
 ## Tema 1.5.99 — agenda más rápida, 27 de diciembre de 2026 (Claude, a petición de Annie)
 
@@ -485,3 +485,12 @@ Medidas publicadas hoy a 375 × 812, sin sesión iniciada:
 - El ajuste se queda en el tema: no estorba y funcionará solo si GoDaddy empieza a respetar el encabezado.
 - No usar `no-store` como atajo sin medirlo: esas respuestas se saltan la caché del servidor y el sitio podría hacerse más lento.
 - Pendiente de Annie: pedir a soporte de GoDaddy que respete el `Cache-Control` de WordPress en las páginas HTML.
+
+## Tema 1.5.101 — «¿Cuándo considerar una cirugía de columna?», 27 de diciembre de 2026 (Claude, aprobado por Annie)
+
+- **Excepción al piloto decidida por Annie:** se publica antes del corte del 20 de enero. `fusion-vertebral` y `discectomia` siguen en espera. `/cirujano-de-columna-cdmx/` no cambió.
+- **Para medir:** esta página cambió el 27 de diciembre de 2026, cerca de las 15:00. Al evaluarla, separar antes y después de esa fecha; al evaluar el piloto, contar solo las sesiones que empiezan en `/cirujano-de-columna-cdmx/`.
+- Base: vista previa de Codex (`.surgery-conversion` en `assets/design.css`). Claude cambió «Ejerce desde 2015», sin respaldo en el sitio, por «Alta especialidad en Cirugía de Columna, Universidad La Salle (2015)»; conservó alternativas, riesgos y preguntas para la consulta; alineó los recuadros en celular.
+- Fuente a3128719, tema a4b0b74; 168 páginas actualizadas y caché vaciada. Producción a 375 px: 2.79 pantallas, primer botón de agenda a 443 px (0.55; antes, unas 2 pantallas), sin desbordes, un H1, enlaces internos en 200, sin `BreadcrumbList`.
+- Falta la lectura del doctor del texto nuevo (flujo de revisión posterior).
+- GoDaddy: Claude escribió al chat de soporte por encargo de Annie para que respeten el `Cache-Control` de WordPress; en espera de respuesta.
