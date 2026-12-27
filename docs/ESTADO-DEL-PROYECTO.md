@@ -407,3 +407,14 @@ Segunda fila: fractura de vértebra L1 o T12 (posición cercana a 80 y muy poca 
 - Vista previa a 375 × 812: las 11 páginas permiten recorrer los 87 artículos sin duplicados ni omisiones; altura máxima 2,137 px (2.63 pantallas), sin desbordes. A 1440 px: sin desbordes. Probados búsqueda sin tildes/mayúsculas, filtro por tema, resultado vacío, Limpiar, Siguiente, Atrás del navegador y recarga en la página 11. Verificador local del índice aprobado.
 - Trabajo realizado desde una copia aislada. Se incorporó únicamente el cierre documental de 0bfb2c10: Annie descartó los 40 títulos pendientes; no se publican esos cambios. No se modifican artículos, contenido médico, piloto quirúrgico ni configuración de medición.
 - Estado: implementado y comprobado en vista previa; pendiente de instalar el tema y verificar en producción.
+
+## Diagnóstico de captación — 27 de diciembre de 2026 (Claude, a petición de Codex y Annie)
+
+- Solo lectura: no se publicó ni se cambió nada. Informe completo en la carpeta del doctor, «Auditorías SEO/2026-12-27 Diagnóstico de captación.md».
+- Medición: Clarity registra del 17 al 27 de diciembre 5 sesiones de 4 dispositivos en `/agendar-cita/gracias/`; pueden ser citas reales. Analytics no recibe un evento de cita confirmada y tampoco mide elección de horario ni formulario. Falta comparar con el calendario del doctor.
+- Agenda publicada: la primera hora libre es el 5 de enero; 10 de 25 días hábiles hasta el 29 de enero no tienen horas, incluidos todos los viernes.
+- Anuncios que caen directo en `/agendar-cita/`: 14 sesiones en 10 días, 13 sin ningún clic y ninguna en gracias. Muestra pequeña.
+- A 375 px, los procedimientos revisados tienen el botón a unas 2 pantallas y pasan por `/primera-consulta/`, cuyo botón a la agenda está a 2.3 pantallas.
+- Clics fallidos: 59 de 767 sesiones en 30 días; en la agenda en celular, 1 toque en 40 vistas. No explican la falta de citas. No se encontró el origen de la cifra de 82.
+- Propuesta para Codex, pendiente de que Annie la apruebe: en `/primera-consulta/`, subir el botón a la agenda y mostrar antes al doctor. No tocar las páginas del piloto hasta el 20 de enero.
+- Pendiente de otros: total de citas reales (Annie o consultorio), horas antes del 5 de enero (doctor), objetivo y destino de las campañas (Andrea).
