@@ -3186,3 +3186,57 @@ html.story-modal-open { overflow: hidden; }
 .design-medunit .consulta-local .page-head .post-meta {display:none}
 .design-medunit .consulta-local .page-head .lead {font-size:16px;line-height:1.35;margin-block:6px}
 }
+
+/* Landing de valoración quirúrgica: /procedimientos/cuando-considerar-cirugia/. */
+.design-medunit .surgery-conversion { padding-bottom: 20px; }
+.design-medunit .surgery-conversion .surgery-head { max-width: 1120px; padding-top: 24px; padding-bottom: 18px; }
+.surgery-conversion .surgery-hero { display: grid; grid-template-columns: 1.3fr .7fr; gap: 28px; align-items: center; background: #E8F0F4; border-radius: 20px; padding: 28px; }
+.design-medunit .surgery-conversion .surgery-hero h1 { font-size: clamp(30px, 3.5vw, 47px); line-height: 1.08; margin: 0 0 12px; color: #123451; }
+.surgery-conversion .surgery-hero .surgery-lead { font-size: 18px; line-height: 1.45; margin: 0 0 16px; color: #123451; }
+.surgery-conversion .surgery-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.design-medunit .surgery-conversion .surgery-actions .button { min-height: 48px; padding: 12px 22px; text-align: center; background: #123451; color: #F8F8F5; border: 1px solid #123451; }
+.surgery-conversion .surgery-alt { font-size: 14px; font-weight: 600; color: #245779; }
+.surgery-conversion .surgery-meta { font-size: 13px; margin: 10px 0 0; color: #245779; }
+.surgery-conversion .surgery-doctor { display: flex; flex-direction: column; gap: 10px; align-items: center; text-align: center; margin: 0; }
+.surgery-conversion .surgery-doctor img { width: 220px; height: 220px; max-width: 100%; object-fit: cover; border-radius: 16px; }
+.surgery-conversion .surgery-doctor figcaption { color: #123451; font-size: 14px; line-height: 1.35; }
+.surgery-conversion .surgery-doctor strong { display: block; font-size: 17px; }
+.surgery-conversion .surgery-trust { display: flex; flex-wrap: wrap; margin: 14px 0 0; gap: 8px 24px; color: #245779; font-size: 14px; font-weight: 600; }
+.surgery-conversion .surgery-trust span { display: inline-flex; align-items: center; gap: 6px; }
+.surgery-conversion .surgery-trust span::before { content: '✓'; color: #789387; font-weight: 800; }
+.design-medunit .surgery-conversion .surgery-body { width: min(1120px, calc(100% - 44px)); max-width: 1120px; margin: 0 auto; }
+.surgery-conversion .surgery-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.design-medunit .surgery-conversion .surgery-card { padding: 17px 20px; border-radius: 13px; border: 1px solid #E8F0F4; background: #F8F8F5; margin: 0; }
+.design-medunit .surgery-conversion .surgery-card h2 { font-size: 22px; margin: 0 0 6px; line-height: 1.25; }
+.design-medunit .surgery-conversion .surgery-card p { font-size: 15px; line-height: 1.5; margin: 0; }
+.design-medunit .surgery-conversion .surgery-small { font-size: 14px; line-height: 1.42; margin: 14px 0; color: #245779; }
+.design-medunit .surgery-conversion .surgery-sources { font-size: 12px; line-height: 1.4; margin: 8px 0; }
+.design-medunit .surgery-conversion .surgery-body .medical-disclaimer { margin: 10px 0; }
+.design-medunit .surgery-conversion .surgery-body .post-cta { width: auto; margin: 12px 0 0; }
+.surgery-conversion .surgery-wide { grid-column: 1 / -1; }
+.design-medunit .surgery-conversion .surgery-wide ul { margin: 0; padding-left: 20px; font-size: 15px; line-height: 1.5; }
+.design-medunit .surgery-conversion .surgery-wide li { margin: 0 0 3px; }
+.design-medunit .surgery-conversion :is(.surgery-card p, .surgery-small, .surgery-sources) a { display: inline; min-height: 0; padding: 0; }
+@media(max-width:760px) {
+ .design-medunit .surgery-conversion .surgery-wide ul { font-size: 14px; line-height: 1.38; }
+ .design-medunit .surgery-conversion .surgery-head { padding-top: 12px; padding-bottom: 10px; }
+ .surgery-conversion .surgery-hero { grid-template-columns: 1fr; gap: 12px; padding: 15px; border-radius: 14px; }
+ .design-medunit .surgery-conversion .surgery-hero h1 { font-size: 32px; margin-bottom: 8px; }
+ .surgery-conversion .surgery-hero .surgery-lead { font-size: 15px; margin-bottom: 12px; }
+ .surgery-conversion .surgery-actions { gap: 8px; }
+ .design-medunit .surgery-conversion .surgery-actions .button { width: 100%; min-height: 46px; font-size: 15px; padding: 9px 12px; }
+ .surgery-conversion .surgery-meta { font-size: 12px; margin-top: 8px; }
+ .surgery-conversion .surgery-doctor { flex-direction: row; text-align: left; gap: 12px; }
+ .surgery-conversion .surgery-doctor img { width: 72px; height: 72px; border-radius: 10px; flex: 0 0 72px; }
+ .surgery-conversion .surgery-doctor strong { font-size: 15px; }
+ .surgery-conversion .surgery-doctor figcaption { font-size: 12px; }
+ .surgery-conversion .surgery-trust { gap: 3px 12px; font-size: 12px; margin-top: 9px; }
+ .design-medunit .surgery-conversion .surgery-body { width: calc(100% - 40px); }
+ .surgery-conversion .surgery-grid { grid-template-columns: 1fr; gap: 7px; }
+ .design-medunit .surgery-conversion .surgery-card { padding: 11px 12px; }
+ .design-medunit .surgery-conversion .surgery-card h2 { font-size: 19px; margin-bottom: 4px; }
+ .design-medunit .surgery-conversion .surgery-card p { font-size: 14px; line-height: 1.38; }
+ .design-medunit .surgery-conversion .surgery-small { font-size: 12px; margin: 8px 0; }
+ .design-medunit .surgery-conversion .surgery-body .post-cta { margin-top: 8px; }
+ .design-medunit .surgery-conversion .surgery-body .post-cta p:not(.post-cta-title) { display: none; }
+}
