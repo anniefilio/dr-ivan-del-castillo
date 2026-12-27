@@ -490,7 +490,8 @@ Medidas publicadas hoy a 375 × 812, sin sesión iniciada:
 
 - **Excepción al piloto decidida por Annie:** se publica antes del corte del 20 de enero. `fusion-vertebral` y `discectomia` siguen en espera. `/cirujano-de-columna-cdmx/` no cambió.
 - **Para medir:** esta página cambió el 27 de diciembre de 2026, cerca de las 15:00. Al evaluarla, separar antes y después de esa fecha; al evaluar el piloto, contar solo las sesiones que empiezan en `/cirujano-de-columna-cdmx/`.
-- Base: vista previa de Codex (`.surgery-conversion` en `assets/design.css`). Claude cambió «Ejerce desde 2015», sin respaldo en el sitio, por «Alta especialidad en Cirugía de Columna, Universidad La Salle (2015)»; conservó alternativas, riesgos y preguntas para la consulta; alineó los recuadros en celular.
+- Base: vista previa de Codex (`.surgery-conversion` en `assets/design.css`). Claude cambió «Ejerce desde 2015» (dato correcto: `/doctor/` dice que ejerce la cirugía de columna desde 2015) por «Alta especialidad en Cirugía de Columna, Universidad La Salle (2015)»; conservó alternativas, riesgos y preguntas para la consulta; alineó los recuadros en celular.
 - Fuente a3128719, tema a4b0b74; 168 páginas actualizadas y caché vaciada. Producción a 375 px: 2.79 pantallas, primer botón de agenda a 443 px (0.55; antes, unas 2 pantallas), sin desbordes, un H1, enlaces internos en 200, sin `BreadcrumbList`.
 - Falta la lectura del doctor del texto nuevo (flujo de revisión posterior).
 - GoDaddy: Claude escribió al chat de soporte por encargo de Annie para que respeten el `Cache-Control` de WordPress; en espera de respuesta.
+- **Ajuste pedido por Annie (tema 1.5.102):** junto a las opiniones se agregaron cédulas, EUROSPINE y AMCICO; «Revisado por el Dr.» bajó junto a las fuentes. De AMCICO solo hay constancia como autor de cartel en el congreso de 2026, no de membresía: dice «Autor en el Congreso Nacional AMCICO 2026» hasta que el doctor confirme si es miembro.
