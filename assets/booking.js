@@ -8,6 +8,7 @@
  const monthTitle = find('[data-booking-month]');
  const dateTitle = find('[data-booking-date]');
  const status = find('[data-booking-status]');
+ const formStatus = find('[data-booking-form-status]');
  const slotList = find('[data-booking-slots]');
  const form = find('[data-booking-form]');
  const result = find('[data-booking-result]');
@@ -19,6 +20,8 @@
  const SEARCH_DAYS = 15;
  let selectedDay = nextBookable(today) || today, month = selectedDay.slice(0, 7), selectedSlot = null, slots = [];
  let requestNumber = 0, availabilityRequest, submitting = false, bookingLocked = false, requestKey;
+ let slotsLoadedAt = 0;
+ const FRESH_SLOT_AGE = 8 * 60 * 1000;
  let humanToken = '', humanWidget = null;
  const needsHumanCheck = !!app.dataset.turnstileSitekey;
  const thanksTarget = core.confirmationTarget(app.dataset.bookingThanks, window.location.href);
@@ -51,10 +54,11 @@
  }
  const longDate = day => new Intl.DateTimeFormat('es-MX', { dateStyle: 'full', timeZone: 'UTC' }).format(core.parseDay(day));
  const timeLabel = start => new Intl.DateTimeFormat('es-MX', { timeZone: core.ZONE, hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(start));
- const setStatus = text => { status.textContent = text; };
+ const setStatus = text => { (form.hidden ? status : (formStatus || status)).textContent = text; };
  const clearSelection = () => {
   selectedSlot = null; requestKey = null; form.hidden = true; result.hidden = true;
-  form.reset(); submit.disabled = false;
+  if (formStatus) formStatus.textContent = '';
+  submit.disabled = false;
  };
  function renderMonth(focusDay) {
   monthTitle.textContent = new Intl.DateTimeFormat('es-MX', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(core.parseDay(`${month}-01`));
@@ -97,6 +101,7 @@
    const payload = await response.json();
    if (ownRequest !== requestNumber) return;
    slots = core.validateSlots(payload, requestedDay);
+   slotsLoadedAt = Date.now();
    if (!slots.length) {
     const next = nextBookable(requestedDay);
     if (searchAhead > 0 && next) {
@@ -164,7 +169,39 @@
   slotList.querySelectorAll('button').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
   find('[data-booking-selection]').textContent = `${longDate(selectedDay)}, ${timeLabel(selectedSlot.start)}. Hora de Ciudad de México.`;
   result.hidden = true; form.hidden = false;
+  if (formStatus) formStatus.textContent = '';
  });
+ // Renew the signed slot shortly before its ten-minute server expiry. No POST
+ // has been sent here; temporary lookup failures are safe to retry.
+ async function refreshSelectedSlot() {
+  if (Date.now() - slotsLoadedAt < FRESH_SLOT_AGE) return true;
+  const controller = new AbortController();
+  const timeout = window.setTimeout(() => controller.abort(), 12000);
+  setStatus('Comprobando que tu horario siga disponible…');
+  try {
+   const response = await fetch(`${endpoint}/availability?date=${encodeURIComponent(selectedDay)}`, { signal: controller.signal, credentials: 'omit', cache: 'no-store', headers: { Accept: 'application/json' } });
+   if (!response.ok) throw new Error('Availability unavailable');
+   const freshSlots = core.validateSlots(await response.json(), selectedDay);
+   const freshSlot = freshSlots.find(slot => Date.parse(slot.start) === Date.parse(selectedSlot.start));
+   if (!freshSlot) {
+    submitting = false;
+    await loadAvailability();
+    setStatus('Ese horario ya no está disponible. Elige otro; conservamos los datos que escribiste.');
+    return false;
+   }
+   // The key stays stable for this selection. The refreshed ID has not been submitted yet.
+   const previousId = selectedSlot.id;
+   selectedSlot = freshSlot;
+   slots = slots.map(slot => slot.id === previousId ? freshSlot : slot);
+   const selectedButton = Array.from(slotList.querySelectorAll('button')).find(button => button.dataset.bookingSlot === previousId);
+   if (selectedButton) selectedButton.dataset.bookingSlot = freshSlot.id;
+   // Other displayed slots still have their original IDs. Refresh again after selection.
+   return true;
+  } catch {
+   setStatus('No pudimos comprobar el horario. Intenta confirmar de nuevo; tus datos se conservaron.');
+   return false;
+  } finally { window.clearTimeout(timeout); }
+ }
  form.addEventListener('submit', async event => {
   event.preventDefault();
   if (submitting || bookingLocked || !endpoint || !selectedSlot || !form.reportValidity()) return;
@@ -177,14 +214,22 @@
   phone.setCustomValidity(/^\+?[\d\s()-]+$/.test(phone.value.trim()) && /^\d{10,15}$/.test(phone.value.replace(/\D/g, '')) ? '' : 'Escribe un teléfono de contacto válido.');
   if (!form.reportValidity()) return;
   submitting = true; submit.disabled = true; form.setAttribute('aria-busy', 'true');
+  const patient = { name: name.value.trim(), surname: surname.value.trim(), phone: phone.value.trim(), email: email.value.trim() };
+  if (!await refreshSelectedSlot()) { submitting = false; submit.disabled = false; form.removeAttribute('aria-busy'); return; }
+  if (needsHumanCheck && !humanToken) { submitting = false; submit.disabled = false; form.removeAttribute('aria-busy'); setStatus('Completa la verificación del formulario antes de confirmar. Tus datos se conservaron.'); return; }
   setStatus('Enviando tu solicitud de reserva…');
   const slot = selectedSlot;
   const bookingController = new AbortController();
   const bookingTimeout = window.setTimeout(() => bookingController.abort(), needsHumanCheck ? 75000 : 20000);
   try {
-   const response = await fetch(`${endpoint}/appointments`, { method: 'POST', signal: bookingController.signal, credentials: 'omit', cache: 'no-store', headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'Idempotency-Key': requestKey }, body: JSON.stringify({ slotId: slot.id, patient: { name: name.value.trim(), surname: surname.value.trim(), phone: phone.value.trim(), email: email.value.trim() }, privacyAccepted: true, ...(needsHumanCheck ? { humanToken } : {}) }) });
-   if (response.status === 422) { resetHumanCheck(); submit.disabled = false; setStatus('Revisa tus datos y completa de nuevo la verificación antes de confirmar.'); return; }
-   if (response.status === 409) { resetHumanCheck(); submitting = false; await loadAvailability(); setStatus('Ese horario acaba de ocuparse. Selecciona otro horario disponible.'); return; }
+   const response = await fetch(`${endpoint}/appointments`, { method: 'POST', signal: bookingController.signal, credentials: 'omit', cache: 'no-store', headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'Idempotency-Key': requestKey }, body: JSON.stringify({ slotId: slot.id, patient, privacyAccepted: true, ...(needsHumanCheck ? { humanToken } : {}) }) });
+   if (response.status === 422) {
+    const problem = await response.json().catch(() => ({}));
+    if (problem.error === 'idempotency_key_reused') { bookingLocked = true; setStatus('No pudimos verificar la confirmación. Contacta al consultorio antes de volver a enviar la solicitud.'); return; }
+    slotsLoadedAt = 0; resetHumanCheck(); submit.disabled = false;
+    setStatus('Revisa tus datos y completa de nuevo la verificación antes de confirmar. Tus datos se conservaron.'); return;
+   }
+   if (response.status === 409) { resetHumanCheck(); submitting = false; await loadAvailability(); setStatus('Ese horario acaba de ocuparse. Selecciona otro horario disponible; tus datos se conservaron.'); return; }
    if (!response.ok) throw new Error('Reservation not confirmed');
    const payload = await response.json();
    if (!core.confirmedBooking(payload, slot)) throw new Error('Invalid confirmation');

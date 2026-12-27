@@ -445,3 +445,10 @@ Medidas publicadas hoy a 375 × 812, sin sesión iniciada:
 **Costo, decidido por Annie el 27 de diciembre:** solo $1,700 MXN. Sustituir «El costo varía según si se requiere algún procedimiento» por «La consulta cuesta $1,700 MXN» y no repetir el dato más de lo necesario. La misma frase está en la página de inicio (`index.html`): proponer ahí el mismo texto y enseñarlo a Annie en la vista previa.
 
 **Listo cuando:** primera hora disponible más arriba que hoy, botón visible sin bajar, sin desbordes a 375 y 1440 px, y el calendario muestra horas en producción. Comprobarlo sin crear reservas. Claude revisa y mide después.
+
+## Renovación de horarios de agenda — Codex
+
+- Annie aprobó corregir el vencimiento del identificador firmado del horario (diez minutos). La sesión de Clarity del 19 de diciembre muestra envío sin llegar a Gracias, pero no se pudo atribuir ese caso a un error concreto del servidor.
+- La agenda vuelve a consultar el mismo día antes de enviar cuando la disponibilidad tiene ocho minutos o más. Si la hora sigue libre, usa un identificador fresco para la misma fecha y hora; si se ocupó o falla la consulta de disponibilidad, conserva los datos del paciente y permite elegir otro horario o reintentar. El estado de confirmación aparece junto al botón. Se conserva el bloqueo tras respuesta incierta y la validación de idempotencia.
+- Pruebas simuladas de envío después de trece minutos, disponibilidad perdida, error de conexión y recuperación aprobadas. No se realizaron reservas reales. Se mantiene el piloto quirúrgico y no se publica la propuesta de diseño de Primera consulta sin revisión de Annie.
+- Estado: implementado y comprobado localmente; pendiente de publicar y verificar en producción.

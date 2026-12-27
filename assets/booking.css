@@ -145,3 +145,6 @@
 .gcal-booking.is-open{border:0;box-shadow:none;border-radius:12px}
 .gcal-booking.is-open iframe{height:720px}
 @media (max-width:700px){.design-medunit .contact-calendar{padding:12px 8px}.gcal-booking.is-open iframe{height:1180px}}
+
+.design-medunit .booking-form .booking-form-status:empty { display: none; }
+.design-medunit .booking-form .booking-form-status { color: #123451; font-weight: 600; }
