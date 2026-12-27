@@ -442,6 +442,6 @@ Medidas publicadas hoy a 375 × 812, sin sesión iniciada:
 
 **Qué no cambiar:** el formulario y sus campos, el servicio de agenda, la medición, la dirección, el H1 y el bloque de llamada a la acción. Sin testimonios ni promesas. No tocar `/cirujano-de-columna-cdmx/`, `cuando-considerar-cirugia`, `fusion-vertebral` ni `discectomia` hasta el 20 de enero.
 
-**Pregunta para Annie antes de publicar:** arriba dice «El costo varía según si se requiere algún procedimiento» y en el calendario y las preguntas dice $1,700 MXN. Falta decidir una sola redacción.
+**Costo, decidido por Annie el 27 de diciembre:** solo $1,700 MXN. Sustituir «El costo varía según si se requiere algún procedimiento» por «La consulta cuesta $1,700 MXN» y no repetir el dato más de lo necesario.
 
 **Listo cuando:** primera hora disponible más arriba que hoy, botón visible sin bajar, sin desbordes a 375 y 1440 px, y el calendario muestra horas en producción. Comprobarlo sin crear reservas. Claude revisa y mide después.
