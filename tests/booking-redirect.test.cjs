@@ -26,6 +26,9 @@ async function setup({status=200,payload,thanks='/agendar-cita/gracias/',privacy
  fetch:async(url,options={})=>{
   requests.push({url,options});
   if(url.includes('/availability')){
+   // The agenda also asks for the next days; only the selected day counts as a lookup.
+   const day=new URL(url).searchParams.get('date');
+   if(day!=='2026-12-01')return Response.json({date:day,timeZone:'America/Mexico_City',slots:[]});
    lookups++;
    if(lookups===2 && renewal==='error')throw new TypeError('Network failure');
    const found=lookups>1 && renewal==='unavailable'?[]:[{...slot,id:lookups>1?'renewed-test-slot':slot.id}];
@@ -66,7 +69,7 @@ test('a confirmed booking redirects and measures without depending on an old coo
 test('a slot selected 13 minutes ago renews before sending the same time and contact details',async()=>{
  const app=await setup({delay:13*60*1000});
  const posts=app.requests.filter(r=>r.options.method==='POST');
- assert.equal(app.requests.filter(r=>r.url.includes('/availability')).length,2);
+ assert.equal(app.requests.filter(r=>r.url.includes('/availability?date=2026-12-01')).length,2);
  assert.equal(posts.length,1);
  const body=JSON.parse(posts[0].options.body);
  assert.equal(body.slotId,'renewed-test-slot');

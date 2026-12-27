@@ -18,6 +18,8 @@
  const bookable = day => day > today && day <= lastDay && core.isClinicDay(day);
  const nextBookable = day => { let next = core.addDays(day, 1); while (next <= lastDay && !bookable(next)) next = core.addDays(next, 1); return next <= lastDay ? next : null; };
  const SEARCH_DAYS = 15;
+ // Days asked for at the same time while looking for the first one with times.
+ const PARALLEL_DAYS = 4;
  let selectedDay = nextBookable(today) || today, month = selectedDay.slice(0, 7), selectedSlot = null, slots = [];
  let requestNumber = 0, availabilityRequest, submitting = false, bookingLocked = false, requestKey;
  let slotsLoadedAt = 0;
@@ -83,9 +85,17 @@
   }
   if (focusDay) calendar.querySelector(`[data-booking-day="${focusDay}"]`)?.focus({ preventScroll: true });
  }
+ async function fetchDay(day, controller) {
+  const timeout = window.setTimeout(() => controller.abort(), 12000);
+  try {
+   const response = await fetch(`${endpoint}/availability?date=${encodeURIComponent(day)}`, { signal: controller.signal, credentials: 'omit', cache: 'no-store', headers: { Accept: 'application/json' } });
+   if (!response.ok) throw new Error('Availability unavailable');
+   return { day, slots: core.validateSlots(await response.json(), day), loadedAt: Date.now() };
+  } finally { window.clearTimeout(timeout); }
+ }
  // searchAhead: how many more clinic days to try when a day has no times (0 = only this day).
  async function loadAvailability(searchAhead = 0, advanced = false) {
-  const ownRequest = ++requestNumber, requestedDay = selectedDay;
+  const ownRequest = ++requestNumber;
   availabilityRequest?.abort(); availabilityRequest = new AbortController();
   const controller = availabilityRequest;
   clearSelection(); slots = []; slotList.replaceChildren();
@@ -94,21 +104,35 @@
    setStatus('Elige el día que prefieras y envía tu solicitud. El consultorio te confirmará el horario.'); return;
   }
   setStatus(advanced ? 'Buscando el próximo día con horarios…' : 'Consultando horarios disponibles…'); slotList.setAttribute('aria-busy', 'true');
-  const timeout = window.setTimeout(() => controller.abort(), 12000);
+  const days = [selectedDay];
+  while (days.length <= searchAhead) { const day = nextBookable(days[days.length - 1]); if (!day) break; days.push(day); }
+  const lookups = [];
+  const startLookup = () => {
+   if (lookups.length === days.length) return;
+   const lookup = fetchDay(days[lookups.length], controller);
+   lookup.catch(() => {}); // Errors count only if that day is reached below.
+   lookups.push(lookup);
+  };
   try {
-   const response = await fetch(`${endpoint}/availability?date=${encodeURIComponent(requestedDay)}`, { signal: controller.signal, credentials: 'omit', cache: 'no-store', headers: { Accept: 'application/json' } });
-   if (!response.ok) throw new Error('Availability unavailable');
-   const payload = await response.json();
-   if (ownRequest !== requestNumber) return;
-   slots = core.validateSlots(payload, requestedDay);
-   slotsLoadedAt = Date.now();
+   for (let i = 0; i < Math.min(PARALLEL_DAYS, days.length); i++) startLookup();
+   let found;
+   // Read the answers in date order, so the earliest day with times always wins.
+   for (let i = 0; i < days.length; i++) {
+    found = await lookups[i];
+    if (ownRequest !== requestNumber) return;
+    if (found.slots.length) break;
+    startLookup();
+    if (i === 0 && days.length > 1) setStatus('Buscando el próximo día con horarios…');
+   }
+   controller.abort(); // The remaining days are no longer needed.
+   if (found.day !== days[0]) {
+    // Land patients on real times, not on an empty day.
+    advanced = true; selectedDay = found.day; month = found.day.slice(0, 7);
+    dateTitle.textContent = longDate(found.day); renderMonth();
+   }
+   slots = found.slots; slotsLoadedAt = found.loadedAt;
    if (!slots.length) {
-    const next = nextBookable(requestedDay);
-    if (searchAhead > 0 && next) {
-     // Move on to the next clinic day so patients land on real times, not an empty day.
-     window.clearTimeout(timeout); slotList.removeAttribute('aria-busy');
-     selectedDay = next; month = next.slice(0, 7); renderMonth(); return loadAvailability(searchAhead - 1, true);
-    }
+    const next = nextBookable(found.day);
     setStatus(next ? 'No quedan horarios este día.' : 'No hay horarios disponibles en las próximas semanas. Llama al consultorio para agendar.');
     if (next) {
      const more = document.createElement('button'); more.type = 'button'; more.className = 'booking-next-day'; more.dataset.bookingFindNext = '';
@@ -127,7 +151,6 @@
    if (ownRequest !== requestNumber) return;
    setStatus('No pudimos consultar la agenda. Intenta con otra fecha o solicita tu cita por WhatsApp.');
   } finally {
-   window.clearTimeout(timeout);
    if (ownRequest === requestNumber) slotList.removeAttribute('aria-busy');
   }
  }
