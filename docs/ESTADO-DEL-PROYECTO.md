@@ -414,7 +414,34 @@ Segunda fila: fractura de vértebra L1 o T12 (posición cercana a 80 y muy poca 
 - Medición: Clarity registra del 17 al 27 de diciembre 5 sesiones de 4 dispositivos en `/agendar-cita/gracias/`; pueden ser citas reales. Analytics no recibe un evento de cita confirmada y tampoco mide elección de horario ni formulario. Falta comparar con el calendario del doctor.
 - Agenda publicada: la primera hora libre es el 5 de enero; 10 de 25 días hábiles hasta el 29 de enero no tienen horas, incluidos todos los viernes.
 - Anuncios que caen directo en `/agendar-cita/`: 14 sesiones en 10 días, 13 sin ningún clic y ninguna en gracias. Muestra pequeña.
-- A 375 px, los procedimientos revisados tienen el botón a unas 2 pantallas y pasan por `/primera-consulta/`, cuyo botón a la agenda está a 2.3 pantallas.
+- A 375 px, los procedimientos revisados tienen el botón a unas 2 pantallas y pasan por `/primera-consulta/`. Corrección del mismo día: esa página ya incluye el calendario, que empieza a 1 pantalla; las horas salen a 1.7. Los 2.3 publicados antes eran de un enlace secundario.
 - Clics fallidos: 59 de 767 sesiones en 30 días; en la agenda en celular, 1 toque en 40 vistas. No explican la falta de citas. No se encontró el origen de la cifra de 82.
-- Propuesta para Codex, pendiente de que Annie la apruebe: en `/primera-consulta/`, subir el botón a la agenda y mostrar antes al doctor. No tocar las páginas del piloto hasta el 20 de enero.
+- Encargo a Codex aprobado por Annie: ver la sección siguiente.
 - Pendiente de otros: total de citas reales (Annie o consultorio), horas antes del 5 de enero (doctor), objetivo y destino de las campañas (Andrea).
+
+## Encargo para Codex: `/primera-consulta/` en celular — aprobado por Annie el 27 de diciembre de 2026
+
+Estado: **pendiente de Codex**. Annie aprobó el objetivo; el diseño se le enseña en vista previa antes de publicar.
+
+**Objetivo:** que la persona sepa quién la va a atender y llegue pronto a las horas disponibles.
+
+Medidas publicadas hoy a 375 × 812, sin sesión iniciada:
+
+| Elemento | Posición |
+|---|---|
+| Inicio del calendario | 797 px (1.0 pantalla) |
+| Primera hora disponible | 1,359 px (1.7 pantallas) |
+| Alto de la página | 3,840 px (4.7 pantallas) |
+| Fotos del doctor en el contenido | ninguna |
+
+**Qué hacer:**
+
+1. En la primera pantalla: foto del doctor, nombre, especialidad y cédulas ya publicadas, y un botón visible que baje al calendario de la misma página (`#solicitar-cita`).
+2. Subir el calendario: el párrafo de seguros y los datos prácticos pasan debajo, sin perder la información de GNP y Sofía.
+3. Acercar la página a 3 pantallas; hoy repite la duración, el costo y los enlaces a la agenda.
+
+**Qué no cambiar:** el formulario y sus campos, el servicio de agenda, la medición, la dirección, el H1 y el bloque de llamada a la acción. Sin testimonios ni promesas. No tocar `/cirujano-de-columna-cdmx/`, `cuando-considerar-cirugia`, `fusion-vertebral` ni `discectomia` hasta el 20 de enero.
+
+**Pregunta para Annie antes de publicar:** arriba dice «El costo varía según si se requiere algún procedimiento» y en el calendario y las preguntas dice $1,700 MXN. Falta decidir una sola redacción.
+
+**Listo cuando:** primera hora disponible más arriba que hoy, botón visible sin bajar, sin desbordes a 375 y 1440 px, y el calendario muestra horas en producción. Comprobarlo sin crear reservas. Claude revisa y mide después.
