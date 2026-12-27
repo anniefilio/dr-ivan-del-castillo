@@ -469,3 +469,11 @@ Medidas publicadas hoy a 375 × 812, sin sesión iniciada:
 - Producción: la primera hora aparece entre 1.1 y 1.8 s (cuatro cargas); antes, de 3.4 a 4.2 s. Mismo resultado: 5 de enero, 17, 18 y 19 h. Se abre el formulario, aparece la verificación y elegir otro día funciona. No se creó ninguna reserva.
 - El servicio admite 120 consultas de horarios por minuto entre todos los visitantes. Cada visita usa hoy hasta 10 (antes 7): alcanza para unas 12 visitas por minuto a la agenda. Si el tráfico crece mucho, conviene que el servicio responda varios días en una sola consulta.
 - Pruebas: 24 correctas, 5 nuevas en `tests/booking-search.test.cjs`.
+
+## Páginas viejas en el navegador: revisión del 27 de diciembre de 2026 (Claude, sin cambios)
+
+- Páginas, 404, redirecciones y archivos salen con `cache-control: public, max-age=2678400` (31 días). «Vaciar caché» limpia el servidor, no el navegador de quien ya visitó.
+- No lo pone nuestro tema: cuando la respuesta se salta la caché (sesión iniciada), WordPress no manda ningún `cache-control`. Lo agrega la capa de GoDaddy/Cloudflare; no hay cuenta propia de Cloudflare (DNS en `domaincontrol.com`).
+- Señales mixtas sobre si respeta lo que pida WordPress: sí en `/sitemap.xml` y `wp-login.php` (salen `no-store`); no en `/comments/feed/`, donde el tema pide no guardar y sale con 31 días.
+- Propuesta, pendiente de Annie: que el tema mande una caché corta (5 minutos) solo en las páginas HTML, conservando los 31 días en imágenes, CSS y JS. Si GoDaddy lo ignora, pedirle a su soporte que respete ese encabezado.
+- Ningún cambio alcanza a quien ya guardó una página: se le actualiza al recargar o al cumplirse los 31 días.
