@@ -396,5 +396,5 @@ Segunda fila: fractura de vértebra L1 o T12 (posición cercana a 80 y muy poca 
 - Fuente b6f378e3, tema f76fabc. Annie autorizó publicar solo los 24 títulos de `noticias/` de los 64 que estaban sin guardar. Cambia el elemento `title`; H1 y texto siguen igual.
 - Se ajustaron dos para conservar la conclusión: tabaquismo («menos mejoría tras operarse») y plasma rico en plaquetas («no supera al control»).
 - Comprobado en drcolumnavertebral.com: 24 de 24 con 200, título nuevo, canonical propio, un H1 y sin `BreadcrumbList`.
-- Los otros 40 títulos siguen sin guardar en la carpeta y no se publican. No incluirlos en ningún commit.
+- Los otros 40 títulos acortados se descartaron el 27 de diciembre por decisión de Annie. Se conservan los títulos publicados con «| Dr. Iván del Castillo» (o «| Equipo del Dr. Iván del Castillo»). Tema cerrado: ya no quedan títulos sin guardar.
 - Las páginas de `doctor/equipo/` son solo mención, según Annie: no son prioridad de SEO.
