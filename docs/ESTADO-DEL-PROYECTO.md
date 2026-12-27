@@ -477,3 +477,11 @@ Medidas publicadas hoy a 375 × 812, sin sesión iniciada:
 - Señales mixtas sobre si respeta lo que pida WordPress: sí en `/sitemap.xml` y `wp-login.php` (salen `no-store`); no en `/comments/feed/`, donde el tema pide no guardar y sale con 31 días.
 - Propuesta, pendiente de Annie: que el tema mande una caché corta (5 minutos) solo en las páginas HTML, conservando los 31 días en imágenes, CSS y JS. Si GoDaddy lo ignora, pedirle a su soporte que respete ese encabezado.
 - Ningún cambio alcanza a quien ya guardó una página: se le actualiza al recargar o al cumplirse los 31 días.
+
+### Resultado: tema 1.5.100 publicado, GoDaddy ignora el ajuste (27 de diciembre)
+
+- Tema abc2a9b instalado y caché vaciada; las páginas no cambiaron (fuente 64da81c0), por eso no se volvió a sincronizar.
+- WordPress ya manda `public, max-age=300, s-maxage=2678400` (visto en una respuesta sin caché), pero la capa de GoDaddy lo reemplaza por `max-age=2678400` en Inicio, Primera consulta, Agendar cita y Blog. **El problema sigue.**
+- El ajuste se queda en el tema: no estorba y funcionará solo si GoDaddy empieza a respetar el encabezado.
+- No usar `no-store` como atajo sin medirlo: esas respuestas se saltan la caché del servidor y el sitio podría hacerse más lento.
+- Pendiente de Annie: pedir a soporte de GoDaddy que respete el `Cache-Control` de WordPress en las páginas HTML.
