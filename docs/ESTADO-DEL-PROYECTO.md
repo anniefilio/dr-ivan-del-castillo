@@ -421,7 +421,7 @@ Segunda fila: fractura de vértebra L1 o T12 (posición cercana a 80 y muy poca 
 
 ## Encargo para Codex: `/primera-consulta/` en celular — aprobado por Annie el 27 de diciembre de 2026
 
-Estado: **pendiente de Codex**. Annie aprobó el objetivo; el diseño se le enseña en vista previa antes de publicar.
+Estado: **publicado el 27 de diciembre en el tema 1.5.98** (ver el final). Codex: no repetirlo.
 
 **Objetivo:** que la persona sepa quién la va a atender y llegue pronto a las horas disponibles.
 
@@ -451,4 +451,14 @@ Medidas publicadas hoy a 375 × 812, sin sesión iniciada:
 - Annie aprobó corregir el vencimiento del identificador firmado del horario (diez minutos). La sesión de Clarity del 19 de diciembre muestra envío sin llegar a Gracias, pero no se pudo atribuir ese caso a un error concreto del servidor.
 - La agenda vuelve a consultar el mismo día antes de enviar cuando la disponibilidad tiene ocho minutos o más. Si la hora sigue libre, usa un identificador fresco para la misma fecha y hora; si se ocupó o falla la consulta de disponibilidad, conserva los datos del paciente y permite elegir otro horario o reintentar. El estado de confirmación aparece junto al botón. Se conserva el bloqueo tras respuesta incierta y la validación de idempotencia.
 - Pruebas simuladas de envío después de trece minutos, disponibilidad perdida, error de conexión y recuperación aprobadas. No se realizaron reservas reales. Se mantiene el piloto quirúrgico y no se publica la propuesta de diseño de Primera consulta sin revisión de Annie.
-- Estado: implementado y comprobado localmente; pendiente de publicar y verificar en producción.
+- Estado: publicado el 27 de diciembre en el tema 1.5.98 por Claude.
+
+## Tema 1.5.98 — 27 de diciembre de 2026 (Claude termina el turno de Codex, con aprobación de Annie)
+
+- Codex se quedó sin uso con la vista previa hecha. Annie pidió a Claude terminar y publicar. Fuente cccf88e8; 168 páginas actualizadas y caché vaciada. El sitio estaba en 1.5.96: la 1.5.97 nunca se instaló y va incluida aquí.
+- Publicado: `/primera-consulta/` con el doctor, sus cédulas y el calendario arriba; costo único de $1,700 MXN ahí y en Inicio; renovación de horarios de la agenda; índice compacto del blog.
+- Sobre la vista previa de Codex se corrigió la alineación de los cuatro recuadros en celular y se conservó la verificación Turnstile. Los estilos están en `assets/booking.css` (`.first-consultation`).
+- Producción, 375 × 812: `/primera-consulta/` mide 2,171 px (2.7 pantallas; antes 4.7) y la primera hora sale a 955 px (1.2; antes 1.7). Sin desbordes. Al elegir hora se abre el formulario y aparece la verificación. Blog: 87 artículos, 8 por página, búsqueda correcta. No se creó ninguna reserva: la renovación de horarios solo se probó con respuestas simuladas.
+- Hallazgo 1, sin cambiar: la agenda consulta los días uno por uno; hoy hace 7 consultas y la primera hora tarda de 3.4 a 4.2 s en aparecer. Conviene consultar varios días a la vez.
+- Hallazgo 2, sin cambiar: las páginas se sirven con `max-age=2678400` (31 días). Quien ya visitó una página puede seguir viendo la versión anterior aunque se vacíe la caché del servidor.
+- Hay otra vista previa de Codex, «Valoración quirúrgica», sin publicar y fuera de este turno.
