@@ -382,3 +382,11 @@ Segunda fila: fractura de vértebra L1 o T12 (posición cercana a 80 y muy poca 
 - Dos enlaces por blog, uno en el texto y otro en «Lecturas relacionadas»: secuelas de cirugía lumbar → artrodesis lumbar; escoliosis y esclerosis → esclerosis en la columna; hernia discal cervical → hernia C5-C6.
 - Comprobado en drcolumnavertebral.com: páginas y destinos con 200, misma pestaña, sin `BreadcrumbList` y sin desbordes a 375 y 1280 px.
 - Siguen por revisar los tres blogs del 24 de diciembre.
+
+## Perfil de Google (27 de diciembre de 2026, Claude, por encargo de Annie)
+
+- Cambios: se retiró el teléfono secundario 55 5922 5156 (queda 55 7533 9867); se agregaron los servicios cirugía de hernia discal, descompresión de columna, fusión vertebral, cirugía de columna de mínima invasión, cirugía de revisión de columna y espondilolistesis; descripción nueva, que empieza con «Cirujano de columna en la Roma Sur, CDMX» y ya no menciona urgencias; una reseña respondida.
+- Google revisa los servicios (hasta 1 día) y la descripción: comprobar que quedaron publicados. El texto anterior está en la carpeta del doctor, «Auditorías SEO».
+- Sin cambios: nombre, categorías (principal «Cirujano de columna»), horario, reservas y fotos. No agregar palabras clave al nombre.
+- Punto de partida: 15 reseñas (5.0); el 24 de diciembre salió cerca del lugar 28 en Maps al buscar «cirujano de columna» en Roma Sur, con la sesión de Annie. Volver a medir el 20 de enero de 2027.
+- Pendiente de Annie: pedir reseñas a todos los pacientes, fotos del consultorio y confirmar permiso de las dos imágenes con testimonios.
