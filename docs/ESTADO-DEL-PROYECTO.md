@@ -558,8 +558,9 @@ Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de 
 - **Perfil de Apple armado (30 dic 2026, por encargo de Annie; todo «En revisión»):** isotipo como logotipo, portada del Dr. con el microscopio, tres fotos (dos de la sala de espera y un retrato, tomadas de la ficha de Google) y la descripción aprobada para Google, recortada a 500 caracteres; menciona Torre Platino, consultorio 1202. Imágenes en la carpeta del doctor, «01 Marca y logos/Ficha de Apple». No se subieron anuncios con texto, testimonios, quirófano con paciente visible ni la foto con el letrero del hospital: Apple pide tener los derechos de las marcas y personas que aparecen.
 - **DNS en GoDaddy (30 dic 2026, autorizado por Annie):** se agregó un TXT en `@` con `apple-domain-verification=…`. No borrarlo. No se tocó ningún otro registro; sitio y correo comprobados.
 - **Material de la ficha:** `docs/apple-business/` (ficha, fotos, destacados, WhatsApp, pasos y propuestas para el sitio). Nada de `propuestas-sitio.md` está aplicado.
-- **Datos de Annie (30 dic 2026):** consultorio en el piso 2; el Dr. recibe urgencias por teléfono con horario abierto (falta confirmar si son 24 horas); en Apple se acepta la foto del Dr. en cirugía si no sale el paciente.
-- **Cédulas, por confirmar:** la receta impresa dice profesional 6382822 y especialidad 9185550; Annie indicó el orden contrario. No etiquetarlas en el sitio hasta comprobarlas en el Registro Nacional de Profesionistas.
+- **Datos de Annie (30 dic 2026):** consultorio en el piso 2; urgencias de columna a toda hora por WhatsApp; hay estacionamiento, una sola entrada para consultorios y hospitalización, y sin registro para consultorios; en Apple se acepta la foto del Dr. en cirugía si no sale el paciente.
+- **Cédulas, resuelto:** profesional 6382822 y especialidad 09185550, como en la receta (indicación de Annie). Publicadas con su nombre en todo el sitio, junto con piso, urgencias y enlace del mapa: tema 1.5.110, GitHub d0da328e; 165 páginas comprobadas.
+- **Aviso de publicidad de COFEPRIS (prioritario):** preparado en `docs/apple-business/aviso-publicidad.md`; falta que el Dr. Iván lo revise y lo firme en DIGIPRiS con su e.firma.
 - Pendiente: aprobación de Apple y PIN de Bing; después, retirar las fichas viejas.
 
 

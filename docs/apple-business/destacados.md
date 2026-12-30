@@ -31,11 +31,11 @@ Fuente: [crear un elemento destacado](https://support.apple.com/es-mx/guide/busi
 ## 3. Cómo llegar
 
 - **Título:** Cómo llegar al consultorio
-- **Texto:** Torre Platino, piso 2, consultorio 1202. Hospital Ángeles Metropolitano, Tlacotalpan 59.
+- **Texto:** Torre Platino, piso 2, consultorio 1202. Hay estacionamiento y no necesitas registrarte.
 - **Imagen:** `Consultorio 2.jpg` por ahora; después, la entrada de la Torre Platino
 - **Descripción de la imagen:** Sala de espera del consultorio, con sillas grises y recepción al fondo.
 - **Botón:** el que ofrezca Apple para ver más
 - **Enlace:** https://drcolumnavertebral.com/contacto/
-- **Datos por completar:** [PENDIENTE: estacionamiento, por qué puerta se entra y si hay que registrarse]
+- **Datos confirmados por Annie:** hay estacionamiento, una sola entrada para consultorios y hospitalización, y no hay registro para consultorios
 
 Los tres van sin precio en la imagen, sin promesas de resultado y sin comparaciones.

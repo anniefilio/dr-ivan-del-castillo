@@ -18,7 +18,7 @@ Lo marcado como [PENDIENTE] no se publica hasta confirmarlo.
 | Alcaldía y ciudad | Cuauhtémoc, Ciudad de México |
 | Referencia | Hospital Ángeles Metropolitano |
 | Horario | Lunes a viernes, de 11:00 a 20:00. Sábado y domingo, cerrado |
-| Urgencias | Sí, por teléfono: 55 7533 9867. Horario abierto [PENDIENTE: confirmar si significa las 24 horas, todos los días] |
+| Urgencias | A toda hora, por WhatsApp: 55 7533 9867 |
 | Página web | https://drcolumnavertebral.com/ |
 | Acción principal | Agendar: https://drcolumnavertebral.com/agendar-cita/ |
 | Acción mientras Apple habilita «Agendar» | Llamar: 55 7533 9867 |
@@ -29,10 +29,10 @@ No agregar palabras clave al nombre. No cambiar el horario de la ficha por las u
 
 | Cédula | Número |
 |---|---|
-| Profesional | 6382822 [PENDIENTE: confirmar] |
-| Especialidad | 09185550 [PENDIENTE: confirmar] |
+| Profesional | 6382822 |
+| Especialidad | 09185550 |
 
-Así aparecen en la receta impresa del doctor. Annie indicó el orden contrario el 30 de diciembre. Se confirma en el [Registro Nacional de Profesionistas](https://www.cedulaprofesional.sep.gob.mx/) antes de publicarlas con su nombre.
+Son las de la receta impresa del doctor. Annie pidió publicarlas así el 30 de diciembre de 2026.
 
 ## Descripción corta
 
@@ -46,13 +46,15 @@ Apple permite 500 caracteres en este campo (visto en el formulario el 30 de dici
 
 ## Descripción larga: propuesta con cédulas y piso
 
-No se ha enviado. Se propone porque el artículo 19 del Reglamento de publicidad pide poner la institución y la cédula (ver «COFEPRIS»). Los números van juntos, así que no depende de cuál sea cuál.
+No se ha enviado: se cambia cuando Apple apruebe la ficha, para no reiniciar la revisión. Tiene 500 caracteres.
 
-> Cirujano de columna en la Roma Sur, CDMX. Ortopedista y traumatólogo por la UNAM, con alta especialidad en cirugía de columna por la Universidad La Salle. Cédulas 6382822 y 09185550. Valora hernia de disco, ciática, estenosis, espondilolistesis, mielopatía, escoliosis y fracturas. Realiza cirugía de columna cuando está indicada y ofrece segunda opinión. Miembro de EUROSPINE y AO Spine. Hospital Ángeles Metropolitano, Torre Platino, piso 2, consultorio 1202.
+> Cirujano de columna en la Roma Sur, CDMX. Ortopedista y traumatólogo por la UNAM, con alta especialidad en cirugía de columna por la Universidad La Salle. Cédula profesional 6382822; especialidad 09185550. Valora hernia de disco, ciática, estenosis, espondilolistesis, mielopatía, escoliosis y fracturas. Realiza cirugía de columna cuando está indicada y ofrece segunda opinión. Hospital Ángeles Metropolitano, Torre Platino, piso 2, consultorio 1202. Urgencias de columna por WhatsApp: 55 7533 9867.
 
 Los padecimientos y procedimientos quedan para revisión del doctor. Fuente: páginas `/doctor/` y `/procedimientos/` del sitio.
 
-## COFEPRIS [PENDIENTE: confirmar]
+## COFEPRIS
+
+El aviso ya está preparado: ver `aviso-publicidad.md`.
 
 Lo que dice la ley:
 
