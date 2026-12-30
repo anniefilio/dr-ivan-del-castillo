@@ -1,6 +1,6 @@
-# Descripciones más cortas — borrador del 30 de diciembre de 2026
+# Descripciones más cortas — 30 de diciembre de 2026
 
-Sin publicar. Falta la aprobación de Annie. `/columna/mielopatia-y-compresion-nerviosa/` espera hasta después de su medición del 12 de enero de 2027.
+Aprobadas por Annie. 20 publicadas el 30 de diciembre de 2026 (tema 1.5.108). `/columna/mielopatia-y-compresion-nerviosa/` espera hasta después de su medición del 12 de enero de 2027.
 
 | Página | Antes | Ahora | Descripción nueva |
 |---|---|---|---|

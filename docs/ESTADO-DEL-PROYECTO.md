@@ -544,3 +544,5 @@ Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de 
 - Ya indexadas antes del envío: portada, `/cirujano-de-columna-cdmx/` y `/procedimientos/cuando-considerar-cirugia/` (solo se revisaron esas tres).
 - Avisos de Bing: descripción de la portada larga (166 caracteres; hay 21 páginas con más de 160) e imágenes sin texto alternativo. Las imágenes son el logo y las portadas de testimonios, con `alt=""` a propósito.
 - Rendimiento y rendimiento en IA aún sin datos. Revisar desde el 6 de enero de 2027.
+- **Descripciones cortas (tema 1.5.108, fuente f1d65907, 30 dic):** 20 publicadas y comprobadas en el sitio; textos en `docs/seo-geo/descripciones-cortas-2026-12-30.md`. Solo cambió el texto para buscadores. **Pendiente:** publicar la de `/columna/mielopatia-y-compresion-nerviosa/` después de medirla el 12 de enero de 2027.
+- La caché puede guardar copias viejas mientras se vacía: si una página sigue igual tras publicar, vaciarla otra vez y volver a revisar.
