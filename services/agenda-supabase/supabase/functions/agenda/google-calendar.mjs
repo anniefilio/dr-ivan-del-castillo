@@ -115,7 +115,7 @@ export function createGoogleProvider({ env, fetcher = fetch, now = () => Date.no
       // Google Calendar renders this HTML in the event and in the invitation email.
       description: [
         'Consulta de ortopedia y columna. Duración: 60 minutos.',
-        'Costo: $1,700 MXN (tarjeta de crédito, débito o efectivo).',
+        'Costo: $1,900 MXN (tarjeta de crédito, débito o efectivo).',
         '',
         `Paciente: ${escapeHtml(`${patient.name} ${patient.surname}`)}`,
         `Teléfono: ${escapeHtml(patient.phone)}`,
