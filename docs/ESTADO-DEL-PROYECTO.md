@@ -557,7 +557,10 @@ Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de 
 - **Apple Business, en revisión desde el 30 de diciembre de 2026:** cuenta a nombre de Iván; dominio verificado; Annie subió el aviso de COFEPRIS y envió la ficha de Tlacotalpan 59 (nombre con acentos, sitio web en lugar de Instagram, 11 a 20 h). Apple indica hasta 5 días. Al aprobarse: comprobar que la ficha pública muestre Torre Platino consultorio 1202, y pedir el retiro de las cuatro fichas viejas.
 - **Perfil de Apple armado (30 dic 2026, por encargo de Annie; todo «En revisión»):** isotipo como logotipo, portada del Dr. con el microscopio, tres fotos (dos de la sala de espera y un retrato, tomadas de la ficha de Google) y la descripción aprobada para Google, recortada a 500 caracteres; menciona Torre Platino, consultorio 1202. Imágenes en la carpeta del doctor, «01 Marca y logos/Ficha de Apple». No se subieron anuncios con texto, testimonios, quirófano con paciente visible ni la foto con el letrero del hospital: Apple pide tener los derechos de las marcas y personas que aparecen.
 - **DNS en GoDaddy (30 dic 2026, autorizado por Annie):** se agregó un TXT en `@` con `apple-domain-verification=…`. No borrarlo. No se tocó ningún otro registro; sitio y correo comprobados.
-- Pendiente: reclamar la ficha correcta en Apple Business Connect y Bing Places (las cuentas las crea Annie), corregirla y pedir que se retiren las viejas.
+- **Material de la ficha:** `docs/apple-business/` (ficha, fotos, destacados, WhatsApp, pasos y propuestas para el sitio). Nada de `propuestas-sitio.md` está aplicado.
+- **Datos de Annie (30 dic 2026):** consultorio en el piso 2; el Dr. recibe urgencias por teléfono con horario abierto (falta confirmar si son 24 horas); en Apple se acepta la foto del Dr. en cirugía si no sale el paciente.
+- **Cédulas, por confirmar:** la receta impresa dice profesional 6382822 y especialidad 9185550; Annie indicó el orden contrario. No etiquetarlas en el sitio hasta comprobarlas en el Registro Nacional de Profesionistas.
+- Pendiente: aprobación de Apple y PIN de Bing; después, retirar las fichas viejas.
 
 
 ## Migración de direcciones sin carpetas — 30 de diciembre de 2026 (Codex)
