@@ -497,3 +497,9 @@ Medidas publicadas hoy a 375 × 812, sin sesión iniciada:
 - **Ajuste pedido por Annie (tema 1.5.102):** junto a las opiniones se agregaron cédulas, EUROSPINE y AMCICO; «Revisado por el Dr.» bajó junto a las fuentes. De AMCICO solo hay constancia como autor de cartel en el congreso de 2026, no de membresía: dice «Autor en el Congreso Nacional AMCICO 2026» hasta que el doctor confirme si es miembro.
 - **Inicio, pedido por Annie (tema 1.5.103):** la tarjeta «Una decisión sobre cirugía» llevaba al listado de procedimientos; ahora es la primera, dice «¿Necesitas cirugía?» y lleva a `/procedimientos/cuando-considerar-cirugia/`. No alarga Inicio (3 pantallas en celular). Desde el 27 de diciembre esa página recibe también visitas desde Inicio: separarlas por origen al medir.
 - **Membresía AMCICO (tema 1.5.104):** Annie confirmó el 27 de diciembre de 2026 que el Dr. Iván es miembro de AMCICO. La página «Cuándo considerar una cirugía» dice ahora «Miembro de EUROSPINE y AMCICO», en lugar de «Autor en el Congreso Nacional AMCICO 2026».
+
+## Actualización de la tarifa de consulta — Codex
+
+- Annie indicó que la nueva tarifa de consulta es $1,900 MXN. Sustituye el importe anterior de $1,700 MXN en la web, la agenda, los datos estructurados, llms.txt y el texto de las futuras invitaciones de Google Calendar. También se debe igualar Doctoralia.
+- Fuente actualizada en GitHub; la publicación de WordPress, la función de agenda y la tarifa del perfil de Doctoralia deben comprobarse por separado. No se modifica el importe de citas ya confirmadas.
+- **AMCICO en los perfiles (tema 1.5.105, 30 de diciembre de 2026):** por petición de Annie, `/doctor/` y `/perfil-profesional/` mencionan la membresía de AMCICO en el texto y en `memberOf` del JSON-LD. Falta el certificado de membresía para sumarlo a las constancias (la que hay es de cartel digital).
