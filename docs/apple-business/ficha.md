@@ -44,9 +44,9 @@ Apple permite 500 caracteres en este campo (visto en el formulario el 30 de dici
 
 > Cirujano de columna en la Roma Sur, CDMX. Ortopedista y traumatólogo por la UNAM, con alta especialidad en cirugía de columna por la Universidad La Salle. Valora hernia de disco, ciática, estenosis, espondilolistesis, mielopatía, escoliosis y fracturas. Realiza discectomía, descompresión, fusión vertebral y cirugía de mínima invasión cuando están indicadas. Ofrece segunda opinión. Es miembro de EUROSPINE y AO Spine. Atiende en el Hospital Ángeles Metropolitano, Torre Platino, consultorio 1202.
 
-## Descripción larga: propuesta con cédulas y piso
+## Descripción larga: aprobada, con cédulas y piso
 
-No se ha enviado: se cambia cuando Apple apruebe la ficha, para no reiniciar la revisión. Tiene 500 caracteres.
+**Aprobada por Annie el 30 de diciembre de 2026.** No se ha enviado: se cambia cuando Apple apruebe la ficha, para no reiniciar la revisión. Tiene 500 caracteres.
 
 > Cirujano de columna en la Roma Sur, CDMX. Ortopedista y traumatólogo por la UNAM, con alta especialidad en cirugía de columna por la Universidad La Salle. Cédula profesional 6382822; especialidad 09185550. Valora hernia de disco, ciática, estenosis, espondilolistesis, mielopatía, escoliosis y fracturas. Realiza cirugía de columna cuando está indicada y ofrece segunda opinión. Hospital Ángeles Metropolitano, Torre Platino, piso 2, consultorio 1202. Urgencias de columna por WhatsApp: 55 7533 9867.
 

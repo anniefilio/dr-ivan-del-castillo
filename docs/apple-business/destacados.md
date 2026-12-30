@@ -1,6 +1,6 @@
 # Destacados para la ficha de Apple
 
-Son tres borradores. **No están publicados.**
+**Textos aprobados por Annie el 30 de diciembre de 2026.** Todavía no están publicados: se suben cuando Apple apruebe la ficha.
 
 Límites de Apple: título de 38 caracteres, texto de 100, descripción de la imagen de 100. Duran 90 días si no se cambia la fecha, y como máximo 365. Apple los revisa en hasta 3 días; conviene prepararlos al menos 3 días antes.
 
