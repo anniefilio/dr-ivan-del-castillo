@@ -532,4 +532,5 @@ Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de 
 - En celular la portada publicada mide 2,623 px (3.23 pantallas), sin desbordes.
 - El widget carga un script y los íconos desde `cdn.trustindex.io`, aunque la ficha del plugin dice que no usa servidores externos.
 - Las reseñas se actualizan a mano, como máximo cada 10 días (Trustindex.io → Mis reseñas).
+- Desde el 30 de diciembre de 2026 las descarga una tarea programada de Claude en la Mac de Annie (`actualizar-resenas-google-dr-ivan`), los días 9, 19 y 29 a la 1 p. m. Primera vez: 9 de enero de 2027. No oculta ni responde reseñas; solo avisa.
 - La página en borrador 1106 de la vista previa se envió a la papelera.
