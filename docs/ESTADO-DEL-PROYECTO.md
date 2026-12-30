@@ -520,3 +520,15 @@ Medidas publicadas hoy a 375 × 812, sin sesión iniciada:
 Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de espalda baja, vértebras y curvas naturales. Incluyen textos para entrega manual en Instagram. Sin publicación en redes ni cambios en WordPress.
 
 - Segunda edición de las tres guías de redes. COLUMNA reúne cinco situaciones cotidianas, MAPA ilustra L4–L5 y CURVAS explica el perfil de la espalda. Se actualizaron los mensajes y los enlaces de lectura.
+
+- Tercera edición de redes. Cada PDF contiene cinco páginas con práctica rellenable y soluciones o plan de ejemplo. Los PNG son portadas. Ilustraciones generadas, sin validación clínica del doctor para esta edición. Sin distribución ni publicación en WordPress.
+
+## Plugin de reseñas de Google (30 de diciembre de 2026, Claude)
+
+- Annie pidió añadirlo. Instalado y activo en WordPress: «Widgets for Google Reviews» 15.2 (Trustindex), versión gratuita, sin cuenta. Conectado al perfil público del Dr.
+- Diseño: Slider I, fondo claro, fuente del sitio, nombre e inicial del apellido, sin fotos. Código: `[trustindex no-registration=google]`.
+- **Aún no se ve en el sitio.** Borrador enseñado a Annie: el widget sustituye el carrusel de «Cómo vivieron su consulta» en la portada. Falta su aprobación.
+- En celular la portada pasaría de 2,563 a 2,681 px (de 3.2 a 3.3 pantallas).
+- El widget carga un script y los íconos desde `cdn.trustindex.io`, aunque la ficha del plugin dice que no usa servidores externos.
+- Las reseñas se actualizan a mano, como máximo cada 10 días (Trustindex.io → Mis reseñas).
+- Página en borrador 1106 («Borrador resenas Google»): solo para la vista previa; enviarla a la papelera al terminar.
