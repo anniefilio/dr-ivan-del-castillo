@@ -503,3 +503,12 @@ Medidas publicadas hoy a 375 × 812, sin sesión iniciada:
 - Annie indicó que la nueva tarifa de consulta es $1,900 MXN. Sustituye el importe anterior de $1,700 MXN en la web, la agenda, los datos estructurados, llms.txt y el texto de las futuras invitaciones de Google Calendar. También se debe igualar Doctoralia.
 - Fuente actualizada en GitHub; la publicación de WordPress, la función de agenda y la tarifa del perfil de Doctoralia deben comprobarse por separado. No se modifica el importe de citas ya confirmadas.
 - **AMCICO en los perfiles (tema 1.5.105, 30 de diciembre de 2026):** por petición de Annie, `/doctor/` y `/perfil-profesional/` mencionan la membresía de AMCICO en el texto y en `memberOf` del JSON-LD. Falta el certificado de membresía para sumarlo a las constancias (la que hay es de cartel digital).
+
+## Temas 1.5.105 y 1.5.106 — 30 de diciembre de 2026 (Claude)
+
+- **1.5.105 publicado:** consulta a $1,900 (cc4054d8, de Codex) y membresía de AMCICO en los perfiles (506b831f). 168 páginas sincronizadas y caché vaciada. El precio nuevo está en Inicio, Primera consulta, Agenda, Cirugía, Contacto y llms.txt; 165 de 165 direcciones del sitemap responden 200. Doctoralia y la función de agenda las lleva Codex.
+- **Copias de 31 días:** se probó `Cache-Control: private, no-cache` en Términos; GoDaddy también lo reemplaza. La prueba se retiró.
+- **1.5.106, arreglo propio en el tema** (`ivan_pagina_al_dia` en `functions.php`): si el navegador abre una página desde su copia, pide la actual y, si cambió `Version` del tema, recarga una sola vez. No recarga si la persona ya tocó o escribió algo. Gracias y Cancelar quedan fuera. Por eso cada publicación debe subir `Version` y vaciar la caché.
+- Comprobado: la recarga por versión nueva, en servidor local; en el sitio publicado, que la copia vigente no se recarga y no hay errores. Falta verlo en el sitio con la siguiente versión.
+- **Límite:** las copias guardadas antes de 1.5.106 no llevan este código; se actualizan al recargar o al vencer.
+- GoDaddy: caso abierto por chat el 30 de diciembre para que el CDN respete el encabezado de WordPress.
