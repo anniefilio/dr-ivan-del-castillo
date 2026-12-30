@@ -551,4 +551,6 @@ Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de 
 
 - **Apple Maps, 5 fichas:** Tlacotalpan 59 (correcta: teléfono 55 7533 9867 y horario de 11 a 20 h; su sitio web es Instagram); Colonia del Valle 237 (mismo teléfono); Casa del Obrero Mundial 237 (sin teléfono); Camino a Santa Teresa 1055 (sitio: facebook.com); Camino a Santa Teresa, Tlalpan (teléfono 55 8896 8286).
 - **Bing Maps, 2 fichas vistas:** una con sitio y teléfono correctos y el punto en el lugar correcto, pero con la dirección «Cerrada Tlaxcala 251»; otra en «Calle Oregón 216», Benito Juárez, con el mismo teléfono y sitio.
-- Pendiente: confirmar con el Dr. en qué direcciones atiende hoy. Después, reclamar la ficha correcta en Apple Business Connect y Bing Places (las cuentas las crea Annie), corregirla y pedir que se retiren las viejas.
+- **Annie confirmó el 30 de diciembre de 2026: el Dr. atiende solo en Tlacotalpan 59.** Las otras cuatro de Apple y la de Calle Oregón 216 en Bing deben retirarse.
+- Datos que van en ambas: Dr. Iván del Castillo Vergara; Tlacotalpan 59, Torre Platino, consultorio 1202, Roma Sur, 06760, Cuauhtémoc, CDMX; 55 7533 9867; https://drcolumnavertebral.com/; lunes a viernes de 11:00 a 20:00.
+- Pendiente: reclamar la ficha correcta en Apple Business Connect y Bing Places (las cuentas las crea Annie), corregirla y pedir que se retiren las viejas.
