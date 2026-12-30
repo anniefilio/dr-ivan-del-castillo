@@ -518,3 +518,5 @@ Medidas publicadas hoy a 375 × 812, sin sesión iniciada:
 ## 30 de diciembre de 2026 · Guías para redes
 
 Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de espalda baja, vértebras y curvas naturales. Incluyen textos para entrega manual en Instagram. Sin publicación en redes ni cambios en WordPress.
+
+- Segunda edición de las tres guías de redes. COLUMNA reúne cinco situaciones cotidianas, MAPA ilustra L4–L5 y CURVAS explica el perfil de la espalda. Se actualizaron los mensajes y los enlaces de lectura.
