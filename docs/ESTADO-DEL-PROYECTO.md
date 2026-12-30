@@ -511,4 +511,4 @@ Medidas publicadas hoy a 375 × 812, sin sesión iniciada:
 - **1.5.106, arreglo propio en el tema** (`ivan_pagina_al_dia` en `functions.php`): si el navegador abre una página desde su copia, pide la actual y, si cambió `Version` del tema, recarga una sola vez. No recarga si la persona ya tocó o escribió algo. Gracias y Cancelar quedan fuera. Por eso cada publicación debe subir `Version` y vaciar la caché.
 - Comprobado: la recarga por versión nueva, en servidor local; en el sitio publicado, que la copia vigente no se recarga y no hay errores. Falta verlo en el sitio con la siguiente versión.
 - **Límite:** las copias guardadas antes de 1.5.106 no llevan este código; se actualizan al recargar o al vencer.
-- GoDaddy: caso abierto por chat el 30 de diciembre para que el CDN respete el encabezado de WordPress.
+- **GoDaddy, cerrado el 30 de diciembre:** su equipo técnico respondió que en este plan el CDN no se puede modificar ni desactivar; ofrecieron un VPS y no se aceptó. El reemplazo a 31 días sigue (medido a las 11:15), así que el arreglo de 1.5.106 es la solución vigente. Annie tiene el número de caso.
