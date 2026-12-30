@@ -554,3 +554,11 @@ Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de 
 - **Annie confirmó el 30 de diciembre de 2026: el Dr. atiende solo en Tlacotalpan 59.** Las otras cuatro de Apple y la de Calle Oregón 216 en Bing deben retirarse.
 - Datos que van en ambas: Dr. Iván del Castillo Vergara; Tlacotalpan 59, Torre Platino, consultorio 1202, Roma Sur, 06760, Cuauhtémoc, CDMX; 55 7533 9867; https://drcolumnavertebral.com/; lunes a viernes de 11:00 a 20:00.
 - Pendiente: reclamar la ficha correcta en Apple Business Connect y Bing Places (las cuentas las crea Annie), corregirla y pedir que se retiren las viejas.
+
+
+## Migración de direcciones sin carpetas — 30 de diciembre de 2026 (Codex)
+
+- Petición de Annie: quitar carpetas de las URLs, empezando por los padecimientos de Columna; no se trata solo de añadir canónicas. La hoja de Memo `urls sitio web - Dr ivan`, `Hoja 1!E4:F18`, contiene 15 parejas exactas: nueve padecimientos y seis páginas de Atención. Se conservan esos destinos, incluida `/fracturas-y-traumatismos-atencion/` para evitar la colisión con el padecimiento.
+- Auditoría previa del sitemap: 165 páginas con HTTP 200, canónica propia y sin noindex. La URL corta del ejemplo respondía 301 hacia la ruta con `/columna/`. Googlebot y Bingbot tienen acceso permitido y reciben HTML con 200. Eso no confirma que todas estén indexadas. Bing ya tiene el sitemap enviado; falta inspeccionar las direcciones nuevas después de publicar.
+- Fuente preparada: 15 páginas trasladadas sin cambiar sus textos médicos, enlaces internos y URLs de los datos estructurados actualizados, registro de 301 y mapa mantenido en `docs/migraciones-url.json`. El verificador SEO reconoce la categoría de las páginas también en la raíz. Los índices y las etiquetas de menú Columna y Atención se conservan.
+- Estado: preparado, no publicado. El tema debe reutilizar los IDs de WordPress al quitar el padre, mantener las revisiones, crear las redirecciones 301 en Redirection y conservar 165 URLs públicas en el sitemap. Después: vaciar caché, comprobar 15 destinos 200 y 15 orígenes 301 en un salto; revisar canónicas, schema y enlaces; comprobar a 375 y 1440 px; remitir los destinos a Google y Bing sin prometer indexación.

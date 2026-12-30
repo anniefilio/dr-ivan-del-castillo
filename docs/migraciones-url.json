@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "spreadsheet": "https://docs.google.com/spreadsheets/d/1TdshKvWYKYgumCqJPkJaM1AfvO_8yhK7qIxB3HsZ8Es/edit",
+  "sheet": "Hoja 1",
+  "range": "E4:F18",
+  "migrations": [
+    {
+      "from": "columna/dolor-cervical-y-lumbar",
+      "to": "dolor-cervical-y-lumbar",
+      "code": 301
+    },
+    {
+      "from": "atencion/casos-complejos-y-segunda-opinion",
+      "to": "casos-complejos-y-segunda-opinion",
+      "code": 301
+    },
+    {
+      "from": "atencion/deformidades-y-alineacion",
+      "to": "deformidades-y-alineacion",
+      "code": 301
+    },
+    {
+      "from": "atencion/desgaste-y-canal-estrecho",
+      "to": "desgaste-y-canal-estrecho",
+      "code": 301
+    },
+    {
+      "from": "atencion/dolor-mecanico-y-muscular",
+      "to": "dolor-mecanico-y-muscular",
+      "code": 301
+    },
+    {
+      "from": "atencion/fracturas-y-traumatismos",
+      "to": "fracturas-y-traumatismos-atencion",
+      "code": 301
+    },
+    {
+      "from": "atencion/hernias-y-nervios",
+      "to": "hernias-y-nervios",
+      "code": 301
+    },
+    {
+      "from": "columna/degeneracion-discal",
+      "to": "degeneracion-discal",
+      "code": 301
+    },
+    {
+      "from": "columna/dolor-despues-de-cirugia",
+      "to": "dolor-despues-de-cirugia",
+      "code": 301
+    },
+    {
+      "from": "columna/escoliosis-y-otras-deformidades",
+      "to": "escoliosis-y-otras-deformidades",
+      "code": 301
+    },
+    {
+      "from": "columna/espondilolistesis-e-inestabilidad",
+      "to": "espondilolistesis-e-inestabilidad",
+      "code": 301
+    },
+    {
+      "from": "columna/estenosis-cervical-y-lumbar",
+      "to": "estenosis-cervical-y-lumbar",
+      "code": 301
+    },
+    {
+      "from": "columna/fracturas-y-traumatismos",
+      "to": "fracturas-y-traumatismos",
+      "code": 301
+    },
+    {
+      "from": "columna/hernia-de-disco-ciatica-y-radiculopatia",
+      "to": "hernia-de-disco-ciatica-y-radiculopatia",
+      "code": 301
+    },
+    {
+      "from": "columna/mielopatia-y-compresion-nerviosa",
+      "to": "mielopatia-y-compresion-nerviosa",
+      "code": 301
+    }
+  ]
+}

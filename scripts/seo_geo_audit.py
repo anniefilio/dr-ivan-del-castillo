@@ -20,6 +20,7 @@ import sys
 import urllib.request
 import urllib.robotparser
 from html.parser import HTMLParser
+from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
 BASE = "https://drcolumnavertebral.com"
@@ -226,6 +227,12 @@ def citability(blocks):
 
 
 def page_type(path):
+    migrations_file = Path(__file__).resolve().parents[1] / "docs/migraciones-url.json"
+    if migrations_file.exists():
+        for migration in json.loads(migrations_file.read_text()).get("migrations", []):
+            if path.strip("/") == migration["to"]:
+                path = "/" + migration["from"] + "/"
+                break
     if path in ("/", ""):
         return "Inicio"
     seg = path.strip("/").split("/")
