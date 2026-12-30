@@ -514,3 +514,7 @@ Medidas publicadas hoy a 375 × 812, sin sesión iniciada:
 - **Límite:** las copias anteriores al 16 de diciembre solo cargan Tag Manager si la persona aceptó cookies; las demás vencen a más tardar el 16 de enero. Las recargas pueden sumar algunas vistas en Analytics durante enero.
 - **GoDaddy, cerrado el 30 de diciembre:** su equipo técnico respondió que en este plan el CDN no se puede modificar ni desactivar; ofrecieron un VPS y no se aceptó. El reemplazo a 31 días sigue (medido a las 11:15), así que el arreglo de 1.5.106 es la solución vigente. Annie tiene el número de caso.
 - **Tarifa, decisión del Dr. Iván (30 de diciembre):** el sitio se queda en $1,900. Lo que se agende hoy para la primera parte de enero se cobra a $1,700 y se resuelve en el consultorio. No regresar el precio en el sitio.
+
+## 30 de diciembre de 2026 · Guías para redes
+
+Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de espalda baja, vértebras y curvas naturales. Incluyen textos para entrega manual en Instagram. Sin publicación en redes ni cambios en WordPress.
