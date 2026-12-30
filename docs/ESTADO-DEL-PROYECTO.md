@@ -553,6 +553,8 @@ Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de 
 - **Bing Maps, 2 fichas vistas:** una con sitio y teléfono correctos y el punto en el lugar correcto, pero con la dirección «Cerrada Tlaxcala 251»; otra en «Calle Oregón 216», Benito Juárez, con el mismo teléfono y sitio.
 - **Annie confirmó el 30 de diciembre de 2026: el Dr. atiende solo en Tlacotalpan 59.** Las otras cuatro de Apple y la de Calle Oregón 216 en Bing deben retirarse.
 - Datos que van en ambas: Dr. Iván del Castillo Vergara; Tlacotalpan 59, Torre Platino, consultorio 1202, Roma Sur, 06760, Cuauhtémoc, CDMX; 55 7533 9867; https://drcolumnavertebral.com/; lunes a viernes de 11:00 a 20:00.
+- **Bing Lugares, en pausa:** ficha de Roma Sur localizada con la cuenta de Annie; falta el PIN, que llega por mensaje o llamada al 55 7533 9867. No pedirlo por carta (iría a «Cerrada Tlaxcala 251»). Apareció una tercera ficha vieja: Casa del Obrero Mundial 215.
+- **Apple Business, sin enviar:** cuenta creada a nombre de Iván; ficha de Tlacotalpan 59 preparada (nombre con acentos, Torre Platino consultorio 1202, sitio web en lugar de Instagram). Falta el paso 4: dos comprobantes (se propone dominio por registro TXT en el DNS y un documento). Revisar el horario después: la vista previa muestra 9 a 17 h y debe decir 11 a 20 h.
 - Pendiente: reclamar la ficha correcta en Apple Business Connect y Bing Places (las cuentas las crea Annie), corregirla y pedir que se retiren las viejas.
 
 
