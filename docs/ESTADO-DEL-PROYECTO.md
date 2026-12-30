@@ -527,8 +527,9 @@ Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de 
 
 - Annie pidió añadirlo. Instalado y activo en WordPress: «Widgets for Google Reviews» 15.2 (Trustindex), versión gratuita, sin cuenta. Conectado al perfil público del Dr.
 - Diseño: Slider I, fondo claro, fuente del sitio, nombre e inicial del apellido, sin fotos. Código: `[trustindex no-registration=google]`.
-- **Aún no se ve en el sitio.** Borrador enseñado a Annie: el widget sustituye el carrusel de «Cómo vivieron su consulta» en la portada. Falta su aprobación.
-- En celular la portada pasaría de 2,563 a 2,681 px (de 3.2 a 3.3 pantallas).
+- **Publicado el 30 de diciembre de 2026 en el tema 1.5.107** (GitHub bec825b8), con aprobación de Annie. Sustituye el carrusel de «Cómo vivieron su consulta» en la portada. Lo inserta `ivan_google_reviews` en `functions.php`; si el plugin se desactiva, vuelve solo el carrusel anterior, que sigue en `index.html`.
+- En la misma versión se corrigió la calificación de Google de 4.9 a 5.0 (15 opiniones, comprobada en el perfil) en 10 páginas.
+- En celular la portada publicada mide 2,623 px (3.23 pantallas), sin desbordes.
 - El widget carga un script y los íconos desde `cdn.trustindex.io`, aunque la ficha del plugin dice que no usa servidores externos.
 - Las reseñas se actualizan a mano, como máximo cada 10 días (Trustindex.io → Mis reseñas).
-- Página en borrador 1106 («Borrador resenas Google»): solo para la vista previa; enviarla a la papelera al terminar.
+- La página en borrador 1106 de la vista previa se envió a la papelera.
