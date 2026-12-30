@@ -535,3 +535,12 @@ Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de 
 - Desde el 30 de diciembre de 2026 las descarga una tarea programada de Claude en la Mac de Annie (`actualizar-resenas-google-dr-ivan`), los días 9, 19 y 29 a la 1 p. m. Primera vez: 9 de enero de 2027. Oculta las que no cumplen la regla y se lo informa a Annie; no responde ni elimina.
 - **Regla de Annie (30 de diciembre de 2026): solo se publican reseñas buenas y que concuerden.** Filtro del plugin en 5 estrellas; deben hablar de la atención del Dr. y firmarlas personas. Se ocultó una firmada por un negocio; quedan 8 visibles.
 - La página en borrador 1106 de la vista previa se envió a la papelera.
+
+## Bing Webmaster Tools (30 de diciembre de 2026, Claude)
+
+- Sitio dado de alta en la cuenta de Annie (la misma de Search Console y Clarity), verificado con la importación desde Search Console. Bing tiene permiso de solo lectura.
+- Mapa `https://drcolumnavertebral.com/sitemap.xml` enviado: estado «Success». El mapa interno lista 165 páginas.
+- Enviadas 25 páginas prioritarias: portada, 8 de CDMX, doctor, primera consulta, segunda opinión, 8 de procedimientos y 5 blogs de cirugía.
+- Ya indexadas antes del envío: portada, `/cirujano-de-columna-cdmx/` y `/procedimientos/cuando-considerar-cirugia/` (solo se revisaron esas tres).
+- Avisos de Bing: descripción de la portada larga (166 caracteres; hay 21 páginas con más de 160) e imágenes sin texto alternativo. Las imágenes son el logo y las portadas de testimonios, con `alt=""` a propósito.
+- Rendimiento y rendimiento en IA aún sin datos. Revisar desde el 6 de enero de 2027.
