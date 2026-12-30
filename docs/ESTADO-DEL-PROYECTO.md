@@ -546,3 +546,9 @@ Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de 
 - Rendimiento y rendimiento en IA aún sin datos. Revisar desde el 6 de enero de 2027.
 - **Descripciones cortas (tema 1.5.108, fuente f1d65907, 30 dic):** 20 publicadas y comprobadas en el sitio; textos en `docs/seo-geo/descripciones-cortas-2026-12-30.md`. Solo cambió el texto para buscadores. **Pendiente:** publicar la de `/columna/mielopatia-y-compresion-nerviosa/` después de medirla el 12 de enero de 2027.
 - La caché puede guardar copias viejas mientras se vacía: si una página sigue igual tras publicar, vaciarla otra vez y volver a revisar.
+
+## Fichas en Apple Maps y Bing Maps (revisión del 30 de diciembre de 2026, Claude; solo lectura, sin cambios)
+
+- **Apple Maps, 5 fichas:** Tlacotalpan 59 (correcta: teléfono 55 7533 9867 y horario de 11 a 20 h; su sitio web es Instagram); Colonia del Valle 237 (mismo teléfono); Casa del Obrero Mundial 237 (sin teléfono); Camino a Santa Teresa 1055 (sitio: facebook.com); Camino a Santa Teresa, Tlalpan (teléfono 55 8896 8286).
+- **Bing Maps, 2 fichas vistas:** una con sitio y teléfono correctos y el punto en el lugar correcto, pero con la dirección «Cerrada Tlaxcala 251»; otra en «Calle Oregón 216», Benito Juárez, con el mismo teléfono y sitio.
+- Pendiente: confirmar con el Dr. en qué direcciones atiende hoy. Después, reclamar la ficha correcta en Apple Business Connect y Bing Places (las cuentas las crea Annie), corregirla y pedir que se retiren las viejas.
