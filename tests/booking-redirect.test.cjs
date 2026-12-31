@@ -9,7 +9,7 @@ const NOW=Date.parse('2026-11-30T16:00:00Z');
 function element(){return {events:{},children:[],hidden:false,disabled:false,dataset:{},textContent:'',value:'',checked:false,
  addEventListener(name,fn){this.events[name]=fn;},setAttribute(){},removeAttribute(){},setCustomValidity(){},
  append(child){this.children.push(child);},replaceChildren(){this.children=[];},querySelectorAll(){return this.children;},focus(){},reset(){},reportValidity(){return true;}};}
-async function setup({status=200,payload,thanks='/agendar-cita/gracias/',privacy=true,networkError=false,analytics='granted',delay=0,renewal='available'}={}){
+async function setup({status=200,payload,thanks='/agendar-cita/gracias/',privacy=true,networkError=false,analytics='granted',delay=0,renewal='available',visitSource}={}){
  let now=NOW, lookups=0;
  class FakeDate extends Date { constructor(...args){super(...(args.length?args:[now]));} static now(){return now;} }
  const nodes=new Map();const get=s=>{if(!nodes.has(s))nodes.set(s,element());return nodes.get(s);};
@@ -22,6 +22,7 @@ async function setup({status=200,payload,thanks='/agendar-cita/gracias/',privacy
  const slot={id:'signed-test-slot',start:'2026-12-01T18:00:00.000Z'};const redirects=[],requests=[];
  const storage=new Map();
  const window={location:{href:'https://drcolumnavertebral.com/agendar-cita/',assign:url=>redirects.push(url)},sessionStorage:{setItem:(key,value)=>storage.set(key,value)},setTimeout,clearTimeout};
+ if(visitSource)window.IvanVisitSource={current:()=>visitSource};
  const context=vm.createContext({window,document:{cookie:'ivan_cookie_consent_v1='+encodeURIComponent(JSON.stringify({version:2,analytics,expires:NOW+86400000})),querySelector:()=>app,createElement:element,head:element()},Date:FakeDate,Intl,URL,AbortController,crypto,console,
  fetch:async(url,options={})=>{
   requests.push({url,options});
@@ -97,4 +98,11 @@ test('a now-unavailable slot never submits and contact details survive selecting
  assert.equal(app.fields.privacy.checked,true);
  assert.equal(app.redirects.length,0);
  assert.equal(app.form.hidden,true);
+});
+
+test('the booking sends one general arrival label and works without it',async()=>{
+ const sent=app=>JSON.parse(app.requests.find(r=>r.options.method==='POST').options.body);
+ const plain=sent(await setup());assert.equal(plain.source,'sin_dato');
+ const labelled=sent(await setup({visitSource:'anuncio'}));assert.equal(labelled.source,'anuncio');
+ assert.deepEqual(Object.keys(labelled).sort(),['patient','privacyAccepted','slotId','source']);
 });

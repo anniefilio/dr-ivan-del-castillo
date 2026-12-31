@@ -25,6 +25,9 @@ function isoStart(start) {
   const dt = new Date(start); assert(Number.isFinite(+dt),502,'provider_unavailable');
   return dt.toISOString();
 }
+// General arrival label. Anything unexpected becomes 'sin_dato': it never blocks a booking.
+const SOURCES=new Set(['anuncio','google','otro_buscador','ia','redes','doctoralia','otro_sitio','directo']);
+const visitSource=raw=>typeof raw==='string'&&SOURCES.has(raw)?raw:'sin_dato';
 function contact(body) {
   assert(body && body.privacyAccepted===true && body.patient);
   const p={};
@@ -78,6 +81,13 @@ export function createHandler({env, fetcher=fetch, rpcOverride, providerOverride
     if(rpcOverride)return rpcOverride(name,args);
     const result=await jsonFetch(env.SUPABASE_URL+'/rest/v1/rpc/'+name,{method:'POST',headers:{apikey:env.SUPABASE_SERVICE_ROLE_KEY,Authorization:'Bearer '+env.SUPABASE_SERVICE_ROLE_KEY,'Content-Type':'application/json'},body:JSON.stringify(args)}).catch(()=>{throw new ApiError(503,'service_unavailable');});
     return result;
+  }
+  // Statistics only: runs after the confirmation is stored, waits 2 s at most, never fails it.
+  async function saveSource(key,source) {
+    let timer;
+    try { await Promise.race([rpc('agenda_google_source',{p_key:key,p_source:source}),new Promise(done=>{timer=setTimeout(done,2000);})]); }
+    catch { console.error(JSON.stringify({booking:'source_not_saved'})); }
+    finally { clearTimeout(timer); }
   }
   async function auth(c) {
     if(!token || Date.now()>=tokenUntil) {
@@ -164,6 +174,7 @@ export function createHandler({env, fetcher=fetch, rpcOverride, providerOverride
       const reference=await book(c,start,patient,id);
       const result={status:'confirmed',reference,slotId:body.slotId,start,...(isGoogle?{cancellationUrl:await cancellationUrl(env,reference,start,id)}:{})};
       assert(await rpc('agenda_finish',{p_key:id,p_state:'confirmed',p_response:result}),503,'confirmation_unknown');
+      if(isGoogle)await saveSource(id,visitSource(body.source));
       return result;
     } catch(e) {
       await rpc('agenda_finish',{p_key:id,p_state:(e instanceof ApiError || e instanceof GoogleCalendarError)&&e.status===409?'conflict':'unknown',p_response:null}).catch(()=>{});

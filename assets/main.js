@@ -1,3 +1,34 @@
+// How the visit arrived, as one general label (never an address, search or ad ID).
+// The booking form sends only this label with a new appointment.
+window.IvanVisitSource = (() => {
+ const KEY = 'ivan_visit_source_v1';
+ const LABELS = ['anuncio', 'google', 'otro_buscador', 'ia', 'redes', 'doctoralia', 'otro_sitio'];
+ function classify(address, referrer) {
+  let url, host = '';
+  try { url = new URL(address); } catch { return null; }
+  const query = url.searchParams, has = name => !!query.get(name);
+  const source = (query.get('utm_source') || '').toLowerCase(), medium = (query.get('utm_medium') || '').toLowerCase();
+  if (['gclid', 'gbraid', 'wbraid', 'gad_source', 'msclkid'].some(has) || /^(cpc|ppc|paid.*)$/.test(medium)) return 'anuncio';
+  try { host = new URL(referrer).hostname.toLowerCase().replace(/^www\./, ''); } catch { /* No referrer. */ }
+  const from = pattern => pattern.test(host) || pattern.test(source);
+  if (from(/(^|\.)(chatgpt\.com|openai\.com|perplexity\.ai|claude\.ai)$|^(gemini|copilot)\.[a-z.]+$|^copilot$/)) return 'ia';
+  if (from(/(^|\.)(facebook|instagram|tiktok|youtube|linkedin|threads)\.(com|net)$|^(t\.co|x\.com|youtu\.be|facebook|instagram|tiktok|youtube|linkedin)$/) || has('fbclid')) return 'redes';
+  if (from(/(^|\.)doctoralia\.|^doctoralia$/)) return 'doctoralia';
+  if (from(/^(google\.[a-z]{2,3}(\.[a-z]{2})?|maps\.google\.[a-z.]+|google|com\.google\.android\.googlequicksearchbox)$/)) return 'google';
+  if (from(/(^|\.)(bing\.com|duckduckgo\.com|ecosia\.org|search\.brave\.com)$|(^|\.)search\.yahoo\.com$|^bing$/)) return 'otro_buscador';
+  // Internal pages, webmail and Google tools do not tell how the patient found the site.
+  if (!host || host === url.hostname.replace(/^www\./, '') || /^(mail|outlook|webmail)\.|\.google\.com$|^com\.google\.android\.gm$/.test(host)) return null;
+  return 'otro_sitio';
+ }
+ function read() {
+  try { const label = window.sessionStorage.getItem(KEY); return LABELS.includes(label) ? label : null; } catch { return null; }
+ }
+ // Lasts only while this tab is open.
+ const arrived = classify(window.location.href, document.referrer);
+ if (arrived) try { window.sessionStorage.setItem(KEY, arrived); } catch { /* Storage blocked: booking still works. */ }
+ return { classify, current: () => read() || arrived || 'directo' };
+})();
+
 // Internal navigation uses ordinary browser navigation in this tab, including
 // links added later. Only HTTP(S) references to third parties open a new tab.
 const siteScript = document.querySelector('script[src*="assets/main.js"]');

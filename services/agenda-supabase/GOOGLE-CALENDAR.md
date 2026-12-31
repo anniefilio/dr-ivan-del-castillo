@@ -112,3 +112,12 @@ Prueba autorizada: reserva sintética «PRUEBA WEB CONEXION», 3 de diciembre de
 La lectura correcta de `/health` solo prueba que la función está activa; no comprueba OAuth ni disponibilidad. Ante un fallo operativo, verificar disponibilidad real y los registros seguros de la etapa `token` antes de afirmar que Google está conectado. No sustituir una prueba real por la sola existencia de las variables de entorno.
 
 WhatsApp automático quedó descartado por la usuaria. No se contrató proveedor ni se alteró el número o la app Business del teléfono.
+
+
+## Origen y día de cada reserva
+
+La página clasifica la llegada en una etiqueta general (`anuncio`, `google`, `otro_buscador`, `ia`, `redes`, `doctoralia`, `otro_sitio`, `directo`) y la conserva solo mientras la pestaña está abierta. `google` incluye el buscador, Maps y el perfil. No se guardan direcciones, búsquedas ni identificadores de anuncios. Un valor ausente o alterado queda como `sin_dato` y nunca impide reservar.
+
+El día de la reserva es `attempts.created_at`, que ya existía. Orden de publicación: migración `202612310001_booking_source.sql`, función `agenda`, aviso de privacidad y sitio. Si la migración falta, las citas se confirman igual, sin etiqueta.
+
+Consultas en Supabase, sin datos de pacientes: `select * from booking_private.reservas_por_mes;` y `select * from booking_private.reservas_estadistica;`. Las reservas de prueba también cuentan: hay que descontarlas.

@@ -245,7 +245,7 @@
   const bookingController = new AbortController();
   const bookingTimeout = window.setTimeout(() => bookingController.abort(), needsHumanCheck ? 75000 : 20000);
   try {
-   const response = await fetch(`${endpoint}/appointments`, { method: 'POST', signal: bookingController.signal, credentials: 'omit', cache: 'no-store', headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'Idempotency-Key': requestKey }, body: JSON.stringify({ slotId: slot.id, patient, privacyAccepted: true, ...(needsHumanCheck ? { humanToken } : {}) }) });
+   const response = await fetch(`${endpoint}/appointments`, { method: 'POST', signal: bookingController.signal, credentials: 'omit', cache: 'no-store', headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'Idempotency-Key': requestKey }, body: JSON.stringify({ slotId: slot.id, patient, privacyAccepted: true, source: window.IvanVisitSource?.current() || 'sin_dato', ...(needsHumanCheck ? { humanToken } : {}) }) });
    if (response.status === 422) {
     const problem = await response.json().catch(() => ({}));
     if (problem.error === 'idempotency_key_reused') { bookingLocked = true; setStatus('No pudimos verificar la confirmación. Contacta al consultorio antes de volver a enviar la solicitud.'); return; }
