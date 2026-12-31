@@ -196,3 +196,8 @@
  .design-medunit .first-consultation .first-details p { font-size: 13px; line-height: 1.4; }
  .design-medunit .first-consultation .page-cta { margin-top: 9px; }
 }
+
+/* Keep the mobile contact shortcut clear of an active booking form. */
+@media (max-width: 800px) {
+ body.design-medunit:has(.native-booking:not([hidden]) .booking-form:not([hidden])) .whatsapp-fab { display: none; }
+}

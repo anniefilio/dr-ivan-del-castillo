@@ -582,3 +582,12 @@ Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de 
 - **Medición:** `assets/cookie-consent.js` no cuenta el botón «Solicitar primera consulta» (167 enlaces). Ads registra 0 conversiones en diciembre y varios objetivos piden atención; falta comparar con las citas reales.
 - **Enlaces del NHS con 404:** `spinal-stenosis` (blogs `ciatica-u-otro-dolor-de-pierna` y `es-bueno-caminar-estenosis-lumbar`) y `cauda-equina-syndrome` (`dolor-espalda-senales-de-alarma`).
 - Perfil de Google: una opinión nueva de 5 estrellas sin responder. Bing: mapa leído, sin datos de rendimiento todavía.
+
+
+## Revisión funcional de clics — 31 de diciembre de 2026 (Codex)
+
+- Revisión del sitio publicado a 375 × 812 y 1440 × 900, sin crear reservas: la agenda muestra horas, cambia de mes, permite elegir otra fecha, explica los días sin horarios y encuentra el siguiente disponible. Elegir una hora abre el formulario; el envío vacío enfoca Nombre y pide completarlo. Menú móvil, carrusel y certificaciones responden.
+- **Falla confirmada:** al seleccionar una hora en móvil, el WhatsApp flotante tapa parte del campo Correo y recibe el toque en esa zona (`elementFromPoint` confirmó el enlace flotante). En escritorio no se reprodujo. La corrección oculta temporalmente el acceso flotante mientras el formulario de reserva está abierto, hasta 800 px. Al cerrar el formulario vuelve a mostrarse. Versionado de `booking.css` de 14 a 15 en ambas páginas con agenda.
+- El enlace «equipo médico» no estaba roto: `data-section="equipo"` lleva a su sección y enfoca el encabezado. Se comprobó en el navegador; no se modificó. Los toques de Clarity sobre texto o tablas no se convirtieron en enlaces inventados.
+- Estado: corrección comprobada en vista previa local (375 px en ambas agendas, formulario abierto y cerrado; 1440 px sin ocultar el acceso flotante), guardada en GitHub; **pendiente de publicar el tema 1.5.111**. La prueba visual local reproduce solo el estado abierto/cerrado del formulario, sin ejecutar la agenda ni enviar solicitudes. Después de instalar el tema falta volver a verificar el formulario real en ambas páginas.
+- No se enviaron confirmaciones, invitaciones ni cancelaciones reales durante esta revisión. La prueba completa de creación/cancelación no forma parte de lo comprobado hoy.
