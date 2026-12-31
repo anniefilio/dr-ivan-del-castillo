@@ -615,3 +615,10 @@ Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de 
 - 18 preguntas convertidas en desplegables nativos con respuestas breves, foco visible y control por toque, Enter y Espacio. Funcionan sin JavaScript. Se corrigieron generalizaciones del borrador y se contrastaron fuentes clínicas. No consta lectura nueva del Dr.; queda pendiente su revisión clínica posterior.
 - Vista previa: 18 de 18 abren/cierran en móvil y escritorio, sin desbordes; unas 2.6 pantallas con respuestas cerradas. Informe y fuentes en `docs/preguntas-consulta-interaccion.md`.
 - Estado: **publicado y comprobado en producción en el tema 1.5.113** (fuente `4df01b5e`, tema `249ff84`). WordPress confirmó 0 páginas creadas y 168 actualizadas; GoDaddy confirmó el vaciado de caché. Las 18 preguntas abren y cierran en las seis páginas públicas a 375 y 1440 px, con toque/clic, Enter y Espacio. Canónicas propias y GTM-MQMHWNXK presentes. Altura móvil con respuestas cerradas: 2.58–2.64 pantallas; sin desbordes. No equivale a haber corregido todos los clics muertos de Clarity.
+
+
+## Sin síntomas de urgencias en páginas de servicios — 31 de diciembre de 2026 (Claude, decisión de Annie)
+
+- Annie pidió quitar de las páginas informativas de servicios los síntomas para acudir a urgencias. Se retiraron de 23 páginas (padecimientos, especialistas, procedimientos, contacto, segunda opinión y 404), incluida la pregunta de urgencias de `procedimientos/recuperacion/`, que además no coincidía con los blogs. **No volver a añadirlos en esas páginas.**
+- Se conservan: «recibe urgencias de columna por WhatsApp» (es un servicio), el aviso médico desplegable, términos y uso aceptable, y la nota de `primera-consulta/gracias/`.
+- Sin tocar hasta el 20 de enero por el piloto: `cirujano-de-columna-cdmx/` y `procedimientos/cuando-considerar-cirugia/`. Los blogs no se cambiaron.
