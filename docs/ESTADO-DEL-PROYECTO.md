@@ -634,8 +634,9 @@ Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de 
 ## Revisión visual del sitio — 31 de diciembre de 2026 (Claude)
 
 - 168 páginas publicadas revisadas a 375, 768 y 1440 px: sin desbordes, imágenes rotas ni errores del sitio.
-- Hallazgos sin publicar, en espera de que Annie decida:
+- Cuatro hallazgos, **corregidos y publicados con el tema 1.5.117 (c007d869)** por aprobación de Annie:
   1. Páginas de los tres integrantes del equipo: en tableta la foto se corta a 80 px de alto y no se ve el rostro (`design.css`, `.page-head.has-hero .post-hero img`).
   2. Celular y tableta: los enlaces dentro de párrafos (`mobile.css`, `.prose a:not(.button)`, `inline-flex` de 44 px) saltan de renglón y dejan paréntesis sueltos. No aplicar a las 4 páginas en medición hasta el 20 de enero de 2027.
   3. Agenda: el mes sale «Enero De 2027» (`booking.css`, `capitalize`).
-  4. `/videos/` dice «Próximamente podrás escuchar a pacientes…», aunque la portada ya tiene tres testimonios en video.
+  4. `/videos/` dice «Próximamente podrás escuchar a pacientes…», aunque la portada ya tiene tres testimonios en video. Ahora muestra esos mismos tres testimonios y se quitó «Próximamente» de su descripción.
+- **Pendiente para el 20 de enero de 2027:** al terminar la medición, quitar del bloque «Enlaces dentro de un párrafo» de `design.css` las excepciones `.page-id-47`, `.page-id-48`, `.consulta-local` y `.surgery-conversion`.
