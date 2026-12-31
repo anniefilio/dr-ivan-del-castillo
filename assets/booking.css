@@ -6,7 +6,8 @@
 .design-medunit .booking-pending { background: #e8f0f4; color: #245779; padding: 3px 9px; border-radius: 6px; font-size: 14px; }
 .design-medunit .booking-location { margin: 4px 0 12px; color: var(--muted); font-size: 14px; }
 .design-medunit .booking-month-nav { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding-block: 8px; border-top: 1px solid var(--line); }
-.design-medunit .booking-month-nav h3 { margin: 0; font: 600 16px/1.4 'DM Sans', Arial, sans-serif; text-transform: capitalize; text-align: center; letter-spacing: 0; }
+.design-medunit .booking-month-nav h3 { margin: 0; font: 600 16px/1.4 'DM Sans', Arial, sans-serif; text-align: center; letter-spacing: 0; }
+.design-medunit .booking-month-nav h3::first-letter { text-transform: uppercase; }
 .design-medunit .booking-month-nav button { background: transparent; color: var(--accent); border: 0; min-height: 44px; padding: 6px; font: 600 14px/1.4 'DM Sans', Arial, sans-serif; cursor: pointer; }
 .design-medunit .booking-month-nav button:disabled { opacity: .45; cursor: default; }
 .design-medunit .booking-weekdays,

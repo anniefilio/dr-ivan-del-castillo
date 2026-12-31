@@ -3267,3 +3267,18 @@ html.story-modal-open { overflow: hidden; }
  .design-medunit .so-when-photo { height: 64vw; }
  .design-medunit .so-when-photo img { object-position: center 16%; }
 }
+
+/* Equipo médico: retrato cuadrado, con el rostro completo en tableta y celular. */
+@media (max-width: 800px) {
+ .design-medunit .page-head.has-hero .post-hero.team-photo img { width: 110px; height: 110px; max-height: none; }
+}
+
+/* Enlaces dentro de un párrafo: siguen el renglón y no parten la frase.
+   Las páginas en medición (consulta-local, surgery-conversion, 47 discectomía y 48 fusión) quedan igual hasta el 20 de enero de 2027. */
+@media (max-width: 800px) {
+ .design-medunit:not(.page-id-47):not(.page-id-48) main:not(.consulta-local):not(.surgery-conversion) .prose p:not(.sources) > a:not(.button):not(.textlink) { display: inline; min-height: 0; padding: 4px 0; line-height: inherit; }
+}
+
+/* Videos: los testimonios van sobre el azul de la marca, como en la portada. */
+.design-medunit .videos-stories { background: linear-gradient(135deg, #123451, #245779); border-radius: 20px; padding: 20px; }
+.design-medunit .videos-stories .patient-stories-note { margin-top: 12px; }
