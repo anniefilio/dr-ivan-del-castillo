@@ -623,3 +623,8 @@ Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de 
 - Se conservan: «recibe urgencias de columna por WhatsApp» (es un servicio), el aviso médico desplegable, términos y uso aceptable, y la nota de `primera-consulta/gracias/`.
 - Sin tocar hasta el 20 de enero por el piloto: `cirujano-de-columna-cdmx/` y `procedimientos/cuando-considerar-cirugia/`. Los blogs no se cambiaron.
 - **Publicado** con el tema 1.5.114 (2d1d987a): 168 páginas sincronizadas, caché vaciada; el texto publicado coincide con GitHub y la página 404 ya no muestra el aviso.
+
+
+## Foto de Segunda opinión — 31 de diciembre de 2026 (Claude, aprobado por Annie)
+
+- La foto del Dr. en `/segunda-opinion/` se recortaba a los ojos entre 500 y 900 px. Ahora, de 521 a 900 px va vertical junto a las situaciones; hasta 520 px mide 200 px de alto y muestra el rostro completo. Solo cambió `assets/design.css`. A 375 px la página mide 2.89 pantallas.

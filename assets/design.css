@@ -3255,3 +3255,15 @@ html.story-modal-open { overflow: hidden; }
 .design-medunit .consultation-question summary:hover { color:var(--ink); }
 .design-medunit .consultation-question summary:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
 .design-medunit .consultation-question > p { margin:0; padding:0 0 14px; }
+
+/* Segunda opinión: la foto conserva el rostro completo en tableta y celular. */
+@media (min-width: 521px) and (max-width: 900px) {
+ .design-medunit .so-when { grid-template-columns: minmax(180px, .7fr) minmax(0, 1.6fr); gap: 16px; align-items: stretch; }
+ .design-medunit .so-when-photo { height: auto; min-height: 250px; max-height: none; }
+ .design-medunit .so-when-photo img { position: absolute; inset: 0; object-position: center 30%; }
+ .design-medunit .so-when-photo figcaption { left: 8px; right: 8px; bottom: 8px; font-size: 12px; padding: 5px 8px; }
+}
+@media (max-width: 520px) {
+ .design-medunit .so-when-photo { height: 200px; }
+ .design-medunit .so-when-photo img { object-position: center 16%; }
+}
