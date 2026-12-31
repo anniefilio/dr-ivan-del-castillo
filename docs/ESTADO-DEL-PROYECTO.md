@@ -622,3 +622,4 @@ Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de 
 - Annie pidió quitar de las páginas informativas de servicios los síntomas para acudir a urgencias. Se retiraron de 23 páginas (padecimientos, especialistas, procedimientos, contacto, segunda opinión y 404), incluida la pregunta de urgencias de `procedimientos/recuperacion/`, que además no coincidía con los blogs. **No volver a añadirlos en esas páginas.**
 - Se conservan: «recibe urgencias de columna por WhatsApp» (es un servicio), el aviso médico desplegable, términos y uso aceptable, y la nota de `primera-consulta/gracias/`.
 - Sin tocar hasta el 20 de enero por el piloto: `cirujano-de-columna-cdmx/` y `procedimientos/cuando-considerar-cirugia/`. Los blogs no se cambiaron.
+- **Publicado** con el tema 1.5.114 (2d1d987a): 168 páginas sincronizadas, caché vaciada; el texto publicado coincide con GitHub y la página 404 ya no muestra el aviso.
