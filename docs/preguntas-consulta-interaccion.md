@@ -27,3 +27,21 @@ Fuentes contrastadas:
 Las 18 preguntas abren con clic/toque y cierran con Enter en móvil; en escritorio las 18 abren con Espacio y cierran con Enter. Vista previa sin scripts externos, por lo que la interacción nativa funciona aunque falle JavaScript. A 375 × 812, sin respuestas desplegadas: ALIF/XLIF 2.62 pantallas, Cirugía de revisión 2.55 antes de añadir la fuente adicional, Curvaturas y fracturas 2.64, Descompresión 2.58, Mínima invasión 2.58 y Recuperación 2.58. Sin desbordes a 375 y 1440 px. Abrir una respuesta aumenta el alto para permitir su lectura.
 
 Publicación prevista: tema 1.5.113, armado desde el commit guardado en GitHub. La comprobación en WordPress debe registrarse después de instalarlo y sincronizar las páginas. No se promete una reducción estadística de Clarity hasta tener sesiones posteriores comparables.
+
+
+## Publicación y comprobación en WordPress
+
+Tema 1.5.113 instalado desde el ZIP generado del commit fuente `4df01b5e` y guardado en el commit de tema `249ff84`. WordPress confirmó **0 páginas creadas y 168 actualizadas**. Se ejecutó «Vaciar caché» de GoDaddy; apareció «Éxito — Clear cache in progress».
+
+| Página | Preguntas con apertura/cierre correctos | Móvil 375 × 812, cerradas | Escritorio 1440 × 900 |
+|---|---:|---:|---|
+| `/procedimientos/alif-xlif/` | 3/3 | 2.62 pantallas | 3/3, sin desbordes |
+| `/procedimientos/cirugia-de-revision/` | 3/3 | 2.64 pantallas | 3/3, sin desbordes |
+| `/procedimientos/curvaturas-y-fracturas/` | 3/3 | 2.64 pantallas | 3/3, sin desbordes |
+| `/procedimientos/descompresion/` | 3/3 | 2.58 pantallas | 3/3, sin desbordes |
+| `/procedimientos/minima-invasion/` | 3/3 | 2.58 pantallas | 3/3, sin desbordes |
+| `/procedimientos/recuperacion/` | 3/3 | 2.58 pantallas | 3/3, sin desbordes |
+
+Las seis páginas tienen canonical autorreferente y cargan GTM-MQMHWNXK. En móvil se probó clic/toque y cierre con Enter; en escritorio apertura con Espacio y cierre con Enter. Todas devolvieron estado nativo `open` correcto. El navegador conservaba una copia antigua de Cirugía de revisión; al recargar recibió la 1.5.113.
+
+Pendientes fuera de este cambio: revisión clínica posterior del Dr. y las preguntas de las páginas reservadas hasta el 20 de enero; el patch ampliado de los blogs no se aplicó. Esto demuestra que el control responde; aún no demuestra una reducción estadística de sesiones con clics muertos en Clarity.
