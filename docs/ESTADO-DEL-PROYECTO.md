@@ -628,3 +628,4 @@ Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de 
 ## Foto de Segunda opinión — 31 de diciembre de 2026 (Claude, aprobado por Annie)
 
 - La foto del Dr. en `/segunda-opinion/` se recortaba a los ojos entre 500 y 900 px. Ahora, de 521 a 900 px va vertical junto a las situaciones; hasta 520 px mide 200 px de alto y muestra el rostro completo. Solo cambió `assets/design.css`. A 375 px la página mide 2.89 pantallas.
+- **Publicado** con el tema 1.5.115 (22cbf4d6) y comprobado en el sitio a 375, 520, 768, 850 y 1440 px, sin desbordes.
