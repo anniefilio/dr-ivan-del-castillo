@@ -607,3 +607,11 @@ Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de 
 - **Avisos:** Annie no quiere párrafos ni avisos nuevos de privacidad; solo se amplió una frase existente de `/privacidad/`.
 - **Archivos en Supabase:** el editor muestra dos veces cada `.mjs` de la función; las dos copias se dejaron iguales a GitHub.
 - Sigue sin publicar el arreglo de clics muertos de blogs y procedimientos: espera la revisión del Dr. de las 18 respuestas.
+
+
+## Preguntas para llevar a consulta — Codex, coordinado con Claude
+
+- Annie pidió resolver los clics fallidos. Claude confirmó el traspaso y dejó seis páginas disponibles; las cuatro páginas reservadas siguen fuera del cambio. Los blogs no se incluyen.
+- 18 preguntas convertidas en desplegables nativos con respuestas breves, foco visible y control por toque, Enter y Espacio. Funcionan sin JavaScript. Se corrigieron generalizaciones del borrador y se contrastaron fuentes clínicas. No consta lectura nueva del Dr.; queda pendiente su revisión clínica posterior.
+- Vista previa: 18 de 18 abren/cierran en móvil y escritorio, sin desbordes; unas 2.6 pantallas con respuestas cerradas. Informe y fuentes en `docs/preguntas-consulta-interaccion.md`.
+- Estado: guardado en GitHub y preparado para publicar el tema 1.5.113; falta instalar, sincronizar y comprobar en producción. No equivale a haber corregido todos los clics muertos de Clarity.
