@@ -629,3 +629,13 @@ Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de 
 
 - La foto del Dr. en `/segunda-opinion/` se recortaba a los ojos entre 500 y 900 px. Ahora, de 521 a 900 px va vertical junto a las situaciones; hasta 520 px mide 200 px de alto y muestra el rostro completo. Solo cambió `assets/design.css`. A 375 px la página mide 2.89 pantallas.
 - **Publicado** con el tema 1.5.115 (22cbf4d6) y comprobado en el sitio a 375, 520, 768, 850 y 1440 px, sin desbordes.
+- **Ajuste publicado con el tema 1.5.116 (fea2fc96):** entre 430 y 520 px la foto aún cortaba la barbilla. Ahora va vertical desde 441 px y, en celulares, su alto es proporcional (64vw). Mirada en capturas de 320 a 1440 px. A 375 px la página mide 2.94 pantallas.
+
+## Revisión visual del sitio — 31 de diciembre de 2026 (Claude)
+
+- 168 páginas publicadas revisadas a 375, 768 y 1440 px: sin desbordes, imágenes rotas ni errores del sitio.
+- Hallazgos sin publicar, en espera de que Annie decida:
+  1. Páginas de los tres integrantes del equipo: en tableta la foto se corta a 80 px de alto y no se ve el rostro (`design.css`, `.page-head.has-hero .post-hero img`).
+  2. Celular y tableta: los enlaces dentro de párrafos (`mobile.css`, `.prose a:not(.button)`, `inline-flex` de 44 px) saltan de renglón y dejan paréntesis sueltos. No aplicar a las 4 páginas en medición hasta el 20 de enero de 2027.
+  3. Agenda: el mes sale «Enero De 2027» (`booking.css`, `capitalize`).
+  4. `/videos/` dice «Próximamente podrás escuchar a pacientes…», aunque la portada ya tiene tres testimonios en video.
