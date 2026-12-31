@@ -560,6 +560,7 @@ Tres guías educativas en PDF y PNG en `docs/guias/`, adaptadas de los blogs de 
 - **Material de la ficha:** `docs/apple-business/` (ficha, fotos, destacados, WhatsApp, pasos y propuestas para el sitio). Nada de `propuestas-sitio.md` está aplicado.
 - **Datos de Annie (30 dic 2026):** consultorio en el piso 2; urgencias de columna a toda hora por WhatsApp; hay estacionamiento, una sola entrada para consultorios y hospitalización, y sin registro para consultorios; en Apple se acepta la foto del Dr. en cirugía si no sale el paciente.
 - **Cédulas, resuelto:** profesional 6382822 y especialidad 09185550, como en la receta (indicación de Annie). Publicadas con su nombre en todo el sitio, junto con piso, urgencias y enlace del mapa: tema 1.5.110, GitHub d0da328e; 165 páginas comprobadas.
+- **Apple, revisado el 31 de diciembre de 2026:** la organización ya está «Verificada»; la ficha de Tlacotalpan 59 sigue «En revisión». Son dos trámites distintos.
 - **Textos de Apple, aprobados por Annie (30 dic 2026):** descripción con cédulas y tres destacados, en `docs/apple-business/`. Subirlos cuando Apple apruebe la ficha; hay que iniciar sesión de nuevo.
 - **Aviso de publicidad de COFEPRIS (prioritario):** preparado en `docs/apple-business/aviso-publicidad.md`; falta que el Dr. Iván lo revise y lo firme en DIGIPRiS con su e.firma.
 - Pendiente: aprobación de Apple y PIN de Bing; después, retirar las fichas viejas.
